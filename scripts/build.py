@@ -15,7 +15,6 @@ PREMIUM = 'https://www.skool.com/beforethetrade-2573/about'
 AISKOOL = 'https://www.skool.com/beforetheai-6063/about'
 AIPREMIUM = 'https://www.skool.com/beforetheai-7069/about'
 AICOURSE = 'https://beforetheai.com/?src=jfsite#join'
-TV = 'https://www.tradingview.com/?aff_id=113586'
 SOCIAL = [
  ('YouTube', 'https://www.youtube.com/@JoshsFinance', '@JoshsFinance', 'Full breakdowns of crypto and stocks'),
  ('X', 'https://x.com/joshs_finance', '@joshs_finance', 'Market posts through the day'),
@@ -30,7 +29,7 @@ NEWS = json.load(open(f'{ROOT}/data/news.json')) if os.path.exists(f'{ROOT}/data
 # ---------- shared pieces ----------
 NAV = [('/courses/', 'Courses'), ('/about/', 'About'), ('/news/', 'News'), ('/markets/', 'Prices'), ('/ai/', 'AI'), ('/contact/', 'Contact')]
 CSP = ("default-src 'none'; script-src 'self' https://s3.tradingview.com; style-src 'self' 'unsafe-inline'; font-src 'self'; "
-       "img-src 'self' data: https://*.tradingview.com; connect-src 'self' https://api.alternative.me https://script.google.com https://script.googleusercontent.com; "
+       "img-src 'self' data: https://*.tradingview.com; connect-src 'self' https://api.alternative.me https://api.coinbase.com https://script.google.com https://script.googleusercontent.com; "
        "frame-src https://*.tradingview.com https://*.tradingview-widget.com https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests")
 ORG = {'@type': 'Organization', '@id': SITE + '/#org', 'name': "Josh's Finance", 'legalName': "Josh's Finance LLC", 'url': SITE + '/',
        'logo': SITE + '/apple-touch-icon.png', 'email': EMAIL, 'founder': {'@id': SITE + '/#josh'},
@@ -77,7 +76,7 @@ def page(path, title, desc, body, kind='WebPage', extra=(), og='og.jpg', robots=
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=2">
+<link rel="stylesheet" href="/style.css?v=3">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
@@ -91,10 +90,10 @@ def page(path, title, desc, body, kind='WebPage', extra=(), og='og.jpg', robots=
 <footer class="site"><div class="w"><div class="fcols">
 <div><h2>Josh's Finance</h2><p>Crypto, stocks and AI, explained by Josh.</p><p><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 <div><h2>Follow</h2><ul>{foot}</ul></div>
-<div><h2>Learn</h2><ul><li><a href="/courses/">All courses</a></li><li><a href="/free/">Free 7-day course</a></li><li><a href="{SKOOL}" {OUT}>Free trading Skool</a></li><li><a href="{AISKOOL}" {OUT}>Free AI Skool</a></li><li><a href="https://beforethetrade.com/">BeforeTheTrade</a></li><li><a href="https://beforetheai.com/">BeforeTheAI</a></li></ul></div>
+<div><h2>Learn</h2><ul><li><a href="/courses/">All courses</a></li><li><a href="/free/">Free 7-day course</a></li><li><a href="/xrp-calculator/">XRP calculator</a></li><li><a href="{SKOOL}" {OUT}>Free trading Skool</a></li><li><a href="{AISKOOL}" {OUT}>Free AI Skool</a></li><li><a href="https://beforethetrade.com/">BeforeTheTrade</a></li><li><a href="https://beforetheai.com/">BeforeTheAI</a></li></ul></div>
 <div><h2>Site</h2><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/terms/">Terms of service</a></li><li><a href="/disclaimer/">Risk and affiliate disclosure</a></li></ul></div></div>
-<p class="legal">For education and entertainment only. Not financial advice. Trading involves risk, including the loss of money. Market data and charts by <a href="{TV}" target="_blank" rel="noopener sponsored">TradingView</a> (affiliate link) and may be delayed. © 2026 Josh's Finance LLC</p></div></footer>
-<script src="/app.js?v=2" defer></script>{'<script src="/contact.js" defer></script>' if path == '/contact/' else ''}
+<p class="legal">For education and entertainment only. Not financial advice. Trading involves risk, including the loss of money. Charts and market data by <a href="https://www.tradingview.com/" {OUT}>TradingView</a>. Prices may be delayed. © 2026 Josh's Finance LLC</p></div></footer>
+<script src="/app.js?v=3" defer></script>{'<script src="/contact.js" defer></script>' if path == '/contact/' else ''}
 </body>
 </html>
 '''
@@ -102,10 +101,12 @@ def page(path, title, desc, body, kind='WebPage', extra=(), og='og.jpg', robots=
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, 'w').write(doc)
 
+TVCREDIT = '<div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/" rel="noopener nofollow" target="_blank"><span class="blue-text">Track all markets on TradingView</span></a></div>'
 def tv(widget, height, **cfg):
     base = {'colorTheme': 'dark', 'isTransparent': True, 'locale': 'en', 'width': '100%'}
     if widget != 'ticker-tape': base['height'] = height
-    return (f'<div class="tv tradingview-widget-container" style="height:{height}px"><div class="tradingview-widget-container__widget"></div>'
+    # TradingView's terms: keep its credit under every widget, and never put a referral link in one.
+    return (f'<div class="tv tradingview-widget-container"><div class="tradingview-widget-container__widget" style="height:{height}px"></div>{TVCREDIT}'
             f'<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-{widget}.js" async>{json.dumps({**base, **cfg})}</script></div>')
 
 COINS = [('BITSTAMP:BTCUSD', 'Bitcoin'), ('BITSTAMP:XRPUSD', 'XRP'), ('BITSTAMP:ETHUSD', 'Ethereum'), ('COINBASE:SOLUSD', 'Solana'),
@@ -164,7 +165,7 @@ f'''{TAPE}
 <p class="proof"><b>{SUBS}</b> people subscribe to Josh's Finance <a href="https://www.youtube.com/@JoshsFinance" {OUT}>on YouTube</a></p></div>
 <img src="/josh.webp" width="880" height="878" alt="Josh, creator of Josh's Finance, smiling with his arms crossed" fetchpriority="high"></div></section>
 <section><div class="w"><div class="hd"><h2>Hottest market news right now</h2><a href="/news/">See all news</a></div>{stories(pick(['crypto', 'stocks'], 3))}<p class="note">Ranked by how new a story is and how many outlets are covering it. {UPDATED}</p></div></section>
-<section class="alt"><div class="w"><div class="hd"><h2>Current crypto and stock prices</h2><a href="/markets/">Open charts and the full dashboard</a></div>{PRICES}</div></section>
+<section class="alt"><div class="w"><div class="hd"><h2>Current crypto and stock prices</h2><a href="/markets/">Open charts and the full dashboard</a></div>{PRICES}<p class="note">Holding XRP? <a href="/xrp-calculator/">See what it could be worth with the XRP calculator</a>.</p></div></section>
 {OFFER}
 <section id="courses"><div class="w"><div class="hd"><h2>Free courses you can start today</h2><a href="/courses/">See all courses</a></div>{HOME_COURSES}</div></section>
 <section class="alt"><div class="w vid"><div><h2>Watch my latest breakdown</h2><p>I cover Bitcoin, XRP and the stocks people are talking about: key levels, catalysts and what would prove me wrong. This player always starts with my newest upload.</p><a class="btn" href="https://www.youtube.com/@JoshsFinance?sub_confirmation=1" {OUT}>Subscribe on YouTube</a></div>
@@ -202,7 +203,7 @@ f'''<div class="w"><div class="syms" role="group" aria-label="Filter news">{cats
 btn = ''.join(f'<button type="button" data-s="{s}" aria-pressed="{"true" if k == 0 else "false"}">{n}</button>' for k, (s, n) in enumerate(COINS[:4] + STOCKS[:4]))
 page('/markets/', "Live Crypto & Stock Prices: Bitcoin, XRP, Nvidia | Josh's Finance",
  "Free live dashboard with Bitcoin, XRP and stock prices, interactive charts, a crypto heatmap, the Fear & Greed Index and top coins by market cap.",
- TAPE + head('Live crypto and stock prices', 'Prices, charts and market mood on one free page. Pick a market below, or search any coin or stock inside the chart.') +
+ TAPE + head('Live crypto and stock prices', 'Prices, charts and market mood on one free page. Pick a market below, or search any coin or stock inside the chart. Holding XRP? Try the <a href="/xrp-calculator/">XRP calculator</a>.') +
 f'''<div class="w dash"><section id="charts"><h2>Live chart</h2><div class="syms" role="group" aria-label="Choose a market">{btn}</div><div class="box" id="chart"></div></section>
 <section id="prices"><h2>Major crypto and stocks</h2>{PRICES}</section>
 <section class="join"><div><h2>Want to learn to read these charts?</h2><p>My free Skool has lessons on stocks, crypto and technical analysis, plus 6 TradingView indicators.</p></div><a class="btn dark" href="{SKOOL}" {OUT}>Join the free Skool</a></section>
@@ -210,6 +211,37 @@ f'''<div class="w dash"><section id="charts"><h2>Live chart</h2><div class="syms
 <section id="heatmap"><h2>Crypto heatmap</h2><p class="sub">Bigger squares are bigger coins. Green is up over the last 24 hours, red is down.</p><div class="box">{tv('crypto-coins-heatmap', 420, dataSource='Crypto', blockSize='market_cap_calc', blockColor='24h_close_change|5', hasTopBar=False, isZoomEnabled=True)}</div></section></div>
 <section id="coins"><h2>All crypto prices today</h2><p class="sub">Price, today's change (since midnight UTC), market cap and volume for the largest coins.</p><div class="box">{tv('screener', 520, defaultColumn='overview', screener_type='crypto_mkt', displayCurrency='USD')}</div></section>
 <noscript><p>Turn on JavaScript to see the live charts and prices.</p></noscript></div>''', og='og-markets.jpg')
+
+# ---------- XRP calculator ----------
+SUPPLY, SUPPLY_TXT = 63.75, 'December 26, 2026'      # XRP in circulation, in billions. Update every month or so.
+def usd(n): return f'${n:,.0f}'
+def cap(n): return f'${n/1000:,.2f} trillion' if n >= 1000 else f'${n:,.1f} billion'
+HOLD, GOALS = [1000, 5000, 10000, 50000], [1, 2, 5, 10, 25]
+worth = ''.join(f'<tr><th scope="row">${g}</th>' + ''.join(f'<td>{usd(h*g)}</td>' for h in HOLD) + f'<td>{cap(SUPPLY*g)}</td></tr>' for g in GOALS)
+need = ''.join(f'<tr><th scope="row">${g}</th><td>{1e6/g:,.0f} XRP</td><td>{cap(SUPPLY*g)}</td></tr>' for g in GOALS + [100])
+QA = [('How much XRP do I need to be a millionaire?', f'Divide $1,000,000 by the XRP price you have in mind. At $5 you would need 200,000 XRP. At $10 you would need 100,000 XRP. A $10 price would also put the market cap at about {cap(SUPPLY*10)}, based on {SUPPLY} billion XRP in circulation.'),
+      ('How much is 5,000 XRP worth?', 'Multiply 5,000 by the price. At $1 it is $5,000, at $2 it is $10,000 and at $5 it is $25,000. The calculator above uses the live price.'),
+      ('Why does market cap matter for an XRP target?', f'Market cap is the price times the coins in circulation. With about {SUPPLY} billion XRP circulating, every extra $1 on the price adds about ${SUPPLY} billion. It shows how big XRP would have to get for a target to happen.'),
+      ('Does the calculator include fees and taxes?', 'No. Exchange fees, spreads and taxes all lower what you keep.'),
+      ('Is this a price prediction?', 'No. You choose the price and the calculator does the math. Nobody can know where XRP will trade.')]
+page('/xrp-calculator/', "XRP Calculator: How Much Could Your XRP Be Worth? | Josh's Finance",
+ "Free XRP calculator. See what your XRP is worth at any price, the market cap that price needs, your profit, and how much XRP you need to reach $1 million.",
+ head('XRP calculator', 'See what your XRP would be worth at any price, how big XRP would have to get, and how much you need to reach a goal.') +
+f'''<section class="flush"><div class="w calc" id="xc" data-supply="{SUPPLY}"><form class="fields" novalidate>
+<label for="xa">How much XRP do you have?</label><input id="xa" inputmode="decimal" value="5,000" autocomplete="off">
+<label for="xt">Target price in USD</label><input id="xt" inputmode="decimal" value="5" autocomplete="off">
+<div class="syms" role="group" aria-label="Pick a target price">{''.join(f'<button type="button" data-xt="{g}" aria-pressed="{"true" if g == 5 else "false"}">${g}</button>' for g in GOALS)}</div>
+<label for="xb">Your average buy price in USD (optional)</label><input id="xb" inputmode="decimal" autocomplete="off">
+<label for="xg">Your goal in USD</label><input id="xg" inputmode="decimal" value="1,000,000" autocomplete="off">
+</form><div class="out" aria-live="polite"><p>Worth at your target</p><strong id="xv">$25,000</strong>
+<dl><div><dt>Worth today</dt><dd id="xn">Loading price</dd></div><div><dt>Profit at your target</dt><dd id="xp">Add your buy price</dd></div><div><dt>XRP market cap needed</dt><dd id="xm">{cap(SUPPLY*5)}</dd></div><div><dt>Compared with today</dt><dd id="xx">Loading price</dd></div><div><dt>XRP needed for your goal</dt><dd id="xq">200,000 XRP</dd></div></dl>
+<p class="fine" id="xs">Loading the live XRP price from Coinbase.</p></div></div>
+<div class="w"><p class="note">Market cap uses {SUPPLY} billion XRP in circulation, as reported on {SUPPLY_TXT}. Supply grows over time, which raises the market cap any price needs. This is math, not a prediction or financial advice.</p><noscript><p class="note">Turn on JavaScript to use the calculator. The tables below work without it.</p></noscript></div></section>
+<section class="alt"><div class="w"><h2>What XRP would be worth at each price</h2><p class="sub">Find the price on the left, then the amount you hold.</p><div class="scroll" tabindex="0" role="region" aria-label="XRP value table"><table><thead><tr><th scope="col">XRP price</th>{''.join(f'<th scope="col">{h:,} XRP</th>' for h in HOLD)}<th scope="col">Market cap needed</th></tr></thead><tbody>{worth}</tbody></table></div></div></section>
+<section><div class="w"><h2>How much XRP to be a millionaire?</h2><p class="sub">It depends on the price, and the higher prices need XRP to be worth far more than it is now.</p><div class="scroll" tabindex="0" role="region" aria-label="XRP needed for one million dollars"><table><thead><tr><th scope="col">XRP price</th><th scope="col">XRP needed for $1 million</th><th scope="col">Market cap needed</th></tr></thead><tbody>{need}</tbody></table></div></div></section>
+<section class="alt slim nogap"><div class="w split"><div><h2>Turn a target into a plan</h2><p>My free 7-day course covers position size, stops and targets.</p></div><p><a class="btn" href="/free/">Get the free course</a></p></div></section>
+<section><div class="w faq"><h2>XRP calculator questions</h2>{''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in QA)}<p class="note"><a href="/markets/">See live XRP charts and prices</a></p></div></section>''',
+ extra=[{'@type': 'WebApplication', 'name': 'XRP Calculator', 'url': SITE + '/xrp-calculator/', 'applicationCategory': 'FinanceApplication', 'operatingSystem': 'Any', 'browserRequirements': 'Requires JavaScript', 'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}, 'publisher': {'@id': SITE + '/#org'}}])
 
 # ---------- AI ----------
 PROMPTS = [
@@ -280,7 +312,7 @@ policy('/privacy/', 'Privacy Policy', "What information joshsfinance.com collect
 <p>This policy covers joshsfinance.com, run by Josh's Finance LLC. Services we link to, such as Skool and YouTube, have their own policies.</p>
 <h2>What you give us</h2><p><b>Free course sign-up.</b> When you fill in the form, we collect your first name, your email address and the fact that you signed up on this site. We use it to send the 7-day course, your Skool invite and occasional related emails about our lessons and memberships. Every email has a way to unsubscribe.</p><p><b>Messages.</b> If you email us, we keep your address and message so we can reply.</p><p>Please don't send passwords, seed phrases, exchange logins or card numbers. We never need them.</p>
 <h2>What is collected automatically</h2><p>The site is hosted on GitHub Pages and may be delivered through Cloudflare. They process technical details such as your IP address, browser type and the page requested to deliver and protect the site. We don't run our own analytics or advertising pixels on this site, and our own code doesn't set cookies.</p>
-<h2>Outside services on our pages</h2><ul><li><b>Google</b> receives and stores the sign-up form through Google Apps Script, and is used to send our email. See <a href="https://policies.google.com/privacy" {OUT}>Google's privacy policy</a>.</li><li><b>TradingView</b> supplies the charts, prices and calendar. See <a href="https://www.tradingview.com/privacy-policy/" {OUT}>TradingView's privacy policy</a>.</li><li><b>YouTube</b> supplies the video player, in its privacy-enhanced mode. It may use cookies or similar storage when you press play.</li><li><b>Alternative.me</b> supplies the Fear &amp; Greed Index.</li></ul><p>Your browser contacts these services directly when a page uses them, so they can see your IP address and browser details. They may use cookies under their own policies.</p>
+<h2>Outside services on our pages</h2><ul><li><b>Google</b> receives and stores the sign-up form through Google Apps Script, and is used to send our email. See <a href="https://policies.google.com/privacy" {OUT}>Google's privacy policy</a>.</li><li><b>TradingView</b> supplies the charts, prices and calendar. See <a href="https://www.tradingview.com/privacy-policy/" {OUT}>TradingView's privacy policy</a>.</li><li><b>YouTube</b> supplies the video player, in its privacy-enhanced mode. It may use cookies or similar storage when you press play.</li><li><b>Alternative.me</b> supplies the Fear &amp; Greed Index.</li><li><b>Coinbase</b> supplies the XRP price in the XRP calculator. The numbers you type into the calculator stay in your browser.</li></ul><p>Your browser contacts these services directly when a page uses them, so they can see your IP address and browser details. They may use cookies under their own policies.</p>
 <h2>How information is shared</h2><p>We don't sell your personal information. We share it only with the service providers that help us run the site and send email, when the law requires it, or to protect our rights or the safety of others.</p>
 <h2>Memberships and affiliate links</h2><p>Skool, Whop and similar platforms handle accounts and payments. We can see the membership details they show to creators, but not your card number. Some links carry a referral code that tells a partner you came from us. They don't include your name or email. See the <a href="/disclaimer/#affiliate">affiliate disclosure</a>.</p>
 <h2>How long we keep it, and your choices</h2><p>We keep sign-up details while you're subscribed and for as long afterward as we need them to honor your unsubscribe request, keep business records and meet legal duties. You can ask to see, correct or delete your information by emailing <a href="mailto:{EMAIL}?subject=Privacy%20request">{EMAIL}</a>. Depending on where you live, you may have further rights under local law.</p>
@@ -305,16 +337,16 @@ policy('/disclaimer/', 'Risk and Affiliate Disclosure', "Josh's Finance is for e
 <h2>You can lose money</h2><p>Crypto and stocks can fall quickly, and some assets go to zero. Options, futures and leverage can lose more than you first put in. Don't trade with money you can't afford to lose.</p>
 <h2>Analysis can be wrong</h2><p>No chart pattern, indicator, alert or AI tool predicts the future. A setup in a video may be out of date by the time you watch it. Past performance doesn't guarantee future results, and we don't promise any result.</p>
 <h2>We may own what we discuss</h2><p>Josh may hold or trade the coins and stocks covered on the channel or this site, and those positions can change without notice.</p>
-<h2 id="affiliate">Affiliate links</h2><p>Some links on this site and in our videos and social posts are affiliate or referral links. We may earn a commission if you sign up, deposit or buy through them. On this site, the TradingView links are affiliate links and are marked. Offers from partners come with their own terms, limits and eligibility rules.</p>
+<h2 id="affiliate">Affiliate links</h2><p>Some links on this site and in our videos and social posts are affiliate or referral links. We may earn a commission if you sign up, deposit or buy through them. Affiliate links on this site are marked. Offers from partners come with their own terms, limits and eligibility rules.</p>
 <h2>Our own products</h2><p>BeforeTheTrade and BeforeTheAI are our brands. We earn money when you buy a paid membership.</p>
 <h2>Questions</h2><p>Email <a href="mailto:{EMAIL}?subject=Disclosure%20question">{EMAIL}</a>.</p>''')
 
 # ---------- 404, sitemap ----------
 open(ROOT + '/404.html', 'w').write('''<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Page not found | Josh's Finance</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css?v=2"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Page not found | Josh's Finance</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css?v=3"></head>
 <body><main class="w top"><h1>Page not found</h1><p>That page isn't here. Try the <a href="/">home page</a>, <a href="/news/">today's news</a> or <a href="/markets/">live prices</a>.</p></main></body></html>
 ''')
 news_day = (NEWS['updated'] or EDITED)[:10]
-urls = [('/', news_day), ('/about/', EDITED), ('/news/', news_day), ('/markets/', EDITED), ('/ai/', news_day), ('/free/', EDITED), ('/courses/', EDITED), ('/contact/', EDITED), ('/privacy/', EDITED), ('/terms/', EDITED), ('/disclaimer/', EDITED)]
+urls = [('/', news_day), ('/about/', EDITED), ('/news/', news_day), ('/markets/', EDITED), ('/xrp-calculator/', EDITED), ('/ai/', news_day), ('/free/', EDITED), ('/courses/', EDITED), ('/contact/', EDITED), ('/privacy/', EDITED), ('/terms/', EDITED), ('/disclaimer/', EDITED)]
 open(ROOT + '/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n' for u, d in urls) + '</urlset>\n')
 print('built', len(urls), 'pages')
