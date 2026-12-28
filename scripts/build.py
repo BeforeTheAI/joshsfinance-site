@@ -95,7 +95,7 @@ def page(path, title, desc, body, kind='WebPage', extra=(), og='og.jpg', robots=
 <div><h2>Learn</h2><ul><li><a href="/courses/">All courses</a></li><li><a href="/free/">Free 7-day course</a></li><li><a href="/xrp-news/">XRP news today</a></li><li><a href="/videos/">Video guides</a></li><li><a href="/xrp-calculator/">XRP calculator</a></li><li><a href="/partners/">Free private Discord</a></li><li><a href="{SKOOL}" {OUT}>Free trading Skool</a></li><li><a href="{AISKOOL}" {OUT}>Free AI Skool</a></li><li><a href="https://beforethetrade.com/">BeforeTheTrade</a></li><li><a href="https://beforetheai.com/">BeforeTheAI</a></li></ul></div>
 <div><h2>Site</h2><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/terms/">Terms of service</a></li><li><a href="/disclaimer/">Risk and affiliate disclosure</a></li></ul></div></div>
 <p class="legal">For education and entertainment only. Not financial advice. Trading involves risk, including the loss of money. Charts and market data by <a href="https://www.tradingview.com/" {OUT}>TradingView</a>. Prices may be delayed. © 2026 Josh's Finance LLC</p></div></footer>
-<script src="/app.js?v=4" defer></script>{'<script src="/contact.js" defer></script>' if path == '/contact/' else ''}
+<script src="/app.js?v=5" defer></script>{'<script src="/contact.js" defer></script>' if path == '/contact/' else ''}
 </body>
 </html>
 '''
