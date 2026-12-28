@@ -13,6 +13,7 @@ EMAIL = 'josh@joshsfinance.com'
 SKOOL = 'https://www.skool.com/beforethetrade-6948/about'
 PREMIUM = 'https://www.skool.com/beforethetrade-2573/about'
 AISKOOL = 'https://www.skool.com/beforetheai-6063/about'
+AIPREMIUM = 'https://www.skool.com/beforetheai-7069/about'
 AICOURSE = 'https://beforetheai.com/?src=jfsite#join'
 TV = 'https://www.tradingview.com/?aff_id=113586'
 SOCIAL = [
@@ -27,7 +28,7 @@ e = lambda s: html.escape(str(s), quote=True)
 NEWS = json.load(open(f'{ROOT}/data/news.json')) if os.path.exists(f'{ROOT}/data/news.json') else {'updated': None, 'items': []}
 
 # ---------- shared pieces ----------
-NAV = [('/about/', 'About'), ('/news/', 'News'), ('/markets/', 'Prices'), ('/ai/', 'AI'), ('/contact/', 'Contact')]
+NAV = [('/courses/', 'Courses'), ('/about/', 'About'), ('/news/', 'News'), ('/markets/', 'Prices'), ('/ai/', 'AI'), ('/contact/', 'Contact')]
 CSP = ("default-src 'none'; script-src 'self' https://s3.tradingview.com; style-src 'self' 'unsafe-inline'; font-src 'self'; "
        "img-src 'self' data: https://*.tradingview.com; connect-src 'self' https://api.alternative.me https://script.google.com https://script.googleusercontent.com; "
        "frame-src https://*.tradingview.com https://*.tradingview-widget.com https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests")
@@ -76,7 +77,7 @@ def page(path, title, desc, body, kind='WebPage', extra=(), og='og.jpg', robots=
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=1">
+<link rel="stylesheet" href="/style.css?v=2">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
@@ -90,10 +91,10 @@ def page(path, title, desc, body, kind='WebPage', extra=(), og='og.jpg', robots=
 <footer class="site"><div class="w"><div class="fcols">
 <div><h2>Josh's Finance</h2><p>Crypto, stocks and AI, explained by Josh.</p><p><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 <div><h2>Follow</h2><ul>{foot}</ul></div>
-<div><h2>Learn</h2><ul><li><a href="/free/">Free 7-day course</a></li><li><a href="{SKOOL}" {OUT}>Free trading Skool</a></li><li><a href="{AISKOOL}" {OUT}>Free AI Skool</a></li><li><a href="https://beforethetrade.com/">BeforeTheTrade</a></li><li><a href="https://beforetheai.com/">BeforeTheAI</a></li></ul></div>
+<div><h2>Learn</h2><ul><li><a href="/courses/">All courses</a></li><li><a href="/free/">Free 7-day course</a></li><li><a href="{SKOOL}" {OUT}>Free trading Skool</a></li><li><a href="{AISKOOL}" {OUT}>Free AI Skool</a></li><li><a href="https://beforethetrade.com/">BeforeTheTrade</a></li><li><a href="https://beforetheai.com/">BeforeTheAI</a></li></ul></div>
 <div><h2>Site</h2><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/terms/">Terms of service</a></li><li><a href="/disclaimer/">Risk and affiliate disclosure</a></li></ul></div></div>
 <p class="legal">For education and entertainment only. Not financial advice. Trading involves risk, including the loss of money. Market data and charts by <a href="{TV}" target="_blank" rel="noopener sponsored">TradingView</a> (affiliate link) and may be delayed. © 2026 Josh's Finance LLC</p></div></footer>
-<script src="/app.js?v=2" defer></script>
+<script src="/app.js?v=2" defer></script>{'<script src="/contact.js" defer></script>' if path == '/contact/' else ''}
 </body>
 </html>
 '''
@@ -145,6 +146,14 @@ OFFER = f'''<section class="offer" id="free"><div class="w"><div><h2>Learn to re
 FOLLOW = '<ul class="social">' + ''.join(f'<li><a href="{u}" {OUT}><b>{n}</b><span>{h}</span><small>{d}</small></a></li>' for n, u, h, d in SOCIAL) + '</ul>'
 def head(h1, lead): return f'<div class="w top"><h1>{h1}</h1><p>{lead}</p></div>'
 
+# ---------- course cards ----------
+TRADE_COURSES = [('btt-start', 'Trader Playbook: Start Here', 'Seven short lessons on stocks vs crypto, reading candles, sizing a position and writing your first trade plan. One small task in each.'), ('btt-challenge', '7-Day Chart Reading Challenge', 'One 10-minute chart task a day. By day 7 you can read trend, mark support and resistance, and write a full paper-trade plan.'), ('btt-cases', 'Market Case Studies', '28 real market calls from YouTube, grouped by the skill each one teaches. Watch one, take the method, try it on your own chart.')]
+AI_COURSES = [('ai-challenge', '7-Day AI Build Challenge', 'Build an assistant that knows your job in 20 to 30 minutes a day. Finish with a 60-second demo and a certificate for LinkedIn.'), ('ai-workshop', 'Claude Workshop', 'Six hands-on builds: a Project that knows your job, your first Skill, a one-page website, a research brief and more.'), ('ai-projects', '20 Proof Projects', 'Real AI builds you can finish in an evening and show your boss, a client or LinkedIn. Every one has a copy-paste prompt.')]
+def cards(items, url, pre):
+    return '<div class="cgrid">' + ''.join(f'<article class="course"><img src="/img/{i}.webp" alt="{e(t)} course cover" width="620" height="340" loading="lazy"><div><h3>{e(t)}</h3><p>{e(d)}</p><a class="btn" id="{pre}-{i}" href="{url}" {OUT}>Start free</a></div></article>' for i, t, d in items) + '</div>'
+def also(items): return '<ul class="also">' + ''.join(f'<li><b>{a}</b><span>{b}</span></li>' for a, b in items) + '</ul>'
+HOME_COURSES = cards([TRADE_COURSES[0], TRADE_COURSES[1]], SKOOL, 'home').replace('</div></article></div>', '</div></article>' + cards([AI_COURSES[0]], AISKOOL, 'home')[len('<div class="cgrid">'):])
+
 # ---------- home ----------
 page('/', "Josh's Finance | Crypto & Stock Analysis, News and Live Prices",
  "I'm Josh. I break down Bitcoin, XRP and stocks in plain English. Get live prices, today's hottest market news, AI prompts and a free 7-day trading course.",
@@ -157,10 +166,11 @@ f'''{TAPE}
 <section><div class="w"><div class="hd"><h2>Hottest market news right now</h2><a href="/news/">See all news</a></div>{stories(pick(['crypto', 'stocks'], 3))}<p class="note">Ranked by how new a story is and how many outlets are covering it. {UPDATED}</p></div></section>
 <section class="alt"><div class="w"><div class="hd"><h2>Current crypto and stock prices</h2><a href="/markets/">Open charts and the full dashboard</a></div>{PRICES}</div></section>
 {OFFER}
-<section><div class="w vid"><div><h2>Watch my latest breakdown</h2><p>I cover Bitcoin, XRP and the stocks people are talking about: key levels, catalysts and what would prove me wrong. This player always starts with my newest upload.</p><a class="btn" href="https://www.youtube.com/@JoshsFinance?sub_confirmation=1" {OUT}>Subscribe on YouTube</a></div>
+<section id="courses"><div class="w"><div class="hd"><h2>Free courses you can start today</h2><a href="/courses/">See all courses</a></div>{HOME_COURSES}</div></section>
+<section class="alt"><div class="w vid"><div><h2>Watch my latest breakdown</h2><p>I cover Bitcoin, XRP and the stocks people are talking about: key levels, catalysts and what would prove me wrong. This player always starts with my newest upload.</p><a class="btn" href="https://www.youtube.com/@JoshsFinance?sub_confirmation=1" {OUT}>Subscribe on YouTube</a></div>
 <iframe class="yt" loading="lazy" src="https://www.youtube-nocookie.com/embed/videoseries?list=UUHMV_QJnEK4bUZO_Y-YRaWQ" title="Latest videos from Josh's Finance" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></section>
-<section class="alt"><div class="w split"><div><h2>Let AI do the homework, not the thinking</h2><p>AI is good at reading a long earnings report or arguing the other side of your trade. It's bad at knowing today's price and it can't predict the next one. I'll show you where it helps.</p><a class="btn" href="/ai/">See the AI prompts</a></div><div><h3>AI headlines</h3>{stories(pick(['ai'], 4))}</div></div></section>
-<section id="follow"><div class="w"><h2>Follow me</h2>{FOLLOW}</div></section>''')
+<section><div class="w split"><div><h2>Let AI do the homework, not the thinking</h2><p>AI is good at reading a long earnings report or arguing the other side of your trade. It's bad at knowing today's price and it can't predict the next one. I'll show you where it helps.</p><a class="btn" href="/ai/">See the AI prompts</a></div><div><h3>AI headlines</h3>{stories(pick(['ai'], 4))}</div></div></section>
+<section class="alt" id="follow"><div class="w"><h2>Follow me</h2>{FOLLOW}</div></section>''')
 
 # ---------- about ----------
 page('/about/', "About Josh | Josh's Finance",
@@ -235,11 +245,28 @@ f'''<section class="offer first"><div class="w"><div><h1>Free 7-day trading cour
 <div><h3>Premium Skool</h3><strong>$69 <small>a month</small></strong><ul class="ticks"><li>The full 41-lesson Trader Playbook</li><li>Private Discord with trade alerts and daily analysis</li><li>4 invite-only TradingView indicators</li><li>65 cheat sheets and 60 AI trading prompts</li><li>Weekly Sunday live with me</li></ul><a class="btn line" href="{PREMIUM}" {OUT}>See Premium</a></div></div><p class="note">Premium is billed by Skool. The checkout page shows the current price and terms. Results are never guaranteed.</p></div></section>
 <section><div class="w faq"><h2>Questions</h2><details><summary>Is it really free?</summary><p>Yes. The email course and the free Skool cost nothing and don't ask for a card. Premium is optional.</p></details><details><summary>Do I need any experience?</summary><p>No. Day 1 starts from the beginning, and you don't need to place a trade to follow along.</p></details><details><summary>Will you tell me what to buy?</summary><p>No. You'll learn how to read a chart and build a plan. What you do with your money is your decision.</p></details><details><summary>How do I stop the emails?</summary><p>Use the unsubscribe link in any email, or <a href="/contact/">contact me</a>.</p></details></div></section>''')
 
+# ---------- courses ----------
+COURSE_LD = {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': n + 1, 'item': {'@type': 'Course', 'name': t, 'description': d, 'url': SITE + '/courses/', 'provider': {'@id': SITE + '/#org'}}} for n, (i, t, d) in enumerate(TRADE_COURSES + AI_COURSES)]}
+page('/courses/', "Free Trading and AI Courses by Josh | Josh's Finance",
+ "Free courses from Josh on reading charts, managing risk and using AI, plus the full 41-lesson Trader Playbook and AI Operator course when you want more.",
+f'''<div class="w top"><h1>My courses, all in one place</h1><p>I teach two things: how to read a market, and how to put AI to work. Both start free, and both make you do something instead of just watching me talk.</p>
+<div class="acts"><a class="btn" href="#trading">Learn to trade</a><a class="btn line" href="#ai">Learn AI</a></div>
+<dl class="facts"><div><dt>YouTube subscribers</dt><dd>{SUBS}</dd></div><div><dt>real market calls to study, free</dt><dd>28</dd></div><div><dt>AI projects to build, free</dt><dd>20</dd></div><div><dt>to start, no card</dt><dd>$0</dd></div></dl></div>
+<section class="alt" id="trading"><div class="w"><h2>Learn to trade stocks and crypto</h2><p class="sub">Free inside my BeforeTheTrade Skool. Want lessons by email instead? <a href="/free/">Get the free 7-day course</a>.</p>{cards(TRADE_COURSES, SKOOL, 'trade')}</div></section>
+<section id="premium"><div class="w"><h2>Ready for the full Trader Playbook?</h2><p class="sub">Premium is the whole system, plus people to practice it with.</p><div class="prem"><div><img src="/img/btt-playbook.webp" width="620" height="340" loading="lazy" alt="Trader Playbook full course cover"><strong class="cost">$69 <small>a month, cancel anytime</small></strong><p>Join the free Skool first and you can read one full Premium lesson before you decide.</p><p class="status"><b>What's ready today:</b> all 34 Premium lessons are written and live. I add the lesson videos as I record them.</p><div class="acts"><a class="btn" id="premium-join" href="{PREMIUM}" {OUT}>Join Premium</a><a class="btn line" id="premium-try" href="{SKOOL}" {OUT}>Try a lesson free</a></div></div>{also([('Trader Playbook, full course', 'Technical analysis, stock and crypto fundamentals, trading with AI, risk, psychology and a capstone.'), ('Strategy Playbooks', 'Six rule-based setups with the trigger, the exit and the mistakes to avoid.'), ('TradingView Indicator Pack', 'Four invite-only indicators, with how to set up and use each one.'), ('AI for Trading', 'Eight hands-on lessons on using AI for news, research, screeners and journal reviews.'), ('AI Prompt Vault', '60 prompts and 12 step-by-step workflows for Claude, ChatGPT and Gemini.'), ('Crypto Deep Dive', 'Market cycles, tokenomics, leverage, on-chain data and keeping your coins secure.'), ('Cheat Sheets, Quizzes and Trader Levels', '65 cheat sheets, practice tests and a five-level roadmap that tells you what to learn next.'), ('Private Discord and a weekly live', 'Trade alerts, daily analysis and chart reviews with me on Sundays.')])}</div></div></section>
+<section class="alt" id="ai"><div class="w"><h2>Put AI to work</h2><p class="sub">Free inside my BeforeTheAI Skool. I'm an AWS Certified AI Practitioner and AI Business Strategist, and none of this needs coding.</p>{cards(AI_COURSES, AISKOOL, 'ai')}<p class="note">Want more? <a id="ai-premium" href="{AIPREMIUM}" {OUT}>BeforeTheAI Premium</a> is $29 a month for the first 50 members, then $49. <a href="https://beforetheai.com/courses">See what's in it</a>.</p></div></section>
+<section><div class="w vid"><div><h2>Not sure about me yet?</h2><p>Fair enough. Watch my newest video and see if you like how I explain things. I cover the bull case, the bear case and the price that would prove me wrong.</p><a class="btn line" href="/about/">More about me</a></div>
+<iframe class="yt" loading="lazy" src="https://www.youtube-nocookie.com/embed/videoseries?list=UUHMV_QJnEK4bUZO_Y-YRaWQ" title="Latest videos from Josh's Finance" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></section>
+<section class="alt"><div class="w faq"><h2>Before you join</h2>{'<details><summary>Can I see a Premium lesson before I pay?</summary><p>Yes. Join the free Skool and open "Go Premium: What You Unlock". It includes one full Premium lesson, free.</p></details><details><summary>I\'ve never placed a trade. Is this too advanced?</summary><p>No. The free lessons start from zero, and every task can be done on paper without risking money.</p></details><details><summary>Where do the courses live?</summary><p>On Skool, a community and course site that works in your browser or its phone app. You make a free account when you join.</p></details><details><summary>Will this make me money?</summary><p>Nobody can promise that. You\'ll learn how to read a chart, size a position and follow a plan. Trading involves risk and you can lose money.</p></details><details><summary>How do I cancel Premium?</summary><p>Cancel anytime in your Skool settings. Skool handles the billing, and its checkout page shows the current price and terms.</p></details>'}<p class="note">Something else? <a href="/contact/">Contact me</a>. Education only, not financial advice.</p></div></section>''', kind='CollectionPage', extra=[COURSE_LD])
+
 # ---------- contact ----------
 def mail(subject, label): return f'<a href="mailto:{EMAIL}?subject={subject.replace(" ", "%20")}">{label}</a>'
 page('/contact/', "Contact Josh | Josh's Finance", "Contact Josh's Finance about sponsorships, collaborations, your free course, Skool membership, privacy requests or a website problem.",
- head('Contact me', f'Email <a href="mailto:{EMAIL}">{EMAIL}</a>, or pick a topic below so your message has the right subject line.') +
-f'''<div class="w doc"><h2>Sponsorships and collaborations</h2><p>Tell me about your brand, the idea, your timeline and your budget. {mail("Sponsorship or collaboration", "Email about working together")}.</p>
+ head('Contact me', f'Email <a href="mailto:{EMAIL}">{EMAIL}</a>, or write your message below.') +
+f'''<div class="w doc"><form class="compose" data-compose data-user="josh" data-host="joshsfinance.com"><h2>Send a message</h2><p>Write it here, then send it from your own email so I can reply.</p>
+<label for="tp">What's it about?</label><select id="tp" name="topic"><option>Sponsorship or collaboration</option><option>Course or Skool help</option><option>Video idea</option><option>Privacy request</option><option>Website problem</option><option>Something else</option></select>
+<label for="ms">Your message</label><textarea id="ms" name="message" rows="5"></textarea>
+<div class="acts"><button class="btn" type="button" data-send="mail">Open in my email app</button><button class="btn line" type="button" data-send="gmail">Open in Gmail</button><button class="btn line" type="button" data-copy-mail>Copy the address</button></div><p class="say" role="status"></p></form><h2>Sponsorships and collaborations</h2><p>Tell me about your brand, the idea, your timeline and your budget. {mail("Sponsorship or collaboration", "Email about working together")}.</p>
 <h2>Free course or Skool help</h2><p>Didn't get Day 1, or can't get into the community? Include the email you signed up with. {mail("Course or Skool help", "Email for help")}.</p>
 <h2>Video ideas and questions</h2><p>Want a coin or stock covered? {mail("Video idea", "Send your idea")}, or comment on any <a href="https://www.youtube.com/@JoshsFinance" {OUT}>YouTube video</a>. I can't give personal financial advice.</p>
 <h2>Privacy requests and site problems</h2><p>To see, correct or delete your information, {mail("Privacy request", "send a privacy request")}. For a broken page or a wrong headline, {mail("Website problem", "report a problem")}.</p>
@@ -284,10 +311,10 @@ policy('/disclaimer/', 'Risk and Affiliate Disclosure', "Josh's Finance is for e
 
 # ---------- 404, sitemap ----------
 open(ROOT + '/404.html', 'w').write('''<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Page not found | Josh's Finance</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css?v=1"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Page not found | Josh's Finance</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css?v=2"></head>
 <body><main class="w top"><h1>Page not found</h1><p>That page isn't here. Try the <a href="/">home page</a>, <a href="/news/">today's news</a> or <a href="/markets/">live prices</a>.</p></main></body></html>
 ''')
 news_day = (NEWS['updated'] or EDITED)[:10]
-urls = [('/', news_day), ('/about/', EDITED), ('/news/', news_day), ('/markets/', EDITED), ('/ai/', news_day), ('/free/', EDITED), ('/contact/', EDITED), ('/privacy/', EDITED), ('/terms/', EDITED), ('/disclaimer/', EDITED)]
+urls = [('/', news_day), ('/about/', EDITED), ('/news/', news_day), ('/markets/', EDITED), ('/ai/', news_day), ('/free/', EDITED), ('/courses/', EDITED), ('/contact/', EDITED), ('/privacy/', EDITED), ('/terms/', EDITED), ('/disclaimer/', EDITED)]
 open(ROOT + '/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n' for u, d in urls) + '</urlset>\n')
 print('built', len(urls), 'pages')
