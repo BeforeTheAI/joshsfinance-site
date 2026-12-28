@@ -18,6 +18,7 @@
  document.addEventListener('click',function(e){
   var a=e.target.closest&&e.target.closest('a[href]');
   if(a&&(PAID.test(a.href)||FREE.test(a.href)))gtag('event','join_click',{plan:PAID.test(a.href)?'paid':'free',button:a.id||a.textContent.trim().slice(0,40)});
+  if(a&&a.closest('.news'))gtag('event','news_click',{source:a.hostname.replace(/^www\./,''),category:a.closest('li').dataset.cat});
   var b=e.target.closest&&e.target.closest('[data-send]');
   if(b){var m=document.getElementById('ms');if(m&&m.value.trim())gtag('event','contact_message',{method:b.dataset.send});}
  });
