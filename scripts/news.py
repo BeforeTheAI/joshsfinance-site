@@ -117,6 +117,7 @@ def main():
     keep.sort(key=lambda g: -g['score'])
     if not keep: print('No headlines collected, keeping the old file.'); return 0
     if [i['url'] for i in keep] == [i['url'] for i in old['items']]: print('Nothing new.'); return 0
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump({'updated': now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'items': keep}, open(OUT, 'w'), indent=1, ensure_ascii=False)
     print(len(keep), 'headlines saved'); return 0
 
