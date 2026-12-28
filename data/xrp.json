@@ -181,5 +181,20 @@
    "c": 0.9394
   }
  ],
- "items": []
+ "items": [
+  {
+   "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+   "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+   "source": "Decrypt",
+   "date": "2026-12-26T17:01:03Z",
+   "cat": "crypto"
+  },
+  {
+   "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+   "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+   "source": "The Block",
+   "date": "2026-12-24T17:01:02Z",
+   "cat": "crypto"
+  }
+ ]
 }
