@@ -108,11 +108,11 @@ def tv(widget, height, **cfg):
             f'<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-{widget}.js" async>{json.dumps({**base, **cfg})}</script></div>')
 
 COINS = [('BITSTAMP:BTCUSD', 'Bitcoin'), ('BITSTAMP:XRPUSD', 'XRP'), ('BITSTAMP:ETHUSD', 'Ethereum'), ('COINBASE:SOLUSD', 'Solana'),
-         ('COINBASE:DOGEUSD', 'Dogecoin'), ('COINBASE:ADAUSD', 'Cardano'), ('COINBASE:LINKUSD', 'Chainlink')]
+         ('COINBASE:DOGEUSD', 'Dogecoin'), ('COINBASE:ADAUSD', 'Cardano'), ('COINBASE:LINKUSD', 'Chainlink'), ('COINBASE:XLMUSD', 'Stellar'), ('COINBASE:LTCUSD', 'Litecoin')]
 STOCKS = [('NASDAQ:NVDA', 'Nvidia'), ('NASDAQ:TSLA', 'Tesla'), ('NASDAQ:SPCX', 'SpaceX'), ('NASDAQ:PLTR', 'Palantir'),
-          ('NASDAQ:AAPL', 'Apple'), ('NASDAQ:MSFT', 'Microsoft'), ('NASDAQ:AMZN', 'Amazon')]
+          ('NASDAQ:AAPL', 'Apple'), ('NASDAQ:MSFT', 'Microsoft'), ('NASDAQ:AMZN', 'Amazon'), ('NASDAQ:GOOGL', 'Alphabet'), ('NASDAQ:META', 'Meta')]
 def quotes(name, syms):
-    return tv('market-quotes', 470, showSymbolLogo=True, symbolsGroups=[{'name': name, 'symbols': [{'name': s, 'displayName': n} for s, n in syms]}])
+    return tv('market-quotes', 356, showSymbolLogo=True, symbolsGroups=[{'name': name, 'symbols': [{'name': s, 'displayName': n} for s, n in syms]}])
 PRICES = (f'<div class="two"><div><h3>Crypto</h3><div class="box">{quotes("Crypto", COINS)}</div></div><div><h3>Stocks</h3><div class="box">{quotes("Stocks", STOCKS)}</div></div></div>')
 TAPE = '<div class="tape">' + tv('ticker-tape', 46, displayMode='adaptive', showSymbolLogo=True, symbols=[{'proName': s, 'title': n} for s, n in
         COINS[:4] + [('FOREXCOM:SPXUSD', 'S&P 500')] + STOCKS[:4]]) + '</div>'
