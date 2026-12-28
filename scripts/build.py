@@ -76,7 +76,7 @@ def page(path, title, desc, body, kind='WebPage', extra=(), og='og.jpg', robots=
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=6">
+<link rel="stylesheet" href="/style.css?v=7">
 <script type="application/ld+json">{ld}</script>
 <script src="/track.js" defer></script>
 <script src="/motion.js" defer></script>
@@ -135,7 +135,7 @@ def pick(cats, per):
 UPDATED = f'Last new headline added <time datetime="{NEWS["updated"]}">{stamp(NEWS["updated"]).strftime("%b %-d, %Y")}</time>.' if NEWS['updated'] else ''
 
 def form(n):
-    return f'''<div class="signup"><form data-signup novalidate><h3>Get Day 1 in your inbox</h3><p>One 10-minute lesson a day for 7 days. No card needed.</p>
+    return f'''<div class="signup" id="signup{n}"><form data-signup novalidate><h3>Get Day 1 in your inbox</h3><p>One 10-minute lesson a day for 7 days. No card needed.</p>
 <label for="n{n}">First name</label><input id="n{n}" name="name" autocomplete="given-name" required>
 <label for="m{n}">Email</label><input id="m{n}" name="email" type="email" autocomplete="email" required>
 <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -144,8 +144,14 @@ def form(n):
 <div class="done" role="status" hidden><h3>You're in.</h3><p>Day 1 is on its way. Check Promotions if you don't see it. Next, join the free Skool, where the lessons, indicators and chart reviews live.</p><a class="btn dark" href="{SKOOL}" {OUT}>Join the free Skool</a></div>
 <noscript><p><a href="https://free.beforethetrade.com/">Sign up on the course page</a></p></noscript></div>'''
 SKOOL_LIST = '''<ul class="ticks"><li>Trader Playbook, Modules 0 and 1</li><li>7-Day Chart Reading Challenge</li><li>28 market case studies on video</li><li>6 free TradingView indicators</li><li>Starter kit with AI prompts and 5 cheat sheets</li></ul>'''
+DAYS = [('Read a chart in 5 minutes', 'Three questions to answer on any chart before you think about buying.'), ('Risk sizing', 'How to work out a position size so one trade never sinks you.'),
+        ('Catalysts', "Earnings, CPI, jobs and Fed days, and how to plan around them."), ('AI market homework', 'A prompt that turns an earnings report into a one-minute brief.'),
+        ('Your first trade plan', 'Entry, stop, target and size, written down before you click buy.'), ("What's next", 'Where to keep learning for free.')]
+PLAN = ('<div class="get"><h3>What you get each day</h3><ol class="days"><li class="now"><h4>Welcome email</h4><p>Your invite to the free Skool, so you can follow along.</p></li>'
+        + ''.join(f'<li><h4>{e(a)}</h4><p>{e(b)}</p></li>' for a, b in DAYS)
+        + '<li class="go"><p>Seven emails, about 10 minutes a day.</p><a class="btn dark" href="#signup1">Get Day 1 free</a></li></ol></div>')
 OFFER = f'''<section class="offer" id="free"><div class="w"><div><h2>Learn to read a chart in 7 days, free</h2><p>Trend, support and resistance, risk sizing, catalysts and how to use AI for the homework. By the end you'll have written a trade plan.</p>
-<h3>Then keep going in the free Skool</h3>{SKOOL_LIST}<p><a class="btn line" href="{SKOOL}" {OUT}>Join the free Skool</a></p></div>{form(1)}</div></section>'''
+<h3>You also get the free Skool</h3>{SKOOL_LIST}<p><a class="btn line" href="{SKOOL}" {OUT}>Join the free Skool</a></p></div>{form(1)}{PLAN}</div></section>'''
 FOLLOW = '<ul class="social">' + ''.join(f'<li><a href="{u}" {OUT}><b>{n}</b><span>{h}</span><small>{d}</small></a></li>' for n, u, h, d in SOCIAL) + '</ul>'
 def head(h1, lead): return f'<div class="w top"><h1>{h1}</h1><p>{lead}</p></div>'
 
@@ -167,8 +173,8 @@ f'''{TAPE}
 <p class="proof"><b>{SUBS}</b> people subscribe to Josh's Finance <a href="https://www.youtube.com/@JoshsFinance" {OUT}>on YouTube</a></p></div>
 <img src="/josh.webp" width="880" height="878" alt="Josh, creator of Josh's Finance, smiling with his arms crossed" fetchpriority="high"></div></section>
 <section><div class="w"><div class="hd"><h2>Hottest market news right now</h2><a href="/news/">See all news</a></div>{stories(pick(['crypto', 'stocks'], 3))}<p class="note">Ranked by how new a story is and how many outlets are covering it. {UPDATED}</p></div></section>
-<section class="alt"><div class="w"><div class="hd"><h2>Current crypto and stock prices</h2><a href="/markets/">Open charts and the full dashboard</a></div>{PRICES}<p class="note">Holding XRP? <a href="/xrp-calculator/">See what it could be worth with the XRP calculator</a>, or read <a href="/xrp-news/">XRP news today</a>.</p></div></section>
 {OFFER}
+<section class="alt"><div class="w"><div class="hd"><h2>Current crypto and stock prices</h2><a href="/markets/">Open charts and the full dashboard</a></div>{PRICES}<p class="note">Holding XRP? <a href="/xrp-calculator/">See what it could be worth with the XRP calculator</a>, or read <a href="/xrp-news/">XRP news today</a>.</p></div></section>
 <section id="courses"><div class="w"><div class="hd"><h2>Free courses you can start today</h2><a href="/courses/">See all courses</a></div>{HOME_COURSES}</div></section>
 <section class="alt"><div class="w vid"><div><h2>Watch my latest breakdown</h2><p>I cover Bitcoin, XRP and the stocks people are talking about: key levels, catalysts and what would prove me wrong. This player always starts with my newest upload.</p><a class="btn" href="https://www.youtube.com/@JoshsFinance?sub_confirmation=1" {OUT}>Subscribe on YouTube</a></div>
 <iframe class="yt" loading="lazy" src="https://www.youtube-nocookie.com/embed/videoseries?list=UUHMV_QJnEK4bUZO_Y-YRaWQ" title="Latest videos from Josh's Finance" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></section>
@@ -280,9 +286,6 @@ f'''<section class="flush"><div class="w"><h2>Four prompts to copy</h2><p class=
 <div><h3>Free AI guides</h3><ul class="links"><li><a href="https://beforetheai.com/guides/claude-projects">Set up a Claude Project</a></li><li><a href="https://beforetheai.com/guides/claude-skills">Claude Skills explained</a></li><li><a href="https://beforetheai.com/guides/claude-inbox-assistant">Use Claude as your inbox assistant</a></li><li><a href="https://beforethetrade.com/learn/ai-stock-analysis/">Use AI to analyze a stock</a></li><li><a href="https://www.youtube.com/@BeforeTheAI" {OUT}>Watch BeforeTheAI on YouTube</a></li></ul></div></div></section>''')
 
 # ---------- free ----------
-DAYS = [('Read a chart in 5 minutes', 'Three questions to answer on any chart before you think about buying.'), ('Risk sizing', 'How to work out a position size so one trade never sinks you.'),
-        ('Catalysts', "Earnings, CPI, jobs and Fed days, and how to plan around them."), ('AI market homework', 'A prompt that turns an earnings report into a one-minute brief.'),
-        ('Your first trade plan', 'Entry, stop, target and size, written down before you click buy.'), ("What's next", 'Where to keep learning for free.')]
 page('/free/', "Free 7-Day Trading Course for Beginners | Josh's Finance",
  "Sign up free: a 7-day email course on reading charts, sizing risk and using AI, plus the BeforeTheTrade Skool with lessons and 6 TradingView indicators.",
 f'''<section class="offer first"><div class="w"><div><h1>Free 7-day trading course</h1><p>One short lesson a day on stocks and crypto, written for beginners. You'll finish with a real trade plan instead of a hunch.</p>
@@ -445,7 +448,7 @@ page('/videos/', "Crypto & Stock Videos With the Math Written Out | Josh's Finan
 
 # ---------- 404, sitemap ----------
 open(ROOT + '/404.html', 'w').write('''<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Page not found | Josh's Finance</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css?v=6"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Page not found | Josh's Finance</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css?v=7"></head>
 <body><main class="w top"><h1>Page not found</h1><p>That page isn't here. Try the <a href="/">home page</a>, <a href="/news/">today's news</a> or <a href="/markets/">live prices</a>.</p></main></body></html>
 ''')
 news_day = (NEWS['updated'] or EDITED)[:10]
