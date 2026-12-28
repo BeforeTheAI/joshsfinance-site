@@ -29,7 +29,7 @@ NEWS = json.load(open(f'{ROOT}/data/news.json')) if os.path.exists(f'{ROOT}/data
 # ---------- shared pieces ----------
 NAV = [('/courses/', 'Courses'), ('/about/', 'About'), ('/news/', 'News'), ('/markets/', 'Prices'), ('/ai/', 'AI'), ('/contact/', 'Contact')]
 CSP = ("default-src 'none'; script-src 'self' https://s3.tradingview.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; "
-       "img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://*.tradingview.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://api.alternative.me https://api.coinbase.com https://script.google.com https://script.googleusercontent.com; "
+       "img-src 'self' data: https://i.ytimg.com https://*.google-analytics.com https://*.googletagmanager.com https://*.tradingview.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://api.alternative.me https://api.coinbase.com https://script.google.com https://script.googleusercontent.com; "
        "frame-src https://*.tradingview.com https://*.tradingview-widget.com https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests")
 ORG = {'@type': 'Organization', '@id': SITE + '/#org', 'name': "Josh's Finance", 'legalName': "Josh's Finance LLC", 'url': SITE + '/',
        'logo': SITE + '/apple-touch-icon.png', 'email': EMAIL, 'founder': {'@id': SITE + '/#josh'},
@@ -76,7 +76,7 @@ def page(path, title, desc, body, kind='WebPage', extra=(), og='og.jpg', robots=
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=5">
+<link rel="stylesheet" href="/style.css?v=6">
 <script type="application/ld+json">{ld}</script>
 <script src="/track.js" defer></script>
 <script src="/motion.js" defer></script>
@@ -92,7 +92,7 @@ def page(path, title, desc, body, kind='WebPage', extra=(), og='og.jpg', robots=
 <footer class="site"><div class="w"><div class="fcols">
 <div><h2>Josh's Finance</h2><p>Crypto, stocks and AI, explained by Josh.</p><p><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 <div><h2>Follow</h2><ul>{foot}</ul></div>
-<div><h2>Learn</h2><ul><li><a href="/courses/">All courses</a></li><li><a href="/free/">Free 7-day course</a></li><li><a href="/xrp-calculator/">XRP calculator</a></li><li><a href="/partners/">Free private Discord</a></li><li><a href="{SKOOL}" {OUT}>Free trading Skool</a></li><li><a href="{AISKOOL}" {OUT}>Free AI Skool</a></li><li><a href="https://beforethetrade.com/">BeforeTheTrade</a></li><li><a href="https://beforetheai.com/">BeforeTheAI</a></li></ul></div>
+<div><h2>Learn</h2><ul><li><a href="/courses/">All courses</a></li><li><a href="/free/">Free 7-day course</a></li><li><a href="/xrp-news/">XRP news today</a></li><li><a href="/videos/">Video guides</a></li><li><a href="/xrp-calculator/">XRP calculator</a></li><li><a href="/partners/">Free private Discord</a></li><li><a href="{SKOOL}" {OUT}>Free trading Skool</a></li><li><a href="{AISKOOL}" {OUT}>Free AI Skool</a></li><li><a href="https://beforethetrade.com/">BeforeTheTrade</a></li><li><a href="https://beforetheai.com/">BeforeTheAI</a></li></ul></div>
 <div><h2>Site</h2><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/terms/">Terms of service</a></li><li><a href="/disclaimer/">Risk and affiliate disclosure</a></li></ul></div></div>
 <p class="legal">For education and entertainment only. Not financial advice. Trading involves risk, including the loss of money. Charts and market data by <a href="https://www.tradingview.com/" {OUT}>TradingView</a>. Prices may be delayed. © 2026 Josh's Finance LLC</p></div></footer>
 <script src="/app.js?v=3" defer></script>{'<script src="/contact.js" defer></script>' if path == '/contact/' else ''}
@@ -167,7 +167,7 @@ f'''{TAPE}
 <p class="proof"><b>{SUBS}</b> people subscribe to Josh's Finance <a href="https://www.youtube.com/@JoshsFinance" {OUT}>on YouTube</a></p></div>
 <img src="/josh.webp" width="880" height="878" alt="Josh, creator of Josh's Finance, smiling with his arms crossed" fetchpriority="high"></div></section>
 <section><div class="w"><div class="hd"><h2>Hottest market news right now</h2><a href="/news/">See all news</a></div>{stories(pick(['crypto', 'stocks'], 3))}<p class="note">Ranked by how new a story is and how many outlets are covering it. {UPDATED}</p></div></section>
-<section class="alt"><div class="w"><div class="hd"><h2>Current crypto and stock prices</h2><a href="/markets/">Open charts and the full dashboard</a></div>{PRICES}<p class="note">Holding XRP? <a href="/xrp-calculator/">See what it could be worth with the XRP calculator</a>.</p></div></section>
+<section class="alt"><div class="w"><div class="hd"><h2>Current crypto and stock prices</h2><a href="/markets/">Open charts and the full dashboard</a></div>{PRICES}<p class="note">Holding XRP? <a href="/xrp-calculator/">See what it could be worth with the XRP calculator</a>, or read <a href="/xrp-news/">XRP news today</a>.</p></div></section>
 {OFFER}
 <section id="courses"><div class="w"><div class="hd"><h2>Free courses you can start today</h2><a href="/courses/">See all courses</a></div>{HOME_COURSES}</div></section>
 <section class="alt"><div class="w vid"><div><h2>Watch my latest breakdown</h2><p>I cover Bitcoin, XRP and the stocks people are talking about: key levels, catalysts and what would prove me wrong. This player always starts with my newest upload.</p><a class="btn" href="https://www.youtube.com/@JoshsFinance?sub_confirmation=1" {OUT}>Subscribe on YouTube</a></div>
@@ -244,7 +244,7 @@ f'''<section class="flush"><div class="w calc" id="xc" data-supply="{SUPPLY}"><f
 <section class="alt"><div class="w"><h2>What XRP would be worth at each price</h2><p class="sub">Find the price on the left, then the amount you hold.</p><div class="scroll" tabindex="0" role="region" aria-label="XRP value table"><table><thead><tr><th scope="col">XRP price</th>{''.join(f'<th scope="col">{h:,} XRP</th>' for h in HOLD)}<th scope="col">Market cap needed</th></tr></thead><tbody>{worth}</tbody></table></div></div></section>
 <section><div class="w"><h2>How much XRP to be a millionaire?</h2><p class="sub">It depends on the price, and the higher prices need XRP to be worth far more than it is now.</p><div class="scroll" tabindex="0" role="region" aria-label="XRP needed for one million dollars"><table><thead><tr><th scope="col">XRP price</th><th scope="col">XRP needed for $1 million</th><th scope="col">Market cap needed</th></tr></thead><tbody>{need}</tbody></table></div></div></section>
 <section class="alt slim nogap"><div class="w split"><div><h2>Turn a target into a plan</h2><p>My free 7-day course covers position size, stops and targets.</p></div><p><a class="btn" href="/free/">Get the free course</a></p></div></section>
-<section><div class="w faq"><h2>XRP calculator questions</h2>{''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in QA)}<p class="note"><a href="/markets/">See live XRP charts and prices</a></p></div></section>''',
+<section><div class="w faq"><h2>XRP calculator questions</h2>{''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in QA)}<p class="note"><a href="/xrp-news/">XRP news and key levels today</a> · <a href="/videos/is-5000-xrp-enough/">Is 5,000 XRP enough?</a> · <a href="/markets/">Live charts</a></p></div></section>''',
  extra=[{'@type': 'WebApplication', 'name': 'XRP Calculator', 'url': SITE + '/xrp-calculator/', 'applicationCategory': 'FinanceApplication', 'operatingSystem': 'Any', 'browserRequirements': 'Requires JavaScript', 'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}, 'publisher': {'@id': SITE + '/#org'}}])
 
 # ---------- partner offer ----------
@@ -356,12 +356,99 @@ policy('/disclaimer/', 'Risk and Affiliate Disclosure', "Josh's Finance is for e
 <h2>Our own products</h2><p>BeforeTheTrade and BeforeTheAI are our brands. We earn money when you buy a paid membership.</p>
 <h2>Questions</h2><p>Email <a href="mailto:{EMAIL}?subject=Disclosure%20question">{EMAIL}</a>.</p>''')
 
+# ---------- XRP news ----------
+# Prices and headlines refresh on their own (scripts/xrp.py). READ is Josh's own view: edit it when the view changes.
+XRPD = json.load(open(f'{ROOT}/data/xrp.json')) if os.path.exists(f'{ROOT}/data/xrp.json') else {'days': [], 'items': []}
+READ_DAY = '2026-12-28'
+READ = """<p>In my last XRP video I said a daily close back under $0.80 would make the breakout a fake-out. That happened on December 27, when XRP closed at $0.789. On December 28 it kept sliding and traded as low as $0.755 on Coinbase during the day.</p>
+<p>So the breakout failed for now. I want a daily close above $0.835, with spot buyers leading, before I call the next one real. On the way down, my levels are $0.771, then $0.735, then the $0.715 floor.</p>
+<h3>What's behind the move</h3>
+<ul><li><b>ETF money is weak.</b> US spot XRP ETFs took in $4.4 million on December 24, their <a href="https://coinedition.com/xrp-price-prediction-ripple-wins-regulatory-battles-so-why-does-xrp-keep-falling/" target="_blank" rel="noopener">first inflow since December 3</a>. December is still <a href="https://www.fxempire.com/forecasts/article/xrp-price-prediction-confirmed-liquidity-sweep-sets-stage-for-a-drop-to-0-70-1655770" target="_blank" rel="noopener">their worst month on record</a>, with about $31.7 million out.</li>
+<li><b>The whole market is red.</b> Bitcoin and Ethereum fell on December 28 too, but <a href="https://fool.com/investing/2026/12/28/why-xrp-is-falling-today" target="_blank" rel="noopener">XRP fell harder than both</a>.</li>
+<li><b>January 1 is next.</b> Ripple's escrow releases 1 billion XRP every month. Ripple usually locks most of it back up, so the headline sounds bigger than the new supply.</li></ul>"""
+LEVELS = [(.90, 'My upside target if $0.835 breaks'), (.835, 'A daily close above this confirms a breakout'), (.80, 'The level XRP lost on December 27'),
+          (.771, 'First stop on the way down'), (.735, 'December 22 low'), (.715, 'December 16 low and my floor')]
+def day(d, f='%b %-d'): return datetime.strptime(d, '%Y-%m-%d').strftime(f)
+XD = XRPD['days']
+if XD:
+    last, week, hi, lo = XD[0], XD[7], max(XD, key=lambda x: x['h']), min(XD, key=lambda x: x['l'])
+    move = (last['c'] / week['c'] - 1) * 100
+    xfacts = f"""<dl class="facts"><div><dt>last daily close, {day(last['d'])}</dt><dd>${last['c']:.3f}</dd></div><div><dt>over 7 days</dt><dd>{move:+.1f}%</dd></div><div><dt>30-day high, {day(hi['d'])}</dt><dd>${hi['h']:.3f}</dd></div><div><dt>30-day low, {day(lo['d'])}</dt><dd>${lo['l']:.3f}</dd></div></dl>"""
+    xlevels = ''.join(f'<tr><th scope="row">${p:.3f}</th><td>{"Below" if last["c"] < p else "Above"}</td><td class="why">{e(w)}</td></tr>' for p, w in LEVELS)
+    xcloses = ''.join(f'<tr><th scope="row">{day(x["d"])}</th><td>${x["c"]:.3f}</td><td>{(x["c"] / XD[k + 1]["c"] - 1) * 100:+.1f}%</td><td>${x["l"]:.3f}</td><td>${x["h"]:.3f}</td></tr>' for k, x in enumerate(XD[:7]))
+    XQA = [('What is the XRP price right now?', f'XRP closed at ${last["c"]:.3f} on {day(last["d"], "%B %-d, %Y")} (UTC, Coinbase). The chart on this page shows the live price.'),
+           ('What are the key XRP levels to watch?', 'Above price I watch $0.80, then $0.835, then about $0.90. Below it I watch $0.771, $0.735 and $0.715. I use daily closes, not quick spikes.'),
+           ('Does the monthly XRP escrow unlock push the price down?', 'Not by itself. One billion XRP is released on the first of each month, and Ripple has usually locked most of it again. What matters is how much stays out and whether buyers absorb it.'),
+           ('How often is this page updated?', 'Headlines are checked every hour and prices update after each daily close. My own read has a date on it, so you can see how fresh it is.')]
+    XRP_DAY = max([last['d'], READ_DAY] + [i['date'][:10] for i in XRPD['items']])
+    page('/xrp-news/', "XRP News Today: Price, Key Levels and Headlines | Josh's Finance",
+     "XRP news today in plain English: the latest close, the levels Josh is watching, ETF flows, the next escrow unlock and fresh XRP and Ripple headlines.",
+     f"""<div class="w top"><h1>XRP news today</h1><p>Where XRP closed, the levels I'm watching and the headlines behind the move.</p>{xfacts}</div>
+<section class="alt"><div class="w doc"><h2 style="margin-top:0">{"My read on XRP" if (stamp(last["d"] + "T00:00:00Z") - stamp(READ_DAY + "T00:00:00Z")).days < 7 else "My last read on XRP"}</h2><p class="note" style="margin:0 0 14px">By <a href="/about/">Josh</a>, written <time datetime="{READ_DAY}T21:00:00Z">{day(READ_DAY, '%B %-d, %Y')}</time></p>{READ}</div></section>
+<section><div class="w"><h2>XRP levels I'm watching</h2><p class="sub">Compared with the last daily close of ${last['c']:.3f}. Levels were set in my December 25 video.</p><div class="scroll" tabindex="0" role="region" aria-label="XRP price levels"><table><thead><tr><th scope="col">Level</th><th scope="col">Last close is</th><th scope="col" class="why">Why it matters</th></tr></thead><tbody>{xlevels}</tbody></table></div></div></section>
+<section class="alt"><div class="w"><h2>Live XRP chart</h2><div class="box">{tv('symbol-overview', 420, symbols=[['XRP', 'BITSTAMP:XRPUSD|3M']], chartOnly=False)}</div></div></section>
+<section><div class="w"><div class="hd"><h2>Latest XRP and Ripple headlines</h2><a href="/news/">See all market news</a></div>{stories(XRPD['items'])}<p class="note">Headlines link to the original publishers. A headline here is not an endorsement or a trade idea.</p></div></section>
+<section class="alt"><div class="w vid"><div><h2>Watch: is the $0.80 breakout real?</h2><p>I go through who was buying, what stopped XRP at $0.83 and what would prove the breakout wrong.</p><a class="btn" href="/videos/">See more videos</a></div>
+<iframe class="yt" loading="lazy" src="https://www.youtube-nocookie.com/embed/du2nejtlUfg" title="XRP Price Prediction: Is the $0.80 Breakout Real?" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></section>
+<section><div class="w"><h2>XRP daily closes this week</h2><div class="scroll" tabindex="0" role="region" aria-label="XRP daily closes"><table><thead><tr><th scope="col">Day (UTC)</th><th scope="col">Close</th><th scope="col">Change</th><th scope="col">Low</th><th scope="col">High</th></tr></thead><tbody>{xcloses}</tbody></table></div><p class="note">Prices from Coinbase. Holding XRP? Use the <a href="/xrp-calculator/">XRP calculator</a> or read <a href="/videos/is-5000-xrp-enough/">Is 5,000 XRP enough?</a></p></div></section>
+<section class="alt"><div class="w faq"><h2>XRP questions</h2>{''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in XQA)}</div></section>""", kind='CollectionPage')
+
+# ---------- videos: one page per video ----------
+# To add one: copy an entry. 'secs' is the length, 'up' the upload time, 'ch' the chapters as (seconds, label).
+VIDEOS = [
+ {'slug': 'is-5000-xrp-enough', 'id': '0nPMeljm0qc', 'yt': 'Is 5,000 XRP Enough? The $1M Math Needs $200 XRP', 'secs': 408, 'up': '2026-12-06T17:45:04-08:00',
+  'h1': 'Is 5,000 XRP enough?', 'title': "Is 5,000 XRP Enough? The Math at $1, $10 and $200",
+  'desc': "5,000 XRP puts you in about the top 10% of XRP wallets, but it needs $200 XRP to reach $1 million. See the math at each price and what matters more.",
+  'card': 'Where 5,000 XRP ranks, what it is worth at each price and the XRP price it needs for $1 million.',
+  'lead': "It's enough to matter, but not enough to retire on. 5,000 XRP ranks in about the top 10% of XRP wallets. For it to be worth $1 million, XRP would need to reach $200.",
+  'ch': [(0, 'Is 5,000 XRP enough?'), (35, 'Where 5,000 XRP ranks among wallets'), (89, 'What it is worth at $1, $3.65 and $10'), (136, 'The market cap $10 XRP needs'), (171, 'Can 5,000 XRP make you a millionaire?'), (197, 'How long XRP took to make a new high'), (247, 'Why your average cost matters more'), (295, 'Where XRP was on December 6'), (325, 'What 5,000 XRP could be worth next'), (381, 'My answer in one line')],
+  'body': """<h2>What 5,000 XRP is worth at each price</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Value of 5,000 XRP"><table><thead><tr><th scope="col">XRP price</th><th scope="col">5,000 XRP</th><th scope="col">XRP market cap</th></tr></thead><tbody><tr><th scope="row">$0.77 (Dec 6)</th><td>$3,850</td><td>$49 billion</td></tr><tr><th scope="row">$1</th><td>$5,000</td><td>$64 billion</td></tr><tr><th scope="row">$3.65 (record)</th><td>$18,250</td><td>$232 billion</td></tr><tr><th scope="row">$10</th><td>$50,000</td><td>$635 billion</td></tr><tr><th scope="row">$200</th><td>$1,000,000</td><td>$12.7 trillion</td></tr></tbody></table></div>
+<p class="note">Market cap uses the 63.5 billion XRP in circulation on December 6, 2026. When XRP set its record in July 2025, fewer coins were circulating, so its actual peak was about $212 billion.</p>
+<h2>Where 5,000 XRP ranks</h2><p>The XRP Ledger had about 8.4 million funded accounts on December 4, 2026, and 86% of them held less than 1,000 XRP. The top 10% started at roughly 2,200 to 2,500 XRP and the top 5% at about 7,500. So 5,000 sits between the two.</p><p>Exchanges hold coins for many customers in a few wallets, so this ranks accounts, not people.</p>
+<h2>Your cost matters more than your coin count</h2><p>Picture two people who each hold 5,000 XRP. One paid $3.00 and the other paid $0.77. With XRP at $0.77, the first is down 74% and needs a 290% gain to break even. The second is up 30% if XRP reaches $1.</p><p>Same coins, completely different result. Before you buy more, work out your average cost and decide what you'd do in a big drop.</p>
+<h2>Plan for years, and for drops of 80%</h2><p>XRP peaked in January 2018 and didn't beat that high until July 2025, about seven and a half years later. If an 80% drop would force you to sell, 5,000 is too many for you.</p>
+<h2>Try your own number</h2><p>The <a href="/xrp-calculator/">XRP calculator</a> uses the live price and shows your profit at any target. For what's moving XRP now, see <a href="/xrp-news/">XRP news today</a>.</p>"""},
+ {'slug': '10000-in-sp-500-to-1-million', 'id': 'fekSh9WVpXE', 'yt': 'Is $10,000 in the S&P 500 Enough to Reach $1 Million?', 'secs': 590, 'up': '2026-12-25T13:00:27-08:00',
+  'h1': 'How long does $10,000 in the S&P 500 take to reach $1 million?', 'title': "$10,000 in the S&P 500: How Long to Reach $1 Million?",
+  'desc': "$10,000 in the S&P 500 takes about 48 years to reach $1 million at 10% a year. Adding $500 a month cuts it to 28. See the math at 7%, 8.9% and 10%.",
+  'card': 'How long it takes at 7%, 8.9% and 10% a year, and how much a monthly amount changes it.',
+  'lead': "About 48 years at 10% a year if you never add another dollar. Add $500 a month and it's about 28 years. What you keep adding matters far more than the first $10,000.",
+  'ch': [],
+  'body': """<h2>Years to reach $1 million, starting with $10,000</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Years to one million dollars"><table><thead><tr><th scope="col">You add each month</th><th scope="col">7% a year</th><th scope="col">8.9% a year</th><th scope="col">10% a year</th></tr></thead><tbody><tr><th scope="row">Nothing</th><td>68 years</td><td>54 years</td><td>48 years</td></tr><tr><th scope="row">$250</th><td>44 years</td><td>37 years</td><td>34 years</td></tr><tr><th scope="row">$500</th><td>36 years</td><td>30 years</td><td>28 years</td></tr><tr><th scope="row">$1,000</th><td>27 years</td><td>24 years</td><td>22 years</td></tr></tbody></table></div>
+<p class="note">Compound growth with monthly deposits, before taxes and fees. About 10% is the S&amp;P 500's long-run average with dividends reinvested, and 8.9% is its price-only growth since early 1995. Neither is a promise.</p>
+<h2>The first $10,000 isn't what gets you there</h2><p>Start with nothing, add $500 a month at 10%, and you reach $1 million in about 30 years. Starting with $10,000 saves you less than two years. The monthly habit does the heavy lifting.</p>
+<h2>The crashes you'd have to sit through</h2><ul><li><b>2000:</b> down 49%, and about seven years to get back on price alone.</li><li><b>2007:</b> down 57%, and about five and a half years.</li><li><b>2020:</b> down 34%, and back in about six months.</li><li><b>2022:</b> down 25%, and about two years.</li></ul><p>Since 1995, about 11% of 10-year holds ended lower on price, before dividends. No 20-year hold did.</p>
+<h2>A million later isn't a million today</h2><p>If prices rise 3% a year, $1 million in 28 years buys what about $437,000 buys now. If you want today's million, the goal has to be bigger.</p>
+<h2>What the same $10,000 would need in XRP</h2><p>At $0.81, $10,000 bought about 12,400 XRP. That only becomes $1 million if XRP reaches about $81, roughly 22 times its record high. With the S&amp;P 500 you're betting on time. With XRP you're betting on a price nobody has seen. Try it in the <a href="/xrp-calculator/">XRP calculator</a>.</p>
+<h2>Before you invest anything</h2><p>Deal with credit card debt and set aside emergency cash first. The worst time to sell is when you have to.</p>"""},
+]
+def clock(s): return f'{s // 60}:{s % 60:02d}'
+def vthumb(v): return f'https://i.ytimg.com/vi/{v["id"]}/hqdefault.jpg'
+for v in VIDEOS:
+    vurl, watch = f'{SITE}/videos/{v["slug"]}/', f'https://www.youtube.com/watch?v={v["id"]}'
+    vld = {'@type': 'VideoObject', '@id': vurl + '#video', 'name': v['yt'], 'description': v['desc'], 'thumbnailUrl': [vthumb(v)], 'uploadDate': v['up'],
+           'duration': f'PT{v["secs"] // 60}M{v["secs"] % 60}S', 'embedUrl': f'https://www.youtube-nocookie.com/embed/{v["id"]}', 'url': vurl, 'publisher': {'@id': SITE + '/#org'}}
+    others = ''.join(f'<li><a href="/videos/{o["slug"]}/">{e(o["h1"])}</a></li>' for o in VIDEOS if o is not v)
+    chapters = '<h2>Jump to a part of the video</h2><ul>' + ''.join(f'<li><a href="{watch}&amp;t={s}s" {OUT}>{clock(s)}</a> {e(t)}</li>' for s, t in v['ch']) + '</ul>' if v['ch'] else ''
+    page(f'/videos/{v["slug"]}/', v['title'] + " | Josh's Finance", v['desc'],
+     f"""<div class="w top"><h1>{e(v['h1'])}</h1><p>{e(v['lead'])}</p></div>
+<div class="w doc"><iframe class="yt" src="https://www.youtube-nocookie.com/embed/{v['id']}" title="{e(v['yt'])}" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<p class="note">By <a href="/about/">Josh</a>. Video published {day(v['up'][:10], '%B %-d, %Y')}. For education, not financial advice.</p>
+{v['body']}{chapters}<h2>Keep going</h2><ul>{others}<li><a href="/xrp-news/">XRP news today</a></li><li><a href="/free/">Free 7-day trading course</a></li></ul></div>""", extra=[vld])
+vcards = '<div class="cgrid">' + ''.join(f'<article class="course"><img src="{vthumb(v)}" alt="" width="480" height="360" loading="lazy" style="aspect-ratio:16/9;object-fit:cover"><div><h3>{e(v["h1"])}</h3><p>{e(v["card"])}</p><a class="btn" href="/videos/{v["slug"]}/" aria-label="Watch: {e(v["h1"])}">Watch and read</a></div></article>' for v in VIDEOS) + '</div>'
+page('/videos/', "Crypto & Stock Videos With the Math Written Out | Josh's Finance",
+ "Josh's best crypto and stock videos, each with the full math, tables and key points written out so you can check the numbers yourself.",
+ head('Videos, with the math written out', 'Each page has the video plus the numbers behind it, so you can check them yourself.') +
+ f"""<section class="flush"><div class="w">{vcards}<p class="note">New videos go up on <a href="https://www.youtube.com/@JoshsFinance" {OUT}>YouTube</a> first.</p></div></section>""", kind='CollectionPage')
+
 # ---------- 404, sitemap ----------
 open(ROOT + '/404.html', 'w').write('''<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Page not found | Josh's Finance</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css?v=5"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Page not found | Josh's Finance</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css?v=6"></head>
 <body><main class="w top"><h1>Page not found</h1><p>That page isn't here. Try the <a href="/">home page</a>, <a href="/news/">today's news</a> or <a href="/markets/">live prices</a>.</p></main></body></html>
 ''')
 news_day = (NEWS['updated'] or EDITED)[:10]
-urls = [('/', news_day), ('/about/', EDITED), ('/news/', news_day), ('/markets/', EDITED), ('/xrp-calculator/', EDITED), ('/partners/', EDITED), ('/ai/', news_day), ('/free/', EDITED), ('/courses/', EDITED), ('/contact/', EDITED), ('/privacy/', EDITED), ('/terms/', EDITED), ('/disclaimer/', EDITED)]
+urls = [('/', news_day), ('/about/', EDITED), ('/news/', news_day), ('/markets/', EDITED), ('/xrp-calculator/', EDITED), *([('/xrp-news/', XRP_DAY)] if XD else []), ('/videos/', EDITED), *[(f'/videos/{v["slug"]}/', EDITED) for v in VIDEOS], ('/partners/', EDITED), ('/ai/', news_day), ('/free/', EDITED), ('/courses/', EDITED), ('/contact/', EDITED), ('/privacy/', EDITED), ('/terms/', EDITED), ('/disclaimer/', EDITED)]
 open(ROOT + '/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n' for u, d in urls) + '</urlset>\n')
 print('built', len(urls), 'pages')
