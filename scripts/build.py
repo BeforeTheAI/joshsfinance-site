@@ -76,7 +76,7 @@ def page(path, title, desc, body, kind='WebPage', extra=(), og='og.jpg', robots=
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=7">
+<link rel="stylesheet" href="/style.css?v=8">
 <script type="application/ld+json">{ld}</script>
 <script src="/track.js" defer></script>
 <script src="/motion.js" defer></script>
@@ -399,6 +399,17 @@ if XD:
 # ---------- videos: one page per video ----------
 # To add one: copy an entry. 'secs' is the length, 'up' the upload time, 'ch' the chapters as (seconds, label).
 VIDEOS = [
+ {'slug': 'can-xrp-10x-again', 'id': '5NENZamhhSg', 'yt': 'Can XRP 10x Again? 3 Cycles Say Only From the Bottom', 'secs': 609, 'up': '2026-12-14T19:45:29-08:00', 'h1': 'Can XRP 10x again?', 'title': 'Can XRP 10x Again? What 3 Past Cycles Show', 'desc': 'XRP gained 10x or more in all three cycles since 2017, but only from a bear market bottom. See each run, the price a 10x needs and the levels to watch.', 'card': 'What XRP did in its last three cycles, what a 10x needs and why the starting price matters.', 'lead': 'It has before. XRP gained more than 10x in all three cycles since 2017, but every run started at the very bottom of a bear market. The starting price matters more than the target.', 'ch': [(0, 'Could XRP 10x again?'), (27, 'How many XRP cycles did 10x?'), (80, 'Where XRP was on December 14'), (129, 'What a 10x needs'), (266, 'Is this bottom deep enough?'), (326, 'Are new XRP buyers showing up?'), (421, 'Support and resistance levels'), (490, 'The three steps to a 10x'), (579, 'My answer')],
+  'body': """<h2>Every XRP cycle since 2017</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="XRP runs from bear market bottom to top"><table><thead><tr><th scope="col">Run started</th><th scope="col">Bottom</th><th scope="col">Top</th><th scope="col">Gain</th></tr></thead><tbody><tr><th scope="row">March 2017</th><td>$0.005</td><td>$2.75</td><td>510x</td></tr><tr><th scope="row">March 2020</th><td>$0.14</td><td>$1.83</td><td>13x</td></tr><tr><th scope="row">June 2022</th><td>$0.31</td><td>$3.55</td><td>11.6x</td></tr></tbody></table></div>
+<p class="note">Measured on Bitstamp daily closes. Three runs is a small sample, so treat it as a pattern to watch, not a rule.</p>
+<h2>The catch: all three started at the very bottom</h2><p>Each run began at the end of a bear market, not halfway down. The last two began after deeper drops than the one XRP had on December 14, when I recorded this.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="XRP bear market drops"><table><thead><tr><th scope="col">Bear market</th><th scope="col">Drop</th></tr></thead><tbody><tr><th scope="row">2018 to 2020</th><td>94.9%</td></tr><tr><th scope="row">2021 to 2022</th><td>83.2%</td></tr><tr><th scope="row">Since July 2025</th><td>78.7%</td></tr></tbody></table></div>
+<p>If this bear market matched the last one, the bottom would be near $0.60. A 10x from there is about $6, not $7.57. XRP doesn't have to go there. It's why I don't assume $0.75 was the low.</p>
+<h2>What a 10x would take</h2><p>I recorded this with XRP at $0.757, so a 10x is $7.57. With about 63.75 billion XRP in circulation, that's a market cap of roughly $482 billion. At the same supply, the record close of $3.55 is worth about $226 billion. So a 10x needs more than twice the money XRP had at its best.</p>
+<h2>The three steps I'd want to see</h2><ol><li><b>Hold the December low at $0.647,</b> then close a week above $1.135. That's where I start taking the 10x talk more seriously.</li><li><b>Take back $1.84,</b> where XRP opened 2026.</li><li><b>Clear the old high at $3.55.</b> That alone is about 4.7 times the price in the video, and a 10x means doubling it again.</li></ol>
+<h2>What would prove me wrong</h2><p>I said $0.75 didn't look like the bottom yet. A daily close above $0.846 would make me more bullish. A daily close under $0.734 would put $0.70 next. Those levels are from December 14, so check <a href="/xrp-news/">my current read on XRP</a> before you use them.</p>
+<h2>Try your own target</h2><p>Put your coins and a price into the <a href="/xrp-calculator/">XRP calculator</a> to see what a 10x would mean for you.</p>"""},
  {'slug': 'is-5000-xrp-enough', 'id': '0nPMeljm0qc', 'yt': 'Is 5,000 XRP Enough? The $1M Math Needs $200 XRP', 'secs': 408, 'up': '2026-12-06T17:45:04-08:00',
   'h1': 'Is 5,000 XRP enough?', 'title': "Is 5,000 XRP Enough? The Math at $1, $10 and $200",
   'desc': "5,000 XRP puts you in about the top 10% of XRP wallets, but it needs $200 XRP to reach $1 million. See the math at each price and what matters more.",
@@ -448,7 +459,7 @@ page('/videos/', "Crypto & Stock Videos With the Math Written Out | Josh's Finan
 
 # ---------- 404, sitemap ----------
 open(ROOT + '/404.html', 'w').write('''<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Page not found | Josh's Finance</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css?v=7"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Page not found | Josh's Finance</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css?v=8"></head>
 <body><main class="w top"><h1>Page not found</h1><p>That page isn't here. Try the <a href="/">home page</a>, <a href="/news/">today's news</a> or <a href="/markets/">live prices</a>.</p></main></body></html>
 ''')
 news_day = (NEWS['updated'] or EDITED)[:10]
