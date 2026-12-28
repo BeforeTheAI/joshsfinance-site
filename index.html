@@ -2,23 +2,30 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://s3.tradingview.com; style-src 'unsafe-inline'; img-src 'self' data: https://*.tradingview.com; connect-src 'self' https://api.alternative.me; frame-src https://*.tradingview.com https://*.tradingview-widget.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Live Crypto Dashboard: Bitcoin & XRP Prices, Charts | Josh's Finance</title>
-<meta name="description" content="Free live crypto dashboard from Josh's Finance: Bitcoin and XRP charts, coin prices, a market heatmap, Fear & Greed Index and the economic calendar.">
+<title>Live Crypto Dashboard: Bitcoin &amp; XRP Prices, Charts | Josh's Finance</title>
+<meta name="description" content="Free live crypto dashboard from Josh's Finance: Bitcoin and XRP charts, coin prices, a market heatmap, Fear &amp; Greed Index and the economic calendar.">
 <link rel="canonical" href="https://joshsfinance.com/">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0a0e1c">
 <meta property="og:site_name" content="Josh's Finance">
-<meta property="og:title" content="Live Crypto Dashboard: Bitcoin & XRP Prices, Charts | Josh's Finance">
-<meta property="og:description" content="Free live crypto dashboard from Josh's Finance: Bitcoin and XRP charts, coin prices, a market heatmap, Fear & Greed Index and the economic calendar.">
+<meta property="og:title" content="Live Crypto Dashboard: Bitcoin &amp; XRP Prices, Charts | Josh's Finance">
+<meta property="og:description" content="Free live crypto dashboard from Josh's Finance: Bitcoin and XRP charts, coin prices, a market heatmap, Fear &amp; Greed Index and the economic calendar.">
 <meta property="og:url" content="https://joshsfinance.com/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://joshsfinance.com/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Josh's Finance: live Bitcoin and XRP dashboard">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@joshs_finance">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://joshsfinance.com/#org", "name": "Josh's Finance", "legalName": "Josh's Finance LLC", "url": "https://joshsfinance.com/", "logo": "https://joshsfinance.com/favicon.svg", "email": "josh@joshsfinance.com", "sameAs": ["https://www.youtube.com/@JoshsFinance", "https://x.com/joshs_finance", "https://www.instagram.com/joshs_finance", "https://www.tiktok.com/@joshs_finance", "https://beforethetrade.com/"]}, {"@type": "WebSite", "@id": "https://joshsfinance.com/#site", "name": "Josh's Finance", "url": "https://joshsfinance.com/", "publisher": {"@id": "https://joshsfinance.com/#org"}}]}</script>
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://s3.tradingview.com">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://joshsfinance.com/#org", "name": "Josh's Finance", "legalName": "Josh's Finance LLC", "url": "https://joshsfinance.com/", "logo": "https://joshsfinance.com/apple-touch-icon.png", "email": "josh@joshsfinance.com", "sameAs": ["https://www.youtube.com/@JoshsFinance", "https://x.com/joshs_finance", "https://www.instagram.com/joshs_finance", "https://www.tiktok.com/@joshs_finance", "https://beforethetrade.com/"]}, {"@type": "WebSite", "@id": "https://joshsfinance.com/#site", "name": "Josh's Finance", "url": "https://joshsfinance.com/", "publisher": {"@id": "https://joshsfinance.com/#org"}}, {"@type": "WebPage", "@id": "https://joshsfinance.com/#page", "url": "https://joshsfinance.com/", "name": "Live Crypto Dashboard: Bitcoin & XRP Prices, Charts | Josh's Finance", "description": "Free live crypto dashboard with Bitcoin and XRP charts, coin prices, a market heatmap, the Fear & Greed Index and the US economic calendar.", "isPartOf": {"@id": "https://joshsfinance.com/#site"}, "about": {"@id": "https://joshsfinance.com/#org"}, "primaryImageOfPage": "https://joshsfinance.com/og.jpg", "inLanguage": "en-US"}]}</script>
 <style>
 *{box-sizing:border-box;margin:0;min-width:0}:root{color-scheme:dark;--bg:#0a0e1c;--p:#111729;--e:#26304d;--t:#e9edf8;--m:#a5b0cc;--a:#ff9447}
 body{background:var(--bg);color:var(--t);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}a{color:var(--a)}
@@ -39,7 +46,7 @@ footer{border-top:1px solid var(--e);padding:28px 0 50px;color:var(--m);font-siz
 </style>
 </head>
 <body>
-<header><div class="w"><a class="b" href="/"><img src="/favicon.svg" alt="" width="36" height="36">Josh's Finance</a><nav aria-label="Main"><a href="#charts">Charts</a><a href="#coins">Prices</a><a href="#sentiment">Sentiment</a><a href="#calendar">Calendar</a></nav><a class="btn" href="https://www.skool.com/beforethetrade-6948/about" target="_blank" rel="noopener">Join free</a></div></header>
+<header><div class="w"><a class="b" href="/"><img src="favicon.svg" alt="" width="36" height="36">Josh's Finance</a><nav aria-label="Main"><a href="#charts">Charts</a><a href="#coins">Prices</a><a href="#sentiment">Sentiment</a><a href="#calendar">Calendar</a></nav><a class="btn" href="https://www.skool.com/beforethetrade-6948/about" target="_blank" rel="noopener">Join free</a></div></header>
 <div class="tape"><div class="tv tradingview-widget-container" style="height:46px"><div class="tradingview-widget-container__widget"></div><script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>{"colorTheme": "dark", "isTransparent": true, "locale": "en", "width": "100%", "displayMode": "adaptive", "showSymbolLogo": true, "symbols": [{"proName": "BITSTAMP:BTCUSD", "title": "Bitcoin"}, {"proName": "BITSTAMP:XRPUSD", "title": "XRP"}, {"proName": "BITSTAMP:ETHUSD", "title": "Ethereum"}, {"proName": "COINBASE:SOLUSD", "title": "Solana"}, {"proName": "CRYPTOCAP:TOTAL", "title": "Total crypto market"}, {"proName": "CRYPTOCAP:BTC.D", "title": "Bitcoin dominance"}, {"proName": "FOREXCOM:SPXUSD", "title": "S&P 500"}]}</script></div></div>
 <main class="w">
 <div class="top"><h1>Live Bitcoin and XRP dashboard</h1><p>Charts, coin prices, market sentiment and the week's economic events on one free page, from the Josh's Finance YouTube channel.</p></div>
@@ -55,14 +62,7 @@ footer{border-top:1px solid var(--e);padding:28px 0 50px;color:var(--m);font-siz
 </main>
 <footer><div class="w"><nav aria-label="More"><a href="https://www.youtube.com/@JoshsFinance" target="_blank" rel="noopener">YouTube</a><a href="https://x.com/joshs_finance" target="_blank" rel="noopener">X</a><a href="https://beforethetrade.com/">BeforeTheTrade</a><a href="https://beforethetrade.com/risk-disclosure/">Risk disclosure</a><a href="https://beforethetrade.com/privacy/">Privacy</a><a href="mailto:josh@joshsfinance.com">Contact</a></nav>
 <p>Market data and charts by <a href="https://www.tradingview.com/?aff_id=113586" target="_blank" rel="noopener sponsored">TradingView</a> (affiliate link) and may be delayed. For education only. This is not financial advice, and trading involves risk. © 2026 Josh's Finance LLC</p></div></footer>
-<script>
-(function(){
- var c=document.getElementById('chart'),bs=[].slice.call(document.querySelectorAll('[data-s]'));
- function chart(s){c.innerHTML='';var d=document.createElement('div');d.className='tradingview-widget-container';d.style.height='100%';d.innerHTML='<div class="tradingview-widget-container__widget" style="height:100%"></div>';var j=document.createElement('script');j.src='https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js';j.async=true;j.textContent=JSON.stringify({autosize:true,symbol:s,interval:'240',timezone:'America/New_York',theme:'dark',style:'1',locale:'en',allow_symbol_change:true,withdateranges:true});d.appendChild(j);c.appendChild(d);}
- bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-pressed',x===b);});chart(b.dataset.s);});});chart(bs[0].dataset.s);
- var g=function(i){return document.getElementById(i);};
- fetch('https://api.alternative.me/fng/?limit=8').then(function(r){return r.json();}).then(function(j){var a=j.data,f=function(x){return x?x.value+' ('+x.value_classification+')':'--';};g('fv').textContent=a[0].value;g('fl').textContent=a[0].value_classification;g('fy').textContent=f(a[1]);g('fw').textContent=f(a[7]);}).catch(function(){g('fl').textContent='Unavailable right now';});
-})();
-</script>
+<noscript><p class="w">Turn on JavaScript to see the live charts and prices.</p></noscript>
+<script src="app.js" defer></script>
 </body>
 </html>
