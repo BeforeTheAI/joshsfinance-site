@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:23:39Z",
+ "updated": "2026-12-29T15:23:29Z",
  "items": [
   {
    "title": "Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline",
@@ -11,7 +11,7 @@
     "The Block",
     "Cointelegraph"
    ],
-   "score": 18.93
+   "score": 18.45
   },
   {
    "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
@@ -22,7 +22,7 @@
    "also": [
     "Cointelegraph"
    ],
-   "score": 14.95
+   "score": 14.51
   },
   {
    "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
@@ -33,7 +33,7 @@
    "also": [
     "The Block"
    ],
-   "score": 12.69
+   "score": 12.23
   },
   {
    "title": "Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership",
@@ -44,7 +44,7 @@
    "also": [
     "Cointelegraph"
    ],
-   "score": 12.18
+   "score": 11.76
   },
   {
    "title": "Nvidia vs Anthropic: Who will dominate the AI trade in 2027?",
@@ -53,7 +53,7 @@
    "date": "2026-12-29T11:58:28Z",
    "cat": "stocks",
    "also": [],
-   "score": 10.39
+   "score": 9.98
   },
   {
    "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
@@ -64,7 +64,34 @@
    "also": [
     "The Block"
    ],
-   "score": 10.01
+   "score": 9.91
+  },
+  {
+   "title": "Google discloses cyberattack targeting Gemini model testing environment",
+   "url": "https://www.investing.com/news/stock-market-news/google-discloses-cyberattack-targeting-gemini-model-testing-environment-5106161",
+   "source": "Investing.com",
+   "date": "2026-12-29T14:56:18Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 9.78
+  },
+  {
+   "title": "Google says attacker stole code of two Gemini AI models in data breach",
+   "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129",
+   "source": "Investing.com",
+   "date": "2026-12-29T14:48:39Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 9.72
+  },
+  {
+   "title": "Gold could bottom well before the Fed stops raising rates — if it hasn’t already",
+   "url": "https://www.marketwatch.com/story/gold-could-bottom-well-before-the-fed-stops-raising-rates-if-it-hasnt-already-b78d6126",
+   "source": "MarketWatch",
+   "date": "2026-12-29T14:41:00Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 9.15
   },
   {
    "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
@@ -73,7 +100,25 @@
    "date": "2026-12-29T11:00:20Z",
    "cat": "crypto",
    "also": [],
-   "score": 9.5
+   "score": 9.12
+  },
+  {
+   "title": "How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk",
+   "url": "https://bitcoinmagazine.com/business/how-bitcoin-backed-loans-and-sba-loans",
+   "source": "Bitcoin Magazine",
+   "date": "2026-12-29T14:30:00Z",
+   "cat": "crypto",
+   "also": [],
+   "score": 9.07
+  },
+  {
+   "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+   "source": "CNBC",
+   "date": "2026-12-29T14:59:31Z",
+   "cat": "ai",
+   "also": [],
+   "score": 8.8
   },
   {
    "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
@@ -82,7 +127,7 @@
    "date": "2026-12-29T13:46:45Z",
    "cat": "crypto",
    "also": [],
-   "score": 9.2
+   "score": 8.74
   },
   {
    "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
@@ -91,7 +136,7 @@
    "date": "2026-12-29T08:29:09Z",
    "cat": "crypto",
    "also": [],
-   "score": 8.59
+   "score": 8.27
   },
   {
    "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
@@ -100,7 +145,7 @@
    "date": "2026-12-29T11:54:55Z",
    "cat": "stocks",
    "also": [],
-   "score": 8.36
+   "score": 7.96
   },
   {
    "title": "Claude’s office suite is a logical step toward workplace slopification",
@@ -109,7 +154,7 @@
    "date": "2026-12-29T13:00:00Z",
    "cat": "ai",
    "also": [],
-   "score": 8.34
+   "score": 7.9
   },
   {
    "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
@@ -118,7 +163,7 @@
    "date": "2026-12-29T12:30:00Z",
    "cat": "stocks",
    "also": [],
-   "score": 8.11
+   "score": 7.69
   },
   {
    "title": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns",
@@ -127,16 +172,7 @@
    "date": "2026-12-29T13:00:54Z",
    "cat": "crypto",
    "also": [],
-   "score": 7.84
-  },
-  {
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "source": "The Verge",
-   "date": "2026-12-29T11:11:29Z",
-   "cat": "ai",
-   "also": [],
-   "score": 7.57
+   "score": 7.41
   },
   {
    "title": "U.S. judge closes $40 million fund from Musk, Tesla SEC settlement",
@@ -145,16 +181,16 @@
    "date": "2026-12-29T04:38:06Z",
    "cat": "stocks",
    "also": [],
-   "score": 7.49
+   "score": 7.25
   },
   {
-   "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
-   "url": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
-   "source": "Decrypt",
-   "date": "2026-12-29T12:01:04Z",
-   "cat": "crypto",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source": "The Verge",
+   "date": "2026-12-29T11:11:29Z",
+   "cat": "ai",
    "also": [],
-   "score": 7.41
+   "score": 7.19
   },
   {
    "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
@@ -165,16 +201,79 @@
    "also": [
     "The Block"
    ],
-   "score": 7.14
+   "score": 7.07
   },
   {
-   "title": "Lifezone Metals stock rises on $831M Kabanga Nickel stake sale",
-   "url": "https://www.investing.com/news/stock-market-news/lifezone-metals-stock-rises-on-831m-kabanga-nickel-stake-sale-5106075",
+   "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+   "url": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+   "source": "Decrypt",
+   "date": "2026-12-29T12:01:04Z",
+   "cat": "crypto",
+   "also": [],
+   "score": 7.0
+  },
+  {
+   "title": "Why is MP Materials stock rallying today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-mp-materials-stock-rallying-today-93CH-5106179",
    "source": "Investing.com",
-   "date": "2026-12-29T13:59:15Z",
+   "date": "2026-12-29T15:05:52Z",
    "cat": "stocks",
    "also": [],
-   "score": 6.8
+   "score": 6.85
+  },
+  {
+   "title": "Why is USA Rare Earth stock surging today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-surging-today-93CH-5106160",
+   "source": "Investing.com",
+   "date": "2026-12-29T14:56:09Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.78
+  },
+  {
+   "title": "Why is British American Tobacco ADR stock slipping today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-british-american-tobacco-adr-stock-slipping-today-93CH-5106158",
+   "source": "Investing.com",
+   "date": "2026-12-29T14:53:41Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.76
+  },
+  {
+   "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+   "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+   "source": "CNBC",
+   "date": "2026-12-29T14:51:07Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.74
+  },
+  {
+   "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
+   "url": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d",
+   "source": "MarketWatch",
+   "date": "2026-12-29T14:44:00Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.68
+  },
+  {
+   "title": "Wall St opens lower as AI trade worries, rising yields hurt risk appetite",
+   "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-ai-trade-worries-rising-yields-hurt-risk-appetite-5106142",
+   "source": "Investing.com",
+   "date": "2026-12-29T14:36:20Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.62
+  },
+  {
+   "title": "U.S. stocks open mixed as Dow gains, S&P 500 slips amid Cuba, China chip concerns",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
+   "source": "Investing.com",
+   "date": "2026-12-29T14:35:42Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.61
   },
   {
    "title": "PlayStation has been training AI on your personal data for months",
@@ -183,43 +282,7 @@
    "date": "2026-12-29T13:57:14Z",
    "cat": "ai",
    "also": [],
-   "score": 6.78
-  },
-  {
-   "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
-   "url": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html",
-   "source": "CNBC",
-   "date": "2026-12-29T11:42:01Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.77
-  },
-  {
-   "title": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
-   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
-   "source": "Investing.com",
-   "date": "2026-12-29T13:54:27Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.76
-  },
-  {
-   "title": "Why is Aveanna Healthcare stock rallying today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-aveanna-healthcare-stock-rallying-today-93CH-5106072",
-   "source": "Investing.com",
-   "date": "2026-12-29T13:53:24Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.75
-  },
-  {
-   "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
-   "url": "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html",
-   "source": "CNBC",
-   "date": "2026-12-29T13:40:11Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.65
+   "score": 6.32
   },
   {
    "title": "Here’s what happened in crypto today",
@@ -228,25 +291,7 @@
    "date": "2026-12-29T13:28:28Z",
    "cat": "crypto",
    "also": [],
-   "score": 6.55
-  },
-  {
-   "title": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
-   "url": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088",
-   "source": "MarketWatch",
-   "date": "2026-12-29T13:11:00Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.42
-  },
-  {
-   "title": "FTSE 100 today: Stocks pare gains as oil rally fades",
-   "url": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-after-christmas-break-as-oil-firms-5105794",
-   "source": "Investing.com",
-   "date": "2026-12-29T13:04:09Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.37
+   "score": 6.1
   },
   {
    "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
@@ -255,43 +300,7 @@
    "date": "2026-12-29T12:51:46Z",
    "cat": "crypto",
    "also": [],
-   "score": 6.27
-  },
-  {
-   "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.01%",
-   "url": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-001-5105960",
-   "source": "Investing.com",
-   "date": "2026-12-29T12:45:04Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.22
-  },
-  {
-   "title": "Which market sectors carry the highest macro risk in 2027?",
-   "url": "https://www.investing.com/news/stock-market-news/which-market-sectors-carry-the-highest-macro-risk-in-2027-93CH-5105959",
-   "source": "Investing.com",
-   "date": "2026-12-29T12:44:39Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.22
-  },
-  {
-   "title": "4 unfairly beaten-down stocks that could rebound in 2027",
-   "url": "https://www.investing.com/news/stock-market-news/4-unfairly-beatendown-stocks-that-could-rebound-in-2027-93CH-5105954",
-   "source": "Investing.com",
-   "date": "2026-12-29T12:39:12Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.18
-  },
-  {
-   "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
-   "url": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
-   "source": "Decrypt",
-   "date": "2026-12-29T12:01:46Z",
-   "cat": "crypto",
-   "also": [],
-   "score": 5.91
+   "score": 5.84
   },
   {
    "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
@@ -300,7 +309,7 @@
    "date": "2026-12-28T17:16:45Z",
    "cat": "ai",
    "also": [],
-   "score": 4.05
+   "score": 3.94
   },
   {
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -309,7 +318,7 @@
    "date": "2026-12-28T20:33:01Z",
    "cat": "ai",
    "also": [],
-   "score": 3.96
+   "score": 3.82
   },
   {
    "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
@@ -318,7 +327,7 @@
    "date": "2026-12-28T20:02:19Z",
    "cat": "ai",
    "also": [],
-   "score": 3.89
+   "score": 3.76
   },
   {
    "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
@@ -327,7 +336,7 @@
    "date": "2026-12-29T04:42:42Z",
    "cat": "ai",
    "also": [],
-   "score": 3.51
+   "score": 3.26
   },
   {
    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -336,7 +345,7 @@
    "date": "2026-12-28T22:30:28Z",
    "cat": "ai",
    "also": [],
-   "score": 2.25
+   "score": 2.1
   },
   {
    "title": "Can a word-guessing game keep AI under control?",
@@ -345,7 +354,7 @@
    "date": "2026-12-28T21:27:00Z",
    "cat": "ai",
    "also": [],
-   "score": 2.09
+   "score": 1.94
   },
   {
    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
@@ -354,7 +363,7 @@
    "date": "2026-12-28T15:13:10Z",
    "cat": "ai",
    "also": [],
-   "score": 1.34
+   "score": 1.25
   },
   {
    "title": "2026 was the year that AI changed security forever",
@@ -363,7 +372,7 @@
    "date": "2026-12-28T13:00:38Z",
    "cat": "ai",
    "also": [],
-   "score": 1.14
+   "score": 1.06
   },
   {
    "title": "I’m ready to hand my inbox over to AI",
@@ -372,7 +381,7 @@
    "date": "2026-12-28T13:00:00Z",
    "cat": "ai",
    "also": [],
-   "score": 1.14
+   "score": 1.06
   },
   {
    "title": "The year AI broke our faith in the written world",
@@ -381,16 +390,7 @@
    "date": "2026-12-28T12:30:00Z",
    "cat": "ai",
    "also": [],
-   "score": 1.1
-  },
-  {
-   "title": "The AI race to where?",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-   "source": "The Verge",
-   "date": "2026-12-28T12:00:00Z",
-   "cat": "ai",
-   "also": [],
-   "score": 1.06
+   "score": 1.03
   }
  ]
 }
