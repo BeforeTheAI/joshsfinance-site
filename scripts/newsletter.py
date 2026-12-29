@@ -24,7 +24,7 @@ B = {
   pdf='The 15-Minute Market Prep', file='/newsletter/15-minute-market-prep.pdf', pdfline='a 7-page workbook with a level map, a calendar and five AI prompts',
   look=['A plan you can use, not a pile of links', 'Sign up and the workbook comes first. It walks you through a 15-minute Sunday routine: check the calendar, mark two levels, write both sides and decide what would prove you wrong.', 'Then each Sunday’s letter fills in the hard part for Bitcoin, XRP, Ethereum and the big indexes, so you can compare it with your own chart.'],
   inside=[('The week', ['What moved markets', 'Where prices closed']), ('The levels', ['Support and resistance for BTC, ETH and XRP', 'S&P 500 and Nasdaq-100', 'What would prove it wrong']), ('What’s next', ['Fed, inflation and jobs dates', 'Stocks to watch', 'One thing to do before Monday'])],
-  about=JOSH_TRADE, sources='price data and scheduled reports', mid='Midweek: the market, our closed alerts and new videos', skool='https://www.skool.com/beforethetrade-6948/about', next=('Learn to read the chart yourself', 'The free BeforeTheTrade community has beginner lessons, a 7-day chart challenge and 6 TradingView indicators.', 'Join the free Skool'),
+  about=JOSH_TRADE, sources='price data and scheduled reports', disc='BeforeTheTrade', invite='https://discord.gg/beforethetrade', mid='The market, recent wins from our alerts and our newest videos', skool='https://www.skool.com/beforethetrade-6948/about', next=('Learn to read the chart yourself', 'The free BeforeTheTrade community has beginner lessons, a 7-day chart challenge and 6 TradingView indicators.', 'Join the free Skool'),
   faq=[('Is this financial advice?', 'No. It’s education. The letter shows levels and scheduled events and gives both sides. What you do with your money is your decision.'), ('Do I need to trade to use it?', 'No. Plenty of people just want to know what moved Bitcoin or the S&P 500 and what’s coming next.')],
   final=('Next Sunday,', 'have a plan.'), risk=RISK, seo=('Free Weekly Market Update: Bitcoin, XRP & Stock Levels', 'Get a free Sunday email with Bitcoin, XRP and stock levels, the economic calendar and what to watch. Includes the 15-Minute Market Prep PDF.')),
 'beforethetrade.com': dict(
@@ -36,7 +36,7 @@ B = {
   pdf='The Pre-Trade Chart Checklist', file='/newsletter/pre-trade-chart-checklist.pdf', pdfline='10 checks to run before you buy any stock, plus 6 AI prompts',
   look=['The checklist first, then a new plan each week', 'The PDF is the routine: trend, levels, volume, stop, size, reward and the earnings date. If you can’t tick a box, you wait.', 'The Sunday letter shows that routine on real charts, so you learn what a finished plan looks like and why some setups get skipped.'],
   inside=[('The setups', ['Stocks near a level that matters', 'The price that confirms it', 'The price that proves it wrong']), ('The skill', ['One chart lesson from this week', 'How to spot it on your own chart', 'The mistake most people make']), ('The homework', ['Dates that could move your trade', 'One AI prompt to test your idea', 'A 10-minute paper-trade task'])],
-  about=JOSH_TRADE, sources='price data and scheduled reports', mid='Midweek: our closed alerts, the lesson in them and new videos', skool='https://www.skool.com/beforethetrade-6948/about', next=('Post your plan and get feedback', 'The free BeforeTheTrade community has beginner lessons, a 7-day chart reading challenge and other people practicing the same thing.', 'Join the free Skool'),
+  about=JOSH_TRADE, sources='price data and scheduled reports', disc='BeforeTheTrade', invite='https://discord.gg/beforethetrade', mid='Recent wins from our alerts, the lesson in them and our newest videos', skool='https://www.skool.com/beforethetrade-6948/about', next=('Post your plan and get feedback', 'The free BeforeTheTrade community has beginner lessons, a 7-day chart reading challenge and other people practicing the same thing.', 'Join the free Skool'),
   faq=[('Are these trade alerts?', 'No. They’re study examples. Each one shows how a plan is built, including where it fails. Nothing in the letter tells you to buy or sell.'), ('I’m a complete beginner. Will I follow it?', 'Yes. Terms are explained the first time they’re used, and every letter teaches one skill.')],
   final=('Your next trade', 'deserves a plan.'), risk=RISK, seo=('Free Sunday Trade Plan: Stock Setups for Beginners', 'A free Sunday email with stock setups to study, the price that proves each one wrong and one chart skill. Includes the Pre-Trade Chart Checklist PDF.')),
 'beforetheai.com': dict(
@@ -49,7 +49,7 @@ B = {
   look=['Prompts today, the news on Sunday', 'The PDF gives you 50 prompts you can use at work right away, with free Claude or ChatGPT. Fill in the brackets and go.', 'Then the Sunday letter keeps you current without the noise: a few stories, why each one matters and one prompt to try that week.'],
   inside=[('What happened', ['The launches worth knowing', 'Business and law in plain English']), ('Why it matters', ['What changes for you', 'What’s hype and what’s ready to use']), ('Try it', ['One copy-paste prompt', 'One AI term explained', 'What to watch next week'])],
   about=('Josh makes the BeforeTheAI YouTube channel, where he shows how to put tools like Claude and ChatGPT to work step by step. He’s an AWS Certified AI Practitioner and AI Business Strategist.', [('77', 'free videos'), ('2', 'AWS AI certifications'), ("Master's", 'in Business Analytics')]),
-  sources='company announcements and news reports', mid='Midweek: one quick build and the newest videos', skool='https://www.skool.com/beforetheai-6063/about', next=('Build something with it', 'The free BeforeTheAI community has a 7-day challenge where you build your own AI assistant, with no coding.', 'Join the free Skool'),
+  sources='company announcements and news reports', disc='BeforeTheAI', invite='https://discord.gg/yJK9hEMFnp', mid='One quick build to try and our newest videos', skool='https://www.skool.com/beforetheai-6063/about', next=('Build something with it', 'The free BeforeTheAI community has a 7-day challenge where you build your own AI assistant, with no coding.', 'Join the free Skool'),
   faq=[('Do I need to pay for an AI tool?', 'No. The prompts work with the free versions of Claude and ChatGPT. If something needs a paid plan, the letter says so.'), ('I’m new to AI. Is this for me?', 'Yes. It’s written for people with a job to do, not for developers.')],
   final=('Stop scrolling.', 'Get it in plain English.'), risk='BeforeTheAI is independent. It is not affiliated with or endorsed by Anthropic, OpenAI or any company it covers. Product names belong to their owners.', seo=('The AI Week: Free AI Newsletter in Plain English', 'A free Sunday email with the AI news that matters, what it means for you and one prompt to try. Includes the 50 Claude Prompts for Your Job PDF.')),
 }[HOST]
@@ -90,19 +90,20 @@ def check(i, path=''):
         if 'skool' not in kinds: bad.append('needs a skool section')
         for s in i['sections']:
             if s['kind'] == 'videos' and not all(re.fullmatch(r'[\w-]{11}', v.get('id', '')) and v.get('title') and v.get('why') for v in s['items']): bad.append('each video needs id, title and why')
-            if s['kind'] == 'trades':
-                rows = {r[0]: r for r in s['rows']}
-                if s['cols'] != ['', 'Last week', 'This month']: bad.append('trades columns must be "", "Last week", "This month"')
-                if not {'Closed alerts', 'Winners', 'Losers', 'Average result'} <= set(rows): bad.append('trades must show closed alerts, winners, losers and average result')
-                elif any(int(rows['Winners'][c]) + int(rows['Losers'][c]) != int(rows['Closed alerts'][c]) for c in (1, 2)): bad.append('winners + losers do not add up to closed alerts')
-                if not (s.get('best') and s.get('worst')): bad.append('trades must name the best AND the worst alert')
+            if s['kind'] == 'wins':
+                if s['cols'] != ['Alert', 'Result', 'Held']: bad.append('wins columns must be "Alert", "Result", "Held"')
+                if not 3 <= len(s['rows']) <= 6 or not all(re.fullmatch(r'\+\d+(\.\d+)?%', r[1]) for r in s['rows']): bad.append('wins needs 3 to 6 rows, each with a result like +12.80%')
+                if not int(s.get('closed', 0)) > len(s['rows']): bad.append('wins needs "closed": how many alerts closed that week')
+        # Never a win rate: a good week shown without the bad months would mislead people.
+        if re.search(r'win rate|winning percentage|\d+\s*%\s*(of (our|the|all) |winners|wins)|\d+ (out )?of (our )?(last )?\d+ (closed )?(alerts|trades)', text, re.I): bad.append('win rates are not used in these emails')
     for s in i['sections']:
-        if s['kind'] not in ('text', 'bullets', 'table', 'prompt', 'videos', 'trades', 'skool') or not s.get('h'): bad.append(f'bad section {s.get("h")}')
+        if s['kind'] not in ('text', 'bullets', 'table', 'prompt', 'videos', 'wins', 'skool') or not s.get('h'): bad.append(f'bad section {s.get("h")}')
         if s['kind'] == 'table' and any(len(r) != len(s['cols']) for r in s['rows']): bad.append(f'uneven table: {s["h"]}')
         if s['kind'] == 'table' and len(s['cols']) > 4: bad.append(f'table too wide for a phone: {s["h"]}')
     return bad
 MID = lambda i: i.get('kind') == 'midweek'
-TRADES = 'Every closed alert counts here, winners and losers. Each alert counts the same, whatever its size, and the results are as reported by the alerts. They aren’t anyone’s account balance, and your own fees, slippage and taxes would change them. Past results don’t tell you what comes next.'
+WINS = lambda s: f'These are winners we picked from the {s["closed"]} alerts that closed last week. Other alerts lost money. Each result is the price change the alert reported, not anyone’s account balance, and your own fees, slippage and taxes would change it. Past results don’t tell you what comes next.'
+DISCORD = SITE + '/discord/'
 def flat(x):
     if isinstance(x, dict): return [t for k, v in x.items() if k != 'kind' for t in flat(v)]
     if isinstance(x, list): return [t for v in x for t in flat(v)]
@@ -115,10 +116,10 @@ def table(s, f):
 def sec(s):
     out = f'<h2>{e(s["h"])}</h2>' + ''.join(f'<p>{web(p)}</p>' for p in s.get('p', []))
     if s['kind'] == 'bullets': out += '<ul>' + ''.join(f'<li>{web(b)}</li>' for b in s['items']) + '</ul>'
-    if s['kind'] in ('table', 'trades'): out += table(s, web)
-    if s['kind'] == 'trades': out += f'<ul><li><b>Best last week:</b> {web(s["best"])}</li><li><b>Worst last week:</b> {web(s["worst"])}</li></ul><p class="nl-n">{TRADES}</p>'
+    if s['kind'] in ('table', 'wins'): out += table(s, web)
+    if s['kind'] == 'wins': out += f'<p class="nl-n">{WINS(s)}</p>'
     if s['kind'] == 'videos': out += '<div class="nl-vids">' + ''.join(f'<a href="https://www.youtube.com/watch?v={v["id"]}" {OUT}><img src="https://i.ytimg.com/vi/{v["id"]}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><b>{e(v["title"])}</b><span>{e(v["why"])}</span></a>' for v in s['items']) + '</div>'
-    if s['kind'] == 'skool': out += f'<p><a class="nl-btn" href="{B["skool"]}" {OUT}>{e(s.get("button", B["next"][2]))}</a></p>'
+    if s['kind'] == 'skool': out += f'<p><a class="nl-btn" href="{B["skool"]}" {OUT}>{e(s.get("button", B["next"][2]))}</a></p><p>Prefer to chat? <a href="/discord/">Join the free {B["disc"]} Discord</a>.</p>'
     if s['kind'] == 'prompt': out += f'<pre tabindex="0">{e(s["prompt"])}</pre>'
     return out + (f'<p class="nl-n">{web(s["note"])}</p>' if s.get('note') else '')
 def tiles(i): return '<dl class="nl-tiles">' + ''.join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in i['tiles']) + '</dl>' if i.get('tiles') else ''
@@ -189,12 +190,13 @@ def eh(t): return f'<h2 style="{F};font-size:20px;line-height:1.25;color:{B["ink
 def esec(s):
     out = eh(s['h']) + ''.join(ep(mail(p)) for p in s.get('p', []))
     if s['kind'] == 'bullets': out += f'<ul style="{F};font-size:16px;line-height:1.5;color:#22263a;margin:0 0 14px;padding-left:20px">' + ''.join(f'<li style="margin-bottom:8px">{mail(b)}</li>' for b in s['items']) + '</ul>'
-    if s['kind'] in ('table', 'trades'): out += etable(s)
-    if s['kind'] == 'trades': out += ep(f'<b>Best last week:</b> {mail(s["best"])}<br><b>Worst last week:</b> {mail(s["worst"])}') + ep(TRADES, 'font-size:13px;color:#5b6172')
+    if s['kind'] in ('table', 'wins'): out += etable(s)
+    if s['kind'] == 'wins': out += ep(WINS(s), 'font-size:13px;color:#5b6172')
     if s['kind'] == 'videos': out += ''.join(f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 16px"><tr><td width="168" style="vertical-align:top;padding-right:14px"><a href="https://www.youtube.com/watch?v={v["id"]}"><img src="https://i.ytimg.com/vi/{v["id"]}/mqdefault.jpg" width="168" alt="{e(v["title"])}" style="display:block;border:0;border-radius:6px;width:168px;height:auto"></a></td><td style="{F};font-size:15px;line-height:1.4;color:#22263a;vertical-align:top"><a href="https://www.youtube.com/watch?v={v["id"]}" style="color:{B["ink"]};font-weight:bold;text-decoration:none">{e(v["title"])}</a><br>{e(v["why"])}</td></tr></table>' for v in s['items'])
-    if s['kind'] == 'skool': out += button(B['skool'], s.get('button', B['next'][2]))
+    if s['kind'] == 'skool': out += button(B['skool'], s.get('button', B['next'][2])) + chat()
     if s['kind'] == 'prompt': out += f'<div style="font-family:Consolas,Menlo,monospace;font-size:14px;line-height:1.55;color:#22263a;background:{B["soft"]};border-left:4px solid {B["acc"]};padding:14px;margin:0 0 14px;white-space:pre-wrap">{e(s["prompt"])}</div>'
     return out + (ep(mail(s['note']), 'font-size:13px;color:#5b6172') if s.get('note') else '')
+def chat(): return ep(f'Prefer to chat? <a href="{DISCORD}" style="color:{B["accd"]};font-weight:bold">Join the free {B["disc"]} Discord</a>.')
 def button(u, t): return f'<p style="margin:0 0 14px"><a href="{u}" style="{F};display:inline-block;background:{B["acc"]};color:{B["onacc"]};font-size:16px;font-weight:bold;text-decoration:none;padding:13px 22px;border-radius:6px">{e(t)}</a></p>'
 def frame(pre, top, inner, why):
     return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"></head><body style="margin:0;background:#eef0f5"><div style="display:none;max-height:0;overflow:hidden">{e(pre)}</div>
@@ -204,7 +206,7 @@ def email(i):
     url = f'{SITE}/newsletter/{i["date"]}/'
     inner = f'<h1 style="{F};font-size:26px;line-height:1.2;color:{B["ink"]};margin:0 0 14px">{e(i["title"])}</h1>' + ep('Hi {{FIRST}},') + ''.join(ep(mail(p)) for p in i['intro'])
     if i.get('tiles'): inner += etable({'cols': ['Market' if B['key'] != 'btai' else 'This week', 'Last' if B['key'] != 'btai' else ''], 'rows': i['tiles']})
-    inner += ep(e(i['asof']), 'font-size:13px;color:#5b6172') + ''.join(map(esec, i['sections'])) + ('' if MID(i) else eh(B['next'][0]) + ep(e(B['next'][1])) + button(B['skool'], B['next'][2])) + ep(f'Prefer to read it in your browser? <a href="{url}" style="color:{B["accd"]}">Open this letter on the site</a>. Questions or a correction? Just reply.', 'font-size:14px')
+    inner += ep(e(i['asof']), 'font-size:13px;color:#5b6172') + ''.join(map(esec, i['sections'])) + ('' if MID(i) else eh(B['next'][0]) + ep(e(B['next'][1])) + button(B['skool'], B['next'][2]) + chat()) + ep(f'Prefer to read it in your browser? <a href="{url}" style="color:{B["accd"]}">Open this letter on the site</a>. Questions or a correction? Just reply.', 'font-size:14px')
     return frame(i['preheader'], f'{label(i)} · {nice(i["date"])}', inner, f'You’re getting this because you signed up with {e(B["brand"])}.')
 def welcome(i):
     pdf = SITE + B['file']
@@ -214,7 +216,7 @@ def text(i):
     plain = lambda s: re.sub(r'\[([^\]]+)\]\((https://[^)\s]+)\)', r'\1 (\2)', s).replace('**', '')
     o = [i['title'], ''] + [plain(p) for p in i['intro']] + [i['asof']]
     for s in i['sections']:
-        o += ['', s['h'].upper()] + [plain(p) for p in s.get('p', [])] + [f'- {b["title"]}: https://www.youtube.com/watch?v={b["id"]}' if isinstance(b, dict) else '- ' + plain(b) for b in s.get('items', [])] + (['- ' + ' | '.join(plain(c) for c in r) for r in s['rows']] if s['kind'] in ('table', 'trades') else []) + ([f'Best last week: {plain(s["best"])}', f'Worst last week: {plain(s["worst"])}', TRADES] if s['kind'] == 'trades' else []) + ([f'Join free: {B["skool"]}'] if s['kind'] == 'skool' else []) + ([s['prompt']] if s['kind'] == 'prompt' else []) + ([plain(s['note'])] if s.get('note') else [])
+        o += ['', s['h'].upper()] + [plain(p) for p in s.get('p', [])] + [f'- {b["title"]}: https://www.youtube.com/watch?v={b["id"]}' if isinstance(b, dict) else '- ' + plain(b) for b in s.get('items', [])] + (['- ' + ' | '.join(plain(c) for c in r) for r in s['rows']] if s['kind'] in ('table', 'wins') else []) + ([WINS(s)] if s['kind'] == 'wins' else []) + ([f'Join the free Skool: {B["skool"]}', f'Join the free Discord: {DISCORD}'] if s['kind'] == 'skool' else []) + ([s['prompt']] if s['kind'] == 'prompt' else []) + ([plain(s['note'])] if s.get('note') else [])
     return '\n'.join(o + ['', f'Read it online: {SITE}/newsletter/{i["date"]}/', '', B['risk'], '', 'Unsubscribe: {{UNSUB}}', f'{B["brand"]}, by Josh’s Finance LLC · {{{{ADDRESS}}}}'])
 
 if len(sys.argv) > 2 and sys.argv[1] == '--check':
@@ -226,6 +228,8 @@ for f in sorted(glob.glob(f'{ROOT}/newsletter/issues/*.json'), reverse=True):
     issues.append(i)
 for i in issues: save(f'newsletter/{i["date"]}/index.html', issue_page(i))
 save('newsletter/index.html', landing(issues))
+# Short address for the free Discord. The email's click counter only opens our own sites, and this way the invite can change in one place.
+save('discord/index.html', f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={B["invite"]}"><title>Join the free {B["disc"]} Discord</title></head><body style="font:18px/1.6 system-ui,Arial,sans-serif;max-width:520px;margin:12vh auto;padding:0 22px"><h1>Opening Discord</h1><p>If nothing happens, <a href="{B["invite"]}">join the free {B["disc"]} Discord here</a>.</p></body></html>\n')
 mid = next((x for x in issues if MID(x)), None)
 if mid: save('newsletter/midweek.json', json.dumps({'site': B['key'], 'kind': 'midweek', 'date': mid['date'], 'subject': mid['subject'], 'html': email(mid), 'text': text(mid), 'fromName': B['brand'], 'fromEmail': SENDER}, ensure_ascii=False, indent=1))
 i = next(x for x in issues if not MID(x))
