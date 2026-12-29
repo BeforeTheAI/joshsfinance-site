@@ -54,6 +54,15 @@ B = {
   final=('Stop scrolling.', 'Get it in plain English.'), risk='BeforeTheAI is independent. It is not affiliated with or endorsed by Anthropic, OpenAI or any company it covers. Product names belong to their owners.', seo=('The AI Week: Free AI Newsletter in Plain English', 'A free Sunday email with the AI news that matters, what it means for you and one prompt to try. Includes the 50 Claude Prompts for Your Job PDF.')),
 }[HOST]
 SENDER = f'josh@{HOST}'
+JF_LINKS = [('YouTube', YT), ('Skool', None), ('Discord', '/discord/'), ('X', 'https://x.com/joshs_finance'), ('TikTok', 'https://www.tiktok.com/@joshs_finance'), ('Instagram', 'https://www.instagram.com/joshs_finance'), ('Facebook', 'https://www.facebook.com/JoshsFinance'), ('News', '/news/')]
+SIGN = {'jf': ("Josh's Finance", '64,000+ on YouTube · 10+ years in the markets', JF_LINKS),
+        'btt': ('BeforeTheTrade', '64,000+ on YouTube · 10+ years in the markets', [x for x in JF_LINKS if x[0] in ('YouTube', 'Skool', 'Discord', 'X', 'News')]),
+        'btai': ('BeforeTheAI', 'AWS Certified AI Practitioner · AI tutorials on YouTube', [('YouTube', 'https://www.youtube.com/@BeforeTheAI'), ('Skool', None), ('Discord', '/discord/'), ('Instagram', 'https://www.instagram.com/beforetheai'), ('News', '/news')])}[B['key']]
+def link(name, u):
+    """The email's click counter only opens the sites on the allowed list, so social links go through a short page on our own site."""
+    if u is None: return B['skool']
+    if u.startswith('/'): return SITE + u
+    return u if 'youtube.com' in u else f'{SITE}/go/{name.lower()}/'
 def md(s, link):
     s = e(s)
     s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
@@ -270,6 +279,10 @@ def esec(s):
     if s['kind'] == 'prompt': out += f'<div style="font-family:Consolas,Menlo,monospace;font-size:14px;line-height:1.55;color:#22263a;background:{B["soft"]};border-left:4px solid {B["acc"]};padding:14px;margin:0 0 14px;white-space:pre-wrap">{e(s["prompt"])}</div>'
     return out + (ep(mail(s['note']), 'font-size:13px;color:#5b6172') if s.get('note') else '')
 def chat(): return ep(f'Prefer to chat? <a href="{DISCORD}" style="color:{B["accd"]};font-weight:bold">Join the free {B["disc"]} Discord</a>.')
+def signature():
+    pills = ' '.join(f'<a href="{link(n, u)}" style="{F};display:inline-block;background:{B["soft"]};color:{B["accd"]};font-size:14px;font-weight:bold;text-decoration:none;padding:8px 13px;border-radius:18px;margin:0 3px 8px 0">{n}</a>' for n, u in SIGN[2])
+    return f'''<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:28px 0 0;border-top:3px solid {B['acc']}"><tr><td width="84" style="padding:20px 16px 14px 0;vertical-align:middle"><img src="{SITE}/newsletter/josh.jpg" width="84" height="84" alt="Josh" style="display:block;border:0;width:84px;height:84px;border-radius:42px"></td><td style="{F};padding:20px 0 14px;vertical-align:middle"><span style="font-size:20px;font-weight:bold;color:{B['ink']}">Josh</span><br><span style="font-size:15px;font-weight:bold;color:{B['accd']}">{e(SIGN[0])}</span><br><span style="font-size:13px;line-height:1.5;color:#5b6172">{e(SIGN[1])}</span></td></tr><tr><td colspan="2" style="padding:0 0 4px">{pills}</td></tr></table>'''
+def sign_text(): return ['', 'Josh', SIGN[0], SIGN[1]] + [f'{n}: {link(n, u)}' for n, u in SIGN[2]]
 def button(u, t): return f'<p style="margin:0 0 14px"><a href="{u}" style="{F};display:inline-block;background:{B["acc"]};color:{B["onacc"]};font-size:16px;font-weight:bold;text-decoration:none;padding:13px 22px;border-radius:6px">{e(t)}</a></p>'
 def frame(pre, top, inner, why):
     return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"></head><body style="margin:0;background:#eef0f5"><div style="display:none;max-height:0;overflow:hidden">{e(pre)}</div>
@@ -279,18 +292,35 @@ def email(i):
     url = f'{SITE}/newsletter/{i["date"]}/'
     inner = f'<h1 style="{F};font-size:26px;line-height:1.2;color:{B["ink"]};margin:0 0 14px">{e(i["title"])}</h1>' + ep('Hi {{FIRST}},') + ''.join(ep(mail(p)) for p in i['intro'])
     if i.get('tiles'): inner += etable({'cols': ['Market' if B['key'] != 'btai' else 'This week', 'Last' if B['key'] != 'btai' else ''], 'rows': i['tiles']})
-    inner += ep(e(i['asof']), 'font-size:13px;color:#5b6172') + ''.join(map(esec, i['sections'])) + ('' if MID(i) else eh(B['next'][0]) + ep(e(B['next'][1])) + button(B['skool'], B['next'][2]) + chat()) + ep(f'Prefer to read it in your browser? <a href="{url}" style="color:{B["accd"]}">Open this letter on the site</a>. Questions or a correction? Just reply.', 'font-size:14px')
+    inner += ep(e(i['asof']), 'font-size:13px;color:#5b6172') + ''.join(map(esec, i['sections'])) + ('' if MID(i) else eh(B['next'][0]) + ep(e(B['next'][1])) + button(B['skool'], B['next'][2]) + chat()) + ep(f'Prefer to read it in your browser? <a href="{url}" style="color:{B["accd"]}">Open this letter on the site</a>. Questions or a correction? Just reply.', 'font-size:14px') + signature()
     return frame(i['preheader'], f'{label(i)} · {nice(i["date"])}', inner, f'You’re getting this because you signed up with {e(B["brand"])}.')
-def welcome(i):
-    pdf = SITE + B['file']
-    inner = f'<h1 style="{F};font-size:26px;line-height:1.2;color:{B["ink"]};margin:0 0 14px">Here’s your PDF</h1>' + ep('Hi {{FIRST}},') + ep(f'Thanks for signing up. Here’s <b>{e(B["pdf"])}</b>: {e(B["pdfline"])}.') + button(pdf, 'Download the PDF') + ep(f'Your first email comes this week. Until then, <a href="{SITE}/newsletter/{i["date"]}/" style="color:{B["accd"]}">here’s the latest one</a>.') + ep(f'To make sure it reaches you, reply to this email with a quick “got it”, or move it to your main inbox.') + ep('Josh')
-    return frame(f'{B["pdf"]} is inside.', 'Welcome', inner, f'You’re getting this because you asked for it at {HOST}/newsletter. Didn’t sign up? Unsubscribe and you won’t hear from us again.')
+def now(sun, mid):
+    """What the welcome email says about this week, taken from the newest issue so it never needs writing by hand."""
+    new = mid if mid and mid['date'] > sun['date'] else sun
+    of = lambda x, *k: next((s for s in x['sections'] if s['kind'] in k), None)
+    if new is mid: secs = [of(sun, 'table') if B['key'] == 'btai' else of(mid, 'outlook'), of(mid, 'catalysts'), of(mid, 'videos')]
+    else: secs = [of(sun, 'table'), next((s for s in sun['sections'] if s['kind'] in ('table', 'bullets') and re.search(r'calendar|dates|watch next', s['h'], re.I)), None)]
+    return new, [s for s in secs if s]
+HEAD = 'What’s happening in AI' if B['key'] == 'btai' else 'Where the market stands'
+def welcome(sun, mid):
+    new, secs = now(sun, mid)
+    inner = f'<h1 style="{F};font-size:26px;line-height:1.2;color:{B["ink"]};margin:0 0 14px">Here’s your PDF</h1>' + ep('Hi {{FIRST}},') + ep(f'Thanks for signing up. Here’s <b>{e(B["pdf"])}</b>: {e(B["pdfline"])}.') + button(SITE + B['file'], 'Download the PDF')
+    inner += ep('You’ll also hear from me twice a week: the full letter on <b>Sunday</b> and a short update on <b>Wednesday</b>. Here’s a first look.')
+    inner += eh(HEAD) + ''.join(ep(mail(p)) for p in new['intro'][:1]) + ep(e(new['asof']), 'font-size:13px;color:#5b6172') + ''.join(map(esec, secs))
+    inner += ep(f'<a href="{SITE}/newsletter/{new["date"]}/" style="color:{B["accd"]};font-weight:bold">Read the whole letter</a>')
+    inner += eh(B['next'][0]) + ep(e(B['next'][1])) + button(B['skool'], B['next'][2]) + chat()
+    inner += ep('One quick favor: reply with “got it” or move this to your main inbox, so the next one reaches you.') + signature()
+    return frame(f'{B["pdf"]} is inside, plus a look at this week.', 'Welcome', inner, f'You’re getting this because you asked for it at {HOST}/newsletter. Didn’t sign up? Unsubscribe and you won’t hear from us again.')
+def welcome_text(sun, mid):
+    new, secs = now(sun, mid)
+    return '\n'.join(['Hi {{FIRST}},', '', f'Here’s {B["pdf"]}: {SITE}{B["file"]}', '', 'You’ll also hear from me twice a week: the full letter on Sunday and a short update on Wednesday. Here’s a first look.', '', HEAD.upper(), plain(new['intro'][0]), new['asof']] + [x for s in secs for x in tsec(s)] + ['', f'Read the whole letter: {SITE}/newsletter/{new["date"]}/', f'Join the free Skool: {B["skool"]}'] + sign_text() + ['', B['risk'], '', 'Unsubscribe: {{UNSUB}}', f'{B["brand"]}, by Josh’s Finance LLC · {{{{ADDRESS}}}}'])
+plain = lambda s: re.sub(r'\[([^\]]+)\]\((https://[^)\s]+)\)', r'\1 (\2)', s).replace('**', '')
+def tsec(s):
+    s = prep(s)
+    return ['', s['h'].upper()] + [plain(p) for p in s.get('p', [])] + [f'- {b["title"]}: https://www.youtube.com/watch?v={b["id"]}' if isinstance(b, dict) else '- ' + plain(b) for b in s.get('items', [])] + (['- ' + ' | '.join(plain(c) for c in r) for r in s['rows']] if s['kind'] in ('table', 'wins', 'catalysts') else []) + ([WINS(s)] if s['kind'] == 'wins' else []) + ([f'Join the free Skool: {B["skool"]}', f'Join the free Discord: {DISCORD}'] if s['kind'] == 'skool' else []) + ([s['prompt']] if s['kind'] == 'prompt' else []) + ([plain(s['note'])] if s.get('note') else [])
 def text(i):
-    plain = lambda s: re.sub(r'\[([^\]]+)\]\((https://[^)\s]+)\)', r'\1 (\2)', s).replace('**', '')
-    o = [i['title'], ''] + [plain(p) for p in i['intro']] + [i['asof']]
-    for s in map(prep, i['sections']):
-        o += ['', s['h'].upper()] + [plain(p) for p in s.get('p', [])] + [f'- {b["title"]}: https://www.youtube.com/watch?v={b["id"]}' if isinstance(b, dict) else '- ' + plain(b) for b in s.get('items', [])] + (['- ' + ' | '.join(plain(c) for c in r) for r in s['rows']] if s['kind'] in ('table', 'wins', 'catalysts') else []) + ([WINS(s)] if s['kind'] == 'wins' else []) + ([f'Join the free Skool: {B["skool"]}', f'Join the free Discord: {DISCORD}'] if s['kind'] == 'skool' else []) + ([s['prompt']] if s['kind'] == 'prompt' else []) + ([plain(s['note'])] if s.get('note') else [])
-    return '\n'.join(o + ['', f'Read it online: {SITE}/newsletter/{i["date"]}/', '', B['risk'], '', 'Unsubscribe: {{UNSUB}}', f'{B["brand"]}, by Josh’s Finance LLC · {{{{ADDRESS}}}}'])
+    o = [i['title'], ''] + [plain(p) for p in i['intro']] + [i['asof']] + [x for s in i['sections'] for x in tsec(s)]
+    return '\n'.join(o + ['', f'Read it online: {SITE}/newsletter/{i["date"]}/'] + sign_text() + ['', B['risk'], '', 'Unsubscribe: {{UNSUB}}', f'{B["brand"]}, by Josh’s Finance LLC · {{{{ADDRESS}}}}'])
 
 if len(sys.argv) > 2 and sys.argv[1] == '--check':
     bad = check(json.load(open(sys.argv[2])), sys.argv[2]); print('OK' if not bad else 'NOT READY:\n- ' + '\n- '.join(bad)); sys.exit(bool(bad))
@@ -303,11 +333,13 @@ for i in issues: save(f'newsletter/{i["date"]}/index.html', issue_page(i))
 save('newsletter/index.html', landing(issues))
 # Short address for the free Discord. The email's click counter only opens our own sites, and this way the invite can change in one place.
 save('discord/index.html', f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={B["invite"]}"><title>Join the free {B["disc"]} Discord</title></head><body style="font:18px/1.6 system-ui,Arial,sans-serif;max-width:520px;margin:12vh auto;padding:0 22px"><h1>Opening Discord</h1><p>If nothing happens, <a href="{B["invite"]}">join the free {B["disc"]} Discord here</a>.</p></body></html>\n')
+for n, u in SIGN[2]:
+    if u and link(n, u).startswith(f'{SITE}/go/'): save(f'go/{n.lower()}/index.html', f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={u}"><title>{B["brand"]} on {n}</title></head><body style="font:18px/1.6 system-ui,Arial,sans-serif;max-width:520px;margin:12vh auto;padding:0 22px"><h1>Opening {n}</h1><p>If nothing happens, <a href="{u}">open {B["brand"]} on {n} here</a>.</p></body></html>\n')
 mid = next((x for x in issues if MID(x)), None)
 if mid: save('newsletter/midweek.json', json.dumps({'site': B['key'], 'kind': 'midweek', 'date': mid['date'], 'subject': mid['subject'], 'html': email(mid), 'text': text(mid), 'fromName': B['brand'], 'fromEmail': SENDER}, ensure_ascii=False, indent=1))
 i = next(x for x in issues if not MID(x))
 save('newsletter/latest.json', json.dumps({'site': B['key'], 'date': i['date'], 'no': i['no'], 'subject': i['subject'], 'html': email(i), 'text': text(i), 'fromName': B['brand'], 'fromEmail': SENDER,
-     'welcome': {'subject': f'Your free PDF: {B["pdf"]}', 'html': welcome(i), 'text': f'Hi {{{{FIRST}}}},\n\nHere’s {B["pdf"]}: {SITE}{B["file"]}\n\nYour first email comes this week. The latest letter: {SITE}/newsletter/{i["date"]}/\n\nJosh\n\nUnsubscribe: {{{{UNSUB}}}}\n{B["brand"]}, by Josh’s Finance LLC · {{{{ADDRESS}}}}'}}, ensure_ascii=False, indent=1))
+     'welcome': {'subject': f'Your free PDF: {B["pdf"]}', 'html': welcome(i, mid), 'text': welcome_text(i, mid)}}, ensure_ascii=False, indent=1))
 sm = f'{ROOT}/sitemap.xml'; t = open(sm).read()
 t = re.sub(r'\s*<url>\s*<loc>[^<]*/newsletter/[^<]*</loc>.*?</url>', '', t, flags=re.S)
 t = t.replace('</urlset>', ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n' for u, d in [('/newsletter/', i['date'])] + [(f'/newsletter/{x["date"]}/', x['date']) for x in issues]) + '</urlset>')
