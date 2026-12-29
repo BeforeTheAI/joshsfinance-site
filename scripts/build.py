@@ -6,8 +6,8 @@ from datetime import datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://joshsfinance.com'
-EDITED = '2026-12-28'                 # change when you edit page text (used by Google)
-EDITED_TXT = 'December 28, 2026'
+EDITED = '2026-12-29'                 # change when you edit page text (used by Google)
+EDITED_TXT = 'December 29, 2026'
 SUBS = '64,000+'                      # YouTube subscribers
 EMAIL = 'josh@joshsfinance.com'
 SKOOL = 'https://www.skool.com/beforethetrade-6948/about'
@@ -27,7 +27,7 @@ e = lambda s: html.escape(str(s), quote=True)
 NEWS = json.load(open(f'{ROOT}/data/news.json')) if os.path.exists(f'{ROOT}/data/news.json') else {'updated': None, 'items': []}
 
 # ---------- shared pieces ----------
-NAV = [('/courses/', 'Courses'), ('/about/', 'About'), ('/news/', 'News'), ('/markets/', 'Prices'), ('/ai/', 'AI'), ('/contact/', 'Contact')]
+NAV = [('/courses/', 'Courses'), ('/about/', 'About'), ('/news/', 'News'), ('/markets/', 'Prices'), ('/ai/', 'AI'), ('/newsletter/', 'Newsletter'), ('/contact/', 'Contact')]
 CSP = ("default-src 'none'; script-src 'self' https://challenges.cloudflare.com https://s3.tradingview.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; "
        "img-src 'self' data: https://i.ytimg.com https://*.google-analytics.com https://*.googletagmanager.com https://*.tradingview.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://api.alternative.me https://api.coinbase.com https://beforetheai-signup.superflyjoshua.workers.dev; "
        "frame-src https://challenges.cloudflare.com https://*.tradingview.com https://*.tradingview-widget.com https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests")
@@ -92,10 +92,10 @@ def page(path, title, desc, body, kind='WebPage', extra=(), og='og.jpg', robots=
 <footer class="site"><div class="w"><div class="fcols">
 <div><h2>Josh's Finance</h2><p>Crypto, stocks and AI, explained by Josh.</p><p><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 <div><h2>Follow</h2><ul>{foot}</ul></div>
-<div><h2>Learn</h2><ul><li><a href="/courses/">All courses</a></li><li><a href="/free/">Free 7-day course</a></li><li><a href="/xrp-news/">XRP news today</a></li><li><a href="/videos/">Video guides</a></li><li><a href="/xrp-calculator/">XRP calculator</a></li><li><a href="/partners/">Free private Discord</a></li><li><a href="{SKOOL}" {OUT}>Free trading Skool</a></li><li><a href="{AISKOOL}" {OUT}>Free AI Skool</a></li><li><a href="https://beforethetrade.com/">BeforeTheTrade</a></li><li><a href="https://beforetheai.com/">BeforeTheAI</a></li></ul></div>
+<div><h2>Learn</h2><ul><li><a href="/courses/">All courses</a></li><li><a href="/free/">Free 7-day course</a></li><li><a href="/newsletter/">Free Sunday newsletter</a></li><li><a href="/xrp-news/">XRP news today</a></li><li><a href="/videos/">Video guides</a></li><li><a href="/xrp-calculator/">XRP calculator</a></li><li><a href="/partners/">Free private Discord</a></li><li><a href="{SKOOL}" {OUT}>Free trading Skool</a></li><li><a href="{AISKOOL}" {OUT}>Free AI Skool</a></li><li><a href="https://beforethetrade.com/">BeforeTheTrade</a></li><li><a href="https://beforetheai.com/">BeforeTheAI</a></li></ul></div>
 <div><h2>Site</h2><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/terms/">Terms of service</a></li><li><a href="/disclaimer/">Risk and affiliate disclosure</a></li></ul></div></div>
 <p class="legal">For education and entertainment only. Not financial advice. Trading involves risk, including the loss of money. Charts and market data by <a href="https://www.tradingview.com/" {OUT}>TradingView</a>. Prices may be delayed. © 2026 Josh's Finance LLC</p></div></footer>
-<script src="/app.js?v=5" defer></script>{'<script src="/contact.js" defer></script>' if path == '/contact/' else ''}
+<script src="/app.js?v=6" defer></script>{'<script src="/contact.js" defer></script>' if path == '/contact/' else ''}
 </body>
 </html>
 '''
@@ -163,6 +163,8 @@ def cards(items, url, pre):
 def also(items): return '<ul class="also">' + ''.join(f'<li><b>{a}</b><span>{b}</span></li>' for a, b in items) + '</ul>'
 HOME_COURSES = cards([TRADE_COURSES[0], TRADE_COURSES[1]], SKOOL, 'home').replace('</div></article></div>', '</div></article>' + cards([AI_COURSES[0]], AISKOOL, 'home')[len('<div class="cgrid">'):])
 
+NEWSLETTER = '''<link rel="stylesheet" href="/newsletter/newsletter.css?v=1"><section class="nl-home" id="newsletter" style="--nl-ink:#111729;--nl-a:#ff9447;--nl-on:#1a0d02;--nl-f:Montserrat,system-ui,sans-serif"><div class="nl-w"><img src="/newsletter/cover.webp" width="680" height="880" alt="Cover of The 15-Minute Market Prep" loading="lazy"><div><h2>Know the levels <span>before Monday does.</span></h2><p>Get The 15-Minute Market Prep PDF now, then a free letter every Sunday with the Bitcoin, XRP and stock levels that matter and the week’s calendar.</p><a class="nl-btn" id="home-newsletter" href="/newsletter/">Get the free PDF and letter</a><small>Free. One email a week. Unsubscribe with one click.</small></div></div></section>'''
+
 # ---------- home ----------
 page('/', "Josh's Finance | Crypto & Stock Analysis, News and Live Prices",
  "I'm Josh. I break down Bitcoin, XRP and stocks in plain English. Get live prices, today's hottest market news, AI prompts and a free 7-day trading course.",
@@ -173,6 +175,7 @@ f'''{TAPE}
 <p class="proof"><b>{SUBS}</b> people subscribe to Josh's Finance <a href="https://www.youtube.com/@JoshsFinance" {OUT}>on YouTube</a></p></div>
 <img src="/josh.webp" width="880" height="878" alt="Josh, creator of Josh's Finance, smiling with his arms crossed" fetchpriority="high"></div></section>
 <section><div class="w"><div class="hd"><h2>Hottest market news right now</h2><a href="/news/">See all news</a></div>{stories(pick(['crypto', 'stocks'], 3))}<p class="note">Ranked by how new a story is and how many outlets are covering it. {UPDATED}</p></div></section>
+{NEWSLETTER}
 {OFFER}
 <section class="alt"><div class="w"><div class="hd"><h2>Current crypto and stock prices</h2><a href="/markets/">Open charts and the full dashboard</a></div>{PRICES}<p class="note">Holding XRP? <a href="/xrp-calculator/">See what it could be worth with the XRP calculator</a>, or read <a href="/xrp-news/">XRP news today</a>.</p></div></section>
 <section id="courses"><div class="w"><div class="hd"><h2>Free courses you can start today</h2><a href="/courses/">See all courses</a></div>{HOME_COURSES}</div></section>
@@ -328,7 +331,7 @@ f'''<div class="w doc"><form class="compose" data-compose data-user="josh" data-
 def policy(path, title, desc, body): page(path, f"{title} | Josh's Finance", desc, f'<div class="w top"><h1>{title}</h1><p>Last updated: {EDITED_TXT}</p></div><div class="w doc">{body}</div>')
 policy('/privacy/', 'Privacy Policy', "What information joshsfinance.com collects, how the free course sign-up works, which outside services load on the site, and how to have your data removed.", f'''
 <p>This policy covers joshsfinance.com, run by Josh's Finance LLC. Services we link to, such as Skool and YouTube, have their own policies.</p>
-<h2>What you give us</h2><p><b>Free course sign-up.</b> When you fill in the form, we collect your first name, your email address and the fact that you signed up on this site. We use it to send the 7-day course, your Skool invite and occasional related emails about our lessons and memberships. Every email has a way to unsubscribe. Our sign-up form uses Cloudflare Turnstile to block bots, which checks technical details of your browser and connection.</p><p><b>Free Discord claims.</b> If you claim the free Discord, we collect your exchange, UID, Discord username, email and sign-up date through a Google Form. We use them to confirm the sign-up in our partner dashboard and give you access.</p><p><b>Messages.</b> If you email us, we keep your address and message so we can reply.</p><p>Please don't send passwords, seed phrases, exchange logins or card numbers. We never need them.</p>
+<h2>What you give us</h2><p><b>Free course sign-up.</b> When you fill in the form, we collect your first name, your email address and the fact that you signed up on this site. We use it to send the 7-day course, your Skool invite and occasional related emails about our lessons and memberships. Every email has a way to unsubscribe. Our sign-up form uses Cloudflare Turnstile to block bots, which checks technical details of your browser and connection.</p><p><b>Sunday newsletter.</b> If you sign up for the newsletter or its free PDF, we collect your first name, email address and which page you signed up on, and we send you the PDF and one letter a week. If you signed up for our free course or community, you may also get the newsletter. We record whether a letter was opened and which links were clicked, so we can see what's useful. Every letter has an unsubscribe link that works right away.</p><p><b>Free Discord claims.</b> If you claim the free Discord, we collect your exchange, UID, Discord username, email and sign-up date through a Google Form. We use them to confirm the sign-up in our partner dashboard and give you access.</p><p><b>Messages.</b> If you email us, we keep your address and message so we can reply.</p><p>Please don't send passwords, seed phrases, exchange logins or card numbers. We never need them.</p>
 <h2>What is collected automatically</h2><p>The site is hosted on GitHub Pages and may be delivered through Cloudflare. They process technical details such as your IP address, browser type and the page requested to deliver and protect the site. We don't use advertising pixels.</p><p><b>Analytics.</b> We use Google Analytics to count visits, see which pages and links people use, and learn which site or video sent them. It sets cookies and receives your device details, approximate location and the pages you view. We don't send it your name, email or messages, and we have advertising features turned off. In the European Economic Area, the UK and Switzerland, analytics cookies are off by default. Analytics does not load if your browser sends a Do Not Track or Global Privacy Control signal. See <a href="https://policies.google.com/technologies/partner-sites" {OUT}>how Google uses this data</a>.</p>
 <h2>Outside services on our pages</h2><ul><li><b>Google</b> receives and stores the sign-up form through Google Apps Script, and is used to send our email. See <a href="https://policies.google.com/privacy" {OUT}>Google's privacy policy</a>.</li><li><b>TradingView</b> supplies the charts, prices and calendar. See <a href="https://www.tradingview.com/privacy-policy/" {OUT}>TradingView's privacy policy</a>.</li><li><b>YouTube</b> supplies the video player, in its privacy-enhanced mode. It may use cookies or similar storage when you press play.</li><li><b>Alternative.me</b> supplies the Fear &amp; Greed Index.</li><li><b>Coinbase</b> supplies the XRP price in the XRP calculator. The numbers you type into the calculator stay in your browser.</li></ul><p>Your browser contacts these services directly when a page uses them, so they can see your IP address and browser details. They may use cookies under their own policies.</p>
 <h2>How information is shared</h2><p>We don't sell your personal information. We share it only with the service providers that help us run the site and send email, when the law requires it, or to protect our rights or the safety of others.</p>
@@ -466,3 +469,6 @@ news_day = (NEWS['updated'] or EDITED)[:10]
 urls = [('/', news_day), ('/about/', EDITED), ('/news/', news_day), ('/markets/', EDITED), ('/xrp-calculator/', EDITED), *([('/xrp-news/', XRP_DAY)] if XD else []), ('/videos/', EDITED), *[(f'/videos/{v["slug"]}/', EDITED) for v in VIDEOS], ('/partners/', EDITED), ('/ai/', news_day), ('/free/', EDITED), ('/courses/', EDITED), ('/contact/', EDITED), ('/privacy/', EDITED), ('/terms/', EDITED), ('/disclaimer/', EDITED)]
 open(ROOT + '/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n' for u, d in urls) + '</urlset>\n')
 print('built', len(urls), 'pages')
+if os.path.exists(f'{ROOT}/newsletter/issues'):
+    import subprocess, sys  # newsletter pages share this header and footer, and add their own sitemap lines
+    subprocess.run([sys.executable, f'{ROOT}/scripts/newsletter.py'], check=True)

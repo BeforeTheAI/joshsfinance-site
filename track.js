@@ -25,6 +25,6 @@
  document.addEventListener('submit',function(e){
   var f=e.target;if(f.id!=='f'&&!f.hasAttribute('data-signup'))return;
   var n=0,t=setInterval(function(){var d=document.getElementById('done')||f.parentNode.querySelector('.done');
-   if(d&&d.offsetParent!==null){clearInterval(t);gtag('event','generate_lead',{form:'free_email_course'});}else if(++n>30)clearInterval(t);},400);
+   if(d&&d.offsetParent!==null){clearInterval(t);gtag('event','generate_lead',{form:f.dataset.list==='news'?'newsletter':'free_email_course'});}else if(++n>30)clearInterval(t);},400);
  });
 })();

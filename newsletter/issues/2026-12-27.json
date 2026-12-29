@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-27",
+ "no": 1,
+ "title": "Stocks end the year near the highs. Crypto still has to prove it.",
+ "subject": "The levels to know before Monday (BTC, XRP, S&P 500)",
+ "preheader": "Fed minutes on Wednesday, a short trading week and the levels that matter for Bitcoin, XRP and stocks.",
+ "intro": [
+  "The S&P 500 gained about 1.8% in a shortened week and finished back above its 50-day and 200-day averages. Bitcoin and XRP bounced too, but both are still under their 50-day averages. That’s the split to watch this week.",
+  "Stocks trade Monday to Thursday and close Friday for New Year’s Day. Fewer people trading can make moves look bigger than they are."
+ ],
+ "tiles": [
+  [
+   "S&P 500",
+   "7,430.93"
+  ],
+  [
+   "Nasdaq-100",
+   "28,003.51"
+  ],
+  [
+   "Bitcoin",
+   "$49,814"
+  ],
+  [
+   "XRP",
+   "$0.8051"
+  ],
+  [
+   "Ethereum",
+   "$1,594"
+  ]
+ ],
+ "asof": "Stock prices are Thursday, December 24 closes. Crypto prices are from Sunday morning, December 27, Eastern time.",
+ "sections": [
+  {
+   "h": "The levels that matter this week",
+   "kind": "table",
+   "cols": [
+    "Market",
+    "Support",
+    "Resistance",
+    "What would prove it wrong"
+   ],
+   "rows": [
+    [
+     "Bitcoin",
+     "$48,791, then $47,500",
+     "$50,180, then $51,800",
+     "A daily close under $47,133 ends the bounce"
+    ],
+    [
+     "XRP",
+     "$0.7968, then $0.7793",
+     "$0.8206, then $0.8300",
+     "A daily close under $0.7793 puts sellers back in charge"
+    ],
+    [
+     "Ethereum",
+     "$1,574, then $1,537",
+     "$1,604, then $1,638",
+     "A daily close under $1,492"
+    ],
+    [
+     "S&P 500",
+     "7,405 to 7,391, then 7,264",
+     "7,436, then 7,500",
+     "A close under 7,391, its 200-day average"
+    ],
+    [
+     "Nasdaq-100",
+     "27,654, then 27,188",
+     "28,118, then 28,299",
+     "A close under 27,654, its 50-day average"
+    ]
+   ],
+   "note": "Support is a price where buyers stepped in before. Resistance is where sellers did. Treat both as zones, not exact lines."
+  },
+  {
+   "h": "What the charts are saying",
+   "kind": "bullets",
+   "items": [
+    "**Bitcoin** is sitting on its 20-day average. The 50-day average is much higher, near $55,559, so a move back over $50,180 is only the first step.",
+    "**XRP** needs $0.8300 before its 50-day average near $0.8745 comes into play. Under $0.7968, the next stop is $0.7793.",
+    "**The Nasdaq-100** is the one to watch in stocks. It’s above its 50-day average but still under its 200-day at 28,299. A close over that would put it above all three major averages."
+   ]
+  },
+  {
+   "h": "The week’s calendar",
+   "kind": "table",
+   "cols": [
+    "When (ET)",
+    "What",
+    "Why it matters"
+   ],
+   "rows": [
+    [
+     "Tue 9:00 AM",
+     "Case-Shiller home prices",
+     "A slow-moving read on housing"
+    ],
+    [
+     "Wed 9:45 AM",
+     "Chicago PMI",
+     "How factories are doing"
+    ],
+    [
+     "Wed 2:00 PM",
+     "**Fed minutes**",
+     "The biggest event of the week. Shows how worried the Fed is about inflation"
+    ],
+    [
+     "Thu 8:30 AM",
+     "Jobless claims",
+     "An early sign of layoffs"
+    ],
+    [
+     "Fri",
+     "US markets closed",
+     "Crypto keeps trading"
+    ]
+   ]
+  },
+  {
+   "h": "Why Wednesday matters",
+   "kind": "text",
+   "p": [
+    "Core PCE, the inflation number the Fed watches most, is at 3.4%. Traders already expect more rate hikes in 2027. If the minutes sound tougher than people expect, that’s usually a headwind for both stocks and crypto. If they sound calmer, resistance levels are easier to break."
+   ]
+  },
+  {
+   "h": "Stocks to watch",
+   "kind": "bullets",
+   "items": [
+    "**Palantir ($208.16)** is about 2% under its 52-week high of $212.94. A close above it would be a breakout. $206.94 is the first support.",
+    "**Alphabet ($292.91)** is right at its 50-day average. $293.52 is the ceiling and $290.90 is the floor.",
+    "**Strategy ($65.90)** rose 7.3% on Thursday as Bitcoin bounced, but it’s still far below its 50-day average near $99.85."
+   ]
+  },
+  {
+   "h": "Do this before Monday",
+   "kind": "text",
+   "p": [
+    "Pick one market from the table. Write down one support, one resistance and the close that would prove you wrong. Then set two alerts and leave it alone until one of them goes off."
+   ]
+  }
+ ]
+}
