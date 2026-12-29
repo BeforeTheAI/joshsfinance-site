@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:23:27Z",
+ "updated": "2026-12-29T05:00:51Z",
  "items": [
   {
    "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
@@ -10,7 +10,7 @@
    "also": [
     "The Block"
    ],
-   "score": 11.82
+   "score": 11.46
   },
   {
    "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
@@ -21,7 +21,16 @@
    "also": [
     "Bitcoin Magazine"
    ],
-   "score": 11.6
+   "score": 11.26
+  },
+  {
+   "title": "U.S. judge closes $40 million fund from Musk, Tesla SEC settlement",
+   "url": "https://www.investing.com/news/stock-market-news/us-judge-closes-40-million-fund-from-musk-tesla-sec-settlement-5105740",
+   "source": "Investing.com",
+   "date": "2026-12-29T04:38:06Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 10.81
   },
   {
    "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
@@ -32,16 +41,7 @@
    "also": [
     "Cointelegraph"
    ],
-   "score": 9.78
-  },
-  {
-   "title": "US judge closes Musk, Tesla fund created through SEC settlement",
-   "url": "https://www.investing.com/news/stock-market-news/us-judge-closes-musk-tesla-fund-created-through-sec-settlement-5105443",
-   "source": "Investing.com",
-   "date": "2026-12-28T23:36:17Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 9.34
+   "score": 9.36
   },
   {
    "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
@@ -50,7 +50,7 @@
    "date": "2026-12-29T02:15:39Z",
    "cat": "stocks",
    "also": [],
-   "score": 8.96
+   "score": 8.25
   },
   {
    "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
@@ -61,16 +61,7 @@
    "also": [
     "The Block"
    ],
-   "score": 8.51
-  },
-  {
-   "title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
-   "url": "https://www.investing.com/news/stock-market-news/risky-business-amazons-purported-80b-chip-loan-deal-with-nvidia-set-to-open-5105281",
-   "source": "Investing.com",
-   "date": "2026-12-28T22:12:32Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 8.33
+   "score": 8.24
   },
   {
    "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
@@ -81,7 +72,16 @@
    "also": [
     "The Block"
    ],
-   "score": 8.28
+   "score": 8.03
+  },
+  {
+   "title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
+   "url": "https://www.investing.com/news/stock-market-news/risky-business-amazons-purported-80b-chip-loan-deal-with-nvidia-set-to-open-5105281",
+   "source": "Investing.com",
+   "date": "2026-12-28T22:12:32Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 7.81
   },
   {
    "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
@@ -90,7 +90,7 @@
    "date": "2026-12-28T22:12:01Z",
    "cat": "crypto",
    "also": [],
-   "score": 7.83
+   "score": 7.3
   },
   {
    "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
@@ -99,16 +99,7 @@
    "date": "2026-12-28T17:36:00Z",
    "cat": "crypto",
    "also": [],
-   "score": 7.48
-  },
-  {
-   "title": "Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill",
-   "url": "https://www.investing.com/news/stock-market-news/crypto-stocks-slide-premarket-as-bitcoin-drops-on-chipcurb-jitters-5104513",
-   "source": "Investing.com",
-   "date": "2026-12-28T22:32:38Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 7.45
+   "score": 7.1
   },
   {
    "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
@@ -117,7 +108,52 @@
    "date": "2026-12-28T20:56:12Z",
    "cat": "crypto",
    "also": [],
-   "score": 7.41
+   "score": 6.93
+  },
+  {
+   "title": "Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill",
+   "url": "https://www.investing.com/news/stock-market-news/crypto-stocks-slide-premarket-as-bitcoin-drops-on-chipcurb-jitters-5104513",
+   "source": "Investing.com",
+   "date": "2026-12-28T22:32:38Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.91
+  },
+  {
+   "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+   "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "source": "CNBC",
+   "date": "2026-12-29T04:42:42Z",
+   "cat": "ai",
+   "also": [],
+   "score": 6.85
+  },
+  {
+   "title": "Why is CXMT stock climbing today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-cxmt-stock-climbing-today-93CH-5105741",
+   "source": "Investing.com",
+   "date": "2026-12-29T04:41:17Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.84
+  },
+  {
+   "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+   "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+   "source": "The Block",
+   "date": "2026-12-29T04:36:52Z",
+   "cat": "crypto",
+   "also": [],
+   "score": 6.8
+  },
+  {
+   "title": "CXMT shares rise after U.S. removes it from Chinese military blacklist",
+   "url": "https://www.investing.com/news/stock-market-news/cxmt-shares-climb-after-us-removes-it-from-chinese-military-blacklist-5105739",
+   "source": "Investing.com",
+   "date": "2026-12-29T04:34:25Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.78
   },
   {
    "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
@@ -126,25 +162,16 @@
    "date": "2026-12-28T20:59:00Z",
    "cat": "stocks",
    "also": [],
-   "score": 6.93
+   "score": 6.44
   },
   {
-   "title": "Why is China Vanke stock sliding today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-china-vanke-stock-sliding-today-93CH-5105720",
+   "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
+   "url": "https://www.investing.com/news/stock-market-news/asia-stocks-rebound-as-investors-shrug-off-us-strikes-on-cuba-chip-curbs-5105729",
    "source": "Investing.com",
-   "date": "2026-12-29T02:50:26Z",
+   "date": "2026-12-29T03:33:39Z",
    "cat": "stocks",
    "also": [],
-   "score": 6.73
-  },
-  {
-   "title": "China Vanke plans restructuring of $1.9 bln domestic bonds; shares drop",
-   "url": "https://www.investing.com/news/stock-market-news/china-vanke-plans-restructuring-of-19-bln-domestic-bonds-shares-drop-5105713",
-   "source": "Investing.com",
-   "date": "2026-12-29T02:37:37Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.63
+   "score": 6.31
   },
   {
    "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
@@ -153,7 +180,16 @@
    "date": "2026-12-28T19:17:10Z",
    "cat": "crypto",
    "also": [],
-   "score": 6.42
+   "score": 5.99
+  },
+  {
+   "title": "Why is China Vanke stock sliding today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-china-vanke-stock-sliding-today-93CH-5105720",
+   "source": "Investing.com",
+   "date": "2026-12-29T02:50:26Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 5.99
   },
   {
    "title": "Oracle, Tesla among market cap stock movers on Monday",
@@ -162,7 +198,16 @@
    "date": "2026-12-28T19:01:26Z",
    "cat": "stocks",
    "also": [],
-   "score": 6.35
+   "score": 5.93
+  },
+  {
+   "title": "China Vanke plans restructuring of $1.9 bln domestic bonds; shares drop",
+   "url": "https://www.investing.com/news/stock-market-news/china-vanke-plans-restructuring-of-19-bln-domestic-bonds-shares-drop-5105713",
+   "source": "Investing.com",
+   "date": "2026-12-29T02:37:37Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 5.9
   },
   {
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -171,16 +216,7 @@
    "date": "2026-12-28T20:33:01Z",
    "cat": "ai",
    "also": [],
-   "score": 6.29
-  },
-  {
-   "title": "UK watchdog tells consumers not to share bank details with AI agents",
-   "url": "https://www.investing.com/news/stock-market-news/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-5105520",
-   "source": "Investing.com",
-   "date": "2026-12-29T01:42:36Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.21
+   "score": 5.82
   },
   {
    "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
@@ -189,16 +225,7 @@
    "date": "2026-12-28T20:02:19Z",
    "cat": "ai",
    "also": [],
-   "score": 6.14
-  },
-  {
-   "title": "Why is Janus Electric stock tumbling today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-janus-electric-stock-tumbling-today-93CH-5105668",
-   "source": "Investing.com",
-   "date": "2026-12-29T01:22:31Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.06
+   "score": 5.69
   },
   {
    "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
@@ -207,7 +234,16 @@
    "date": "2026-12-28T17:50:47Z",
    "cat": "crypto",
    "also": [],
-   "score": 6.04
+   "score": 5.65
+  },
+  {
+   "title": "UK watchdog tells consumers not to share bank details with AI agents",
+   "url": "https://www.investing.com/news/stock-market-news/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-5105520",
+   "source": "Investing.com",
+   "date": "2026-12-29T01:42:36Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 5.53
   },
   {
    "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
@@ -216,25 +252,7 @@
    "date": "2026-12-28T17:16:45Z",
    "cat": "ai",
    "also": [],
-   "score": 5.9
-  },
-  {
-   "title": "Asia shares gain on hopes Cuba tensions will be brief",
-   "url": "https://www.investing.com/news/stock-market-news/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief-5105614",
-   "source": "Investing.com",
-   "date": "2026-12-29T00:54:15Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 5.86
-  },
-  {
-   "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-   "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
-   "source": "Decrypt",
-   "date": "2026-12-28T18:56:30Z",
-   "cat": "crypto",
-   "also": [],
-   "score": 5.83
+   "score": 5.53
   },
   {
    "title": "The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders",
@@ -243,16 +261,16 @@
    "date": "2026-12-28T16:57:19Z",
    "cat": "crypto",
    "also": [],
-   "score": 5.82
+   "score": 5.46
   },
   {
-   "title": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
-   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
-   "source": "Investing.com",
-   "date": "2026-12-29T00:42:11Z",
-   "cat": "stocks",
+   "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+   "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+   "source": "Decrypt",
+   "date": "2026-12-28T18:56:30Z",
+   "cat": "crypto",
    "also": [],
-   "score": 5.78
+   "score": 5.41
   },
   {
    "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
@@ -261,34 +279,25 @@
    "date": "2026-12-28T16:43:29Z",
    "cat": "crypto",
    "also": [],
-   "score": 5.77
+   "score": 5.41
   },
   {
-   "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
-   "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
-   "source": "Decrypt",
-   "date": "2026-12-28T16:22:15Z",
-   "cat": "crypto",
-   "also": [],
-   "score": 5.69
-  },
-  {
-   "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
-   "url": "https://www.cnbc.com/2026/12/28/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-   "source": "CNBC",
-   "date": "2026-12-28T23:28:42Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 5.29
-  },
-  {
-   "title": "Under Armour rises after Fairfax Financial discloses $23.3M stock buy",
-   "url": "https://www.investing.com/news/stock-market-news/under-armour-rises-after-fairfax-financial-discloses-233m-stock-buy-5105376",
+   "title": "Why is Janus Electric stock tumbling today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-janus-electric-stock-tumbling-today-93CH-5105668",
    "source": "Investing.com",
-   "date": "2026-12-28T22:56:37Z",
+   "date": "2026-12-29T01:22:31Z",
    "cat": "stocks",
    "also": [],
-   "score": 5.09
+   "score": 5.4
+  },
+  {
+   "title": "Asia shares gain on hopes Cuba tensions will be brief",
+   "url": "https://www.investing.com/news/stock-market-news/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief-5105614",
+   "source": "Investing.com",
+   "date": "2026-12-29T00:54:15Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 5.22
   },
   {
    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -297,7 +306,7 @@
    "date": "2026-12-28T22:30:28Z",
    "cat": "ai",
    "also": [],
-   "score": 4.94
+   "score": 4.4
   },
   {
    "title": "Can a word-guessing game keep AI under control?",
@@ -306,7 +315,7 @@
    "date": "2026-12-28T21:27:00Z",
    "cat": "ai",
    "also": [],
-   "score": 4.58
+   "score": 4.08
   },
   {
    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -315,7 +324,7 @@
    "date": "2026-12-27T19:32:22Z",
    "cat": "ai",
    "also": [],
-   "score": 3.72
+   "score": 3.64
   },
   {
    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
@@ -324,7 +333,7 @@
    "date": "2026-12-28T15:13:10Z",
    "cat": "ai",
    "also": [],
-   "score": 2.93
+   "score": 2.61
   },
   {
    "title": "2026 was the year that AI changed security forever",
@@ -333,7 +342,7 @@
    "date": "2026-12-28T13:00:38Z",
    "cat": "ai",
    "also": [],
-   "score": 2.51
+   "score": 2.23
   },
   {
    "title": "I’m ready to hand my inbox over to AI",
@@ -342,7 +351,7 @@
    "date": "2026-12-28T13:00:00Z",
    "cat": "ai",
    "also": [],
-   "score": 2.5
+   "score": 2.23
   },
   {
    "title": "The year AI broke our faith in the written world",
@@ -351,7 +360,7 @@
    "date": "2026-12-28T12:30:00Z",
    "cat": "ai",
    "also": [],
-   "score": 2.42
+   "score": 2.15
   },
   {
    "title": "The AI race to where?",
@@ -360,7 +369,7 @@
    "date": "2026-12-28T12:00:00Z",
    "cat": "ai",
    "also": [],
-   "score": 2.33
+   "score": 2.08
   },
   {
    "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
@@ -369,7 +378,7 @@
    "date": "2026-12-28T03:51:54Z",
    "cat": "ai",
    "also": [],
-   "score": 1.3
+   "score": 1.16
   },
   {
    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -378,7 +387,7 @@
    "date": "2026-12-27T22:15:00Z",
    "cat": "ai",
    "also": [],
-   "score": 0.87
+   "score": 0.78
   }
  ]
 }
