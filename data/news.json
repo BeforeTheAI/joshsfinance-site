@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:23:27Z",
+ "updated": "2026-12-30T00:23:28Z",
  "items": [
   {
    "title": "Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline",
@@ -11,7 +11,7 @@
     "The Block",
     "Cointelegraph"
    ],
-   "score": 15.64
+   "score": 15.39
   },
   {
    "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
@@ -22,7 +22,7 @@
    "also": [
     "Cointelegraph"
    ],
-   "score": 11.89
+   "score": 11.66
   },
   {
    "title": "Google says hacker stole code of two Gemini AI models in data breach",
@@ -31,7 +31,7 @@
    "date": "2026-12-29T22:18:51Z",
    "cat": "stocks",
    "also": [],
-   "score": 10.98
+   "score": 10.53
   },
   {
    "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
@@ -40,7 +40,16 @@
    "date": "2026-12-29T16:16:00Z",
    "cat": "ai",
    "also": [],
-   "score": 9.71
+   "score": 9.42
+  },
+  {
+   "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+   "source": "Investing.com",
+   "date": "2026-12-30T00:05:00Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 9.35
   },
   {
    "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
@@ -51,7 +60,7 @@
    "also": [
     "The Block"
    ],
-   "score": 9.52
+   "score": 9.27
   },
   {
    "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
@@ -60,7 +69,7 @@
    "date": "2026-12-29T21:00:03Z",
    "cat": "stocks",
    "also": [],
-   "score": 9.4
+   "score": 8.99
   },
   {
    "title": "Solana lender Save to shut down after exploit, citing AI security risks",
@@ -69,7 +78,7 @@
    "date": "2026-12-29T21:59:45Z",
    "cat": "crypto",
    "also": [],
-   "score": 9.34
+   "score": 8.9
   },
   {
    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
@@ -78,7 +87,7 @@
    "date": "2026-12-29T21:08:46Z",
    "cat": "ai",
    "also": [],
-   "score": 8.96
+   "score": 8.55
   },
   {
    "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
@@ -87,7 +96,7 @@
    "date": "2026-12-29T22:12:43Z",
    "cat": "crypto",
    "also": [],
-   "score": 8.93
+   "score": 8.49
   },
   {
    "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
@@ -96,7 +105,7 @@
    "date": "2026-12-29T17:41:49Z",
    "cat": "crypto",
    "also": [],
-   "score": 8.66
+   "score": 8.34
   },
   {
    "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
@@ -105,7 +114,7 @@
    "date": "2026-12-29T22:24:58Z",
    "cat": "ai",
    "also": [],
-   "score": 8.53
+   "score": 8.08
   },
   {
    "title": "21Shares to shutter 9 US crypto ETFs in January",
@@ -114,7 +123,7 @@
    "date": "2026-12-29T23:02:40Z",
    "cat": "crypto",
    "also": [],
-   "score": 8.33
+   "score": 7.86
   },
   {
    "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
@@ -123,7 +132,16 @@
    "date": "2026-12-29T20:34:57Z",
    "cat": "crypto",
    "also": [],
-   "score": 8.23
+   "score": 7.83
+  },
+  {
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "source": "TechCrunch",
+   "date": "2026-12-30T00:02:26Z",
+   "cat": "ai",
+   "also": [],
+   "score": 7.83
   },
   {
    "title": "Five REIT ETFs worth tracking: yields, returns, and costs compared",
@@ -132,34 +150,7 @@
    "date": "2026-12-29T22:39:05Z",
    "cat": "stocks",
    "also": [],
-   "score": 8.14
-  },
-  {
-   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
-   "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
-   "source": "Decrypt",
-   "date": "2026-12-29T19:16:03Z",
-   "cat": "crypto",
-   "also": [],
-   "score": 7.71
-  },
-  {
-   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-   "source": "The Verge",
-   "date": "2026-12-29T22:44:41Z",
-   "cat": "ai",
-   "also": [],
    "score": 7.68
-  },
-  {
-   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-   "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-   "source": "Decrypt",
-   "date": "2026-12-29T21:36:03Z",
-   "cat": "crypto",
-   "also": [],
-   "score": 7.66
   },
   {
    "title": "Nvidia vs Anthropic: Who will dominate the AI trade in 2027?",
@@ -168,7 +159,25 @@
    "date": "2026-12-29T11:58:28Z",
    "cat": "stocks",
    "also": [],
-   "score": 7.6
+   "score": 7.38
+  },
+  {
+   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+   "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+   "source": "Decrypt",
+   "date": "2026-12-29T19:16:03Z",
+   "cat": "crypto",
+   "also": [],
+   "score": 7.35
+  },
+  {
+   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+   "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+   "source": "Decrypt",
+   "date": "2026-12-29T21:36:03Z",
+   "cat": "crypto",
+   "also": [],
+   "score": 7.23
   },
   {
    "title": "Nvidia’s grip on AI market loosens as Huang’s troubles persist",
@@ -177,7 +186,16 @@
    "date": "2026-12-29T18:54:23Z",
    "cat": "stocks",
    "also": [],
-   "score": 7.58
+   "score": 7.23
+  },
+  {
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source": "The Verge",
+   "date": "2026-12-29T22:44:41Z",
+   "cat": "ai",
+   "also": [],
+   "score": 7.22
   },
   {
    "title": "SpaceX shares climb after filing FCC bid for 605-satellite Lunarlink network",
@@ -186,16 +204,7 @@
    "date": "2026-12-29T18:00:57Z",
    "cat": "stocks",
    "also": [],
-   "score": 7.27
-  },
-  {
-   "title": "Ethereum to pause attester slashing amid AI security concerns",
-   "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns",
-   "source": "Cointelegraph",
-   "date": "2026-12-29T20:35:54Z",
-   "cat": "crypto",
-   "also": [],
-   "score": 7.23
+   "score": 6.94
   },
   {
    "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
@@ -204,7 +213,16 @@
    "date": "2026-12-29T16:17:58Z",
    "cat": "crypto",
    "also": [],
-   "score": 7.22
+   "score": 6.93
+  },
+  {
+   "title": "Ethereum to pause attester slashing amid AI security concerns",
+   "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns",
+   "source": "Cointelegraph",
+   "date": "2026-12-29T20:35:54Z",
+   "cat": "crypto",
+   "also": [],
+   "score": 6.84
   },
   {
    "title": "Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks",
@@ -213,16 +231,7 @@
    "date": "2026-12-29T21:41:15Z",
    "cat": "stocks",
    "also": [],
-   "score": 7.2
-  },
-  {
-   "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
-   "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
-   "source": "Decrypt",
-   "date": "2026-12-29T20:08:10Z",
-   "cat": "crypto",
-   "also": [],
-   "score": 7.05
+   "score": 6.77
   },
   {
    "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
@@ -231,25 +240,25 @@
    "date": "2026-12-29T17:18:44Z",
    "cat": "stocks",
    "also": [],
-   "score": 7.03
+   "score": 6.72
   },
   {
-   "title": "Meta AI chief said AI will be better than humans, contradicted Zuckerberg - NYT",
-   "url": "https://www.investing.com/news/stock-market-news/meta-ai-chief-said-ai-will-be-better-than-humans-contradicted-zuckerberg--nyt-5106493",
-   "source": "Investing.com",
-   "date": "2026-12-29T21:08:42Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.96
-  },
-  {
-   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-   "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
+   "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+   "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts",
    "source": "Cointelegraph",
-   "date": "2026-12-29T16:52:31Z",
+   "date": "2026-12-29T11:00:20Z",
    "cat": "crypto",
    "also": [],
-   "score": 6.9
+   "score": 6.69
+  },
+  {
+   "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+   "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+   "source": "Decrypt",
+   "date": "2026-12-29T20:08:10Z",
+   "cat": "crypto",
+   "also": [],
+   "score": 6.67
   },
   {
    "title": "Google discloses cyberattack targeting Gemini model testing environment",
@@ -258,7 +267,16 @@
    "date": "2026-12-29T14:56:18Z",
    "cat": "stocks",
    "also": [],
-   "score": 6.83
+   "score": 6.56
+  },
+  {
+   "title": "Meta AI chief said AI will be better than humans, contradicted Zuckerberg - NYT",
+   "url": "https://www.investing.com/news/stock-market-news/meta-ai-chief-said-ai-will-be-better-than-humans-contradicted-zuckerberg--nyt-5106493",
+   "source": "Investing.com",
+   "date": "2026-12-29T21:08:42Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.55
   },
   {
    "title": "European shares mixed despite Cuba caution, Fed cues",
@@ -267,7 +285,7 @@
    "date": "2026-12-29T16:38:50Z",
    "cat": "stocks",
    "also": [],
-   "score": 6.82
+   "score": 6.53
   },
   {
    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -276,16 +294,7 @@
    "date": "2026-12-29T16:05:00Z",
    "cat": "ai",
    "also": [],
-   "score": 6.65
-  },
-  {
-   "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
-   "url": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441",
-   "source": "Investing.com",
-   "date": "2026-12-29T22:00:43Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.34
+   "score": 6.37
   },
   {
    "title": "Gold could bottom well before the Fed stops raising rates — if it hasn’t already",
@@ -294,16 +303,16 @@
    "date": "2026-12-29T14:41:00Z",
    "cat": "stocks",
    "also": [],
-   "score": 6.26
+   "score": 6.0
   },
   {
-   "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.05%",
-   "url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-005-5106612",
+   "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
+   "url": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441",
    "source": "Investing.com",
-   "date": "2026-12-29T21:31:25Z",
+   "date": "2026-12-29T22:00:43Z",
    "cat": "stocks",
    "also": [],
-   "score": 6.13
+   "score": 5.91
   },
   {
    "title": "Claude’s office suite is a logical step toward workplace slopification",
@@ -312,7 +321,7 @@
    "date": "2026-12-29T13:00:00Z",
    "cat": "ai",
    "also": [],
-   "score": 5.33
+   "score": 5.1
   },
   {
    "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -321,7 +330,7 @@
    "date": "2026-12-29T11:11:29Z",
    "cat": "ai",
    "also": [],
-   "score": 4.93
+   "score": 4.73
   },
   {
    "title": "AI will get cheaper to use, and pricier to build, in 2027",
@@ -330,7 +339,7 @@
    "date": "2026-12-29T15:45:00Z",
    "cat": "ai",
    "also": [],
-   "score": 4.06
+   "score": 3.78
   },
   {
    "title": "PlayStation has been training AI on your personal data for months",
@@ -339,7 +348,7 @@
    "date": "2026-12-29T13:57:14Z",
    "cat": "ai",
    "also": [],
-   "score": 3.57
+   "score": 3.32
   },
   {
    "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
@@ -348,7 +357,7 @@
    "date": "2026-12-28T17:16:45Z",
    "cat": "ai",
    "also": [],
-   "score": 3.31
+   "score": 3.26
   },
   {
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -357,7 +366,7 @@
    "date": "2026-12-28T20:33:01Z",
    "cat": "ai",
    "also": [],
-   "score": 3.03
+   "score": 2.96
   },
   {
    "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
@@ -366,7 +375,7 @@
    "date": "2026-12-28T20:02:19Z",
    "cat": "ai",
    "also": [],
-   "score": 2.99
+   "score": 2.92
   },
   {
    "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
@@ -375,16 +384,7 @@
    "date": "2026-12-29T04:42:42Z",
    "cat": "ai",
    "also": [],
-   "score": 1.84
-  },
-  {
-   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-   "source": "TechCrunch",
-   "date": "2026-12-28T22:30:28Z",
-   "cat": "ai",
-   "also": [],
-   "score": 1.18
+   "score": 1.72
   }
  ]
 }
