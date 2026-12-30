@@ -1,17 +1,6 @@
 {
- "updated": "2026-12-30T19:23:29Z",
+ "updated": "2026-12-30T20:23:30Z",
  "items": [
-  {
-   "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-   "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
-   "source": "Cointelegraph",
-   "date": "2026-12-30T15:59:01Z",
-   "cat": "crypto",
-   "also": [
-    "Bitcoin Magazine"
-   ],
-   "score": 16.49
-  },
   {
    "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
    "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi",
@@ -22,7 +11,18 @@
     "Decrypt",
     "Bitcoin Magazine"
    ],
-   "score": 16.48
+   "score": 16.17
+  },
+  {
+   "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+   "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
+   "source": "Cointelegraph",
+   "date": "2026-12-30T15:59:01Z",
+   "cat": "crypto",
+   "also": [
+    "Bitcoin Magazine"
+   ],
+   "score": 16.11
   },
   {
    "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
@@ -33,7 +33,7 @@
    "also": [
     "Cointelegraph"
    ],
-   "score": 14.74
+   "score": 14.35
   },
   {
    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -44,7 +44,27 @@
    "also": [
     "CNBC"
    ],
-   "score": 13.93
+   "score": 13.59
+  },
+  {
+   "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+   "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout",
+   "source": "Cointelegraph",
+   "date": "2026-12-30T19:38:27Z",
+   "cat": "crypto",
+   "also": [
+    "The Block"
+   ],
+   "score": 12.63
+  },
+  {
+   "title": "Musk says he cut off Anthropic at SpaceX, Tesla over ’tainted data’ dispute",
+   "url": "https://www.investing.com/news/stock-market-news/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-5107637",
+   "source": "Investing.com",
+   "date": "2026-12-30T19:54:30Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 11.26
   },
   {
    "title": "Musk denies Anthropic blocked SpaceX and Tesla, calls relationship \"very good\"",
@@ -53,7 +73,7 @@
    "date": "2026-12-30T18:52:54Z",
    "cat": "stocks",
    "also": [],
-   "score": 11.25
+   "score": 10.78
   },
   {
    "title": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
@@ -62,16 +82,7 @@
    "date": "2026-12-30T18:48:22Z",
    "cat": "stocks",
    "also": [],
-   "score": 11.21
-  },
-  {
-   "title": "Google says the Gemini hack was material. It hasn’t said why",
-   "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-   "source": "CNBC",
-   "date": "2026-12-30T18:24:15Z",
-   "cat": "ai",
-   "also": [],
-   "score": 11.02
+   "score": 10.75
   },
   {
    "title": "South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks",
@@ -82,7 +93,16 @@
    "also": [
     "Cointelegraph"
    ],
-   "score": 10.91
+   "score": 10.57
+  },
+  {
+   "title": "Google says the Gemini hack was material. It hasn’t said why",
+   "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+   "source": "CNBC",
+   "date": "2026-12-30T18:24:15Z",
+   "cat": "ai",
+   "also": [],
+   "score": 10.57
   },
   {
    "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -91,16 +111,34 @@
    "date": "2026-12-30T17:46:32Z",
    "cat": "crypto",
    "also": [],
-   "score": 10.74
+   "score": 10.31
   },
   {
-   "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
-   "url": "https://www.investing.com/news/stock-market-news/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-5107637",
-   "source": "Investing.com",
-   "date": "2026-12-30T17:42:40Z",
+   "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+   "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550",
+   "source": "MarketWatch",
+   "date": "2026-12-30T20:11:00Z",
    "cat": "stocks",
    "also": [],
-   "score": 10.71
+   "score": 9.4
+  },
+  {
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "source": "CNBC",
+   "date": "2026-12-30T19:43:41Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 9.18
+  },
+  {
+   "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+   "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5",
+   "source": "MarketWatch",
+   "date": "2026-12-30T19:42:00Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 9.16
   },
   {
    "title": "Wall Street slightly extends losses after Fed minutes, Santa rally under threat",
@@ -109,27 +147,7 @@
    "date": "2026-12-30T19:11:38Z",
    "cat": "stocks",
    "also": [],
-   "score": 9.4
-  },
-  {
-   "title": "Fed officials backed December rate hike and signaled support for future increases after inflation ’stalled,’ minutes show",
-   "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5",
-   "source": "MarketWatch",
-   "date": "2026-12-30T19:10:00Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 9.39
-  },
-  {
-   "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
-   "url": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
-   "source": "Bitcoin Magazine",
-   "date": "2026-12-29T13:15:00Z",
-   "cat": "crypto",
-   "also": [
-    "Cointelegraph"
-   ],
-   "score": 9.31
+   "score": 8.93
   },
   {
    "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
@@ -138,7 +156,7 @@
    "date": "2026-12-30T17:01:02Z",
    "cat": "crypto",
    "also": [],
-   "score": 8.91
+   "score": 8.5
   },
   {
    "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
@@ -147,7 +165,7 @@
    "date": "2026-12-30T18:46:04Z",
    "cat": "crypto",
    "also": [],
-   "score": 8.7
+   "score": 8.23
   },
   {
    "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
@@ -156,7 +174,7 @@
    "date": "2026-12-30T19:09:45Z",
    "cat": "crypto",
    "also": [],
-   "score": 8.39
+   "score": 7.91
   },
   {
    "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
@@ -165,7 +183,7 @@
    "date": "2026-12-30T16:21:32Z",
    "cat": "crypto",
    "also": [],
-   "score": 8.14
+   "score": 7.75
   },
   {
    "title": "Bittensor co-founder pledges to repay users after $39M hack",
@@ -174,16 +192,7 @@
    "date": "2026-12-30T18:25:50Z",
    "cat": "crypto",
    "also": [],
-   "score": 8.04
-  },
-  {
-   "title": "US judge rejects bid to reinstate Meta workers in AI bias case",
-   "url": "https://www.investing.com/news/stock-market-news/us-judge-rejects-bid-to-reinstate-meta-workers-in-ai-bias-case-5107721",
-   "source": "Investing.com",
-   "date": "2026-12-30T18:47:23Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 7.71
+   "score": 7.59
   },
   {
    "title": "Explainer-What we know about the hack that hit Google’s AI models",
@@ -192,7 +201,16 @@
    "date": "2026-12-30T15:12:23Z",
    "cat": "stocks",
    "also": [],
-   "score": 7.69
+   "score": 7.33
+  },
+  {
+   "title": "US judge rejects bid to reinstate Meta workers in AI bias case",
+   "url": "https://www.investing.com/news/stock-market-news/us-judge-rejects-bid-to-reinstate-meta-workers-in-ai-bias-case-5107721",
+   "source": "Investing.com",
+   "date": "2026-12-30T18:47:23Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 7.24
   },
   {
    "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
@@ -201,7 +219,43 @@
    "date": "2026-12-30T14:46:11Z",
    "cat": "crypto",
    "also": [],
-   "score": 7.53
+   "score": 7.18
+  },
+  {
+   "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+   "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084",
+   "source": "MarketWatch",
+   "date": "2026-12-30T20:21:00Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.98
+  },
+  {
+   "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+   "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn",
+   "source": "Cointelegraph",
+   "date": "2026-12-30T20:04:25Z",
+   "cat": "crypto",
+   "also": [],
+   "score": 6.84
+  },
+  {
+   "title": "Why is Vital Farms stock rallying today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-vital-farms-stock-rallying-today-93CH-5107782",
+   "source": "Investing.com",
+   "date": "2026-12-30T20:00:59Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.81
+  },
+  {
+   "title": "Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026",
+   "url": "https://www.cnbc.com/2026/12/30/savita-subramanian-bank-of-america-sp-500-2026-forecast.html",
+   "source": "CNBC",
+   "date": "2026-12-30T19:51:10Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.74
   },
   {
    "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
@@ -210,7 +264,25 @@
    "date": "2026-12-30T16:16:26Z",
    "cat": "crypto",
    "also": [],
-   "score": 7.1
+   "score": 6.72
+  },
+  {
+   "title": "Prediction market traders are split on rate outlook for 2027",
+   "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+   "source": "CNBC",
+   "date": "2026-12-30T19:47:49Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.71
+  },
+  {
+   "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+   "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4",
+   "source": "MarketWatch",
+   "date": "2026-12-30T19:41:00Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.65
   },
   {
    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
@@ -219,88 +291,7 @@
    "date": "2026-12-30T13:00:00Z",
    "cat": "ai",
    "also": [],
-   "score": 6.93
-  },
-  {
-   "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
-   "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
-   "source": "The Block",
-   "date": "2026-12-30T19:13:50Z",
-   "cat": "crypto",
-   "also": [],
-   "score": 6.92
-  },
-  {
-   "title": "Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally",
-   "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
-   "source": "Investing.com",
-   "date": "2026-12-30T12:54:11Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.9
-  },
-  {
-   "title": "Cisco, Rubrik among market cap stock movers on Wednesday",
-   "url": "https://www.investing.com/news/stock-market-news/cisco-rubrik-among-market-cap-stock-movers-on-wednesday-93CH-5107726",
-   "source": "Investing.com",
-   "date": "2026-12-30T19:05:36Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.85
-  },
-  {
-   "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
-   "url": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f",
-   "source": "MarketWatch",
-   "date": "2026-12-30T19:01:00Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.82
-  },
-  {
-   "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
-   "url": "https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441",
-   "source": "Investing.com",
-   "date": "2026-12-30T19:00:43Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.81
-  },
-  {
-   "title": "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
-   "url": "https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099",
-   "source": "MarketWatch",
-   "date": "2026-12-30T12:00:00Z",
-   "cat": "stocks",
-   "also": [],
    "score": 6.63
-  },
-  {
-   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-   "source": "CNBC",
-   "date": "2026-12-30T13:33:31Z",
-   "cat": "ai",
-   "also": [],
-   "score": 6.61
-  },
-  {
-   "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-   "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4",
-   "source": "MarketWatch",
-   "date": "2026-12-30T18:34:00Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.6
-  },
-  {
-   "title": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
-   "url": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3",
-   "source": "MarketWatch",
-   "date": "2026-12-30T11:47:00Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.57
   },
   {
    "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
@@ -309,7 +300,16 @@
    "date": "2026-12-29T16:16:00Z",
    "cat": "ai",
    "also": [],
-   "score": 6.51
+   "score": 6.44
+  },
+  {
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "source": "CNBC",
+   "date": "2026-12-30T13:33:31Z",
+   "cat": "ai",
+   "also": [],
+   "score": 6.3
   },
   {
    "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -318,7 +318,7 @@
    "date": "2026-12-30T15:27:00Z",
    "cat": "ai",
    "also": [],
-   "score": 6.28
+   "score": 5.92
   },
   {
    "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
@@ -327,7 +327,7 @@
    "date": "2026-12-30T10:31:09Z",
    "cat": "ai",
    "also": [],
-   "score": 5.71
+   "score": 5.46
   },
   {
    "title": "The year AI hacked it all",
@@ -336,7 +336,7 @@
    "date": "2026-12-30T12:00:00Z",
    "cat": "ai",
    "also": [],
-   "score": 5.63
+   "score": 5.34
   },
   {
    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
@@ -345,7 +345,7 @@
    "date": "2026-12-30T11:00:48Z",
    "cat": "ai",
    "also": [],
-   "score": 4.85
+   "score": 4.58
   },
   {
    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -354,7 +354,7 @@
    "date": "2026-12-29T16:05:00Z",
    "cat": "ai",
    "also": [],
-   "score": 3.5
+   "score": 3.43
   },
   {
    "title": "Claude’s office suite is a logical step toward workplace slopification",
@@ -363,16 +363,7 @@
    "date": "2026-12-29T13:00:00Z",
    "cat": "ai",
    "also": [],
-   "score": 2.8
-  },
-  {
-   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-   "source": "TechCrunch",
-   "date": "2026-12-30T00:02:26Z",
-   "cat": "ai",
-   "also": [],
-   "score": 2.76
+   "score": 2.74
   },
   {
    "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -381,7 +372,16 @@
    "date": "2026-12-29T11:11:29Z",
    "cat": "ai",
    "also": [],
-   "score": 2.7
+   "score": 2.65
+  },
+  {
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "source": "TechCrunch",
+   "date": "2026-12-30T00:02:26Z",
+   "cat": "ai",
+   "also": [],
+   "score": 2.64
   },
   {
    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -390,7 +390,7 @@
    "date": "2026-12-29T22:44:41Z",
    "cat": "ai",
    "also": [],
-   "score": 2.6
+   "score": 2.49
   }
  ]
 }
