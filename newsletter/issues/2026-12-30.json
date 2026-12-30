@@ -1,0 +1,167 @@
+{
+ "kind": "midweek",
+ "date": "2026-12-30",
+ "title": "The Fed talked tough. Here’s which levels held and which broke.",
+ "subject": "Which of Sunday’s levels broke after the Fed minutes",
+ "preheader": "New levels for Bitcoin, XRP and the S&P 500, the next big dates and recent wins with prices.",
+ "intro": [
+  "The Fed released the notes from its December meeting today. Almost all of the officials said more rate hikes would be appropriate. Stocks sank to their lows of the day after that. They got some of it back, but the S&P 500 still closed at 7,331.44, down 0.84%.",
+  "Higher rates make borrowing cost more and make safer savings pay more. That’s why stocks and crypto often struggle when the Fed sounds tough."
+ ],
+ "tiles": [],
+ "asof": "The S&P 500 and Nasdaq-100 are today’s closes, December 30. Bitcoin and XRP are from about 4:21 PM Eastern today. Alerts closed between December 20 and 27, 2026.",
+ "sections": [
+  {
+   "h": "Sunday’s levels: what held, what broke",
+   "kind": "bullets",
+   "items": [
+    "**S&P 500: broke.** Sunday’s letter said a close under 7,391 would prove the bounce wrong. Today’s close was 7,331.44.",
+    "**Nasdaq-100: broke.** The line was 27,654. It closed at 27,555.18.",
+    "**XRP: broke.** It’s near $0.7416, under both supports we listed ($0.7968 and $0.7793).",
+    "**Bitcoin: split.** It’s near $48,384. That’s under the first support at $48,791, but still above the second at $47,500."
+   ]
+  },
+  {
+   "h": "What to watch over the next few days",
+   "kind": "outlook",
+   "p": [
+    "Each white dot is the latest price between two levels. Nobody knows which side breaks first, so look at both. This is a quiet holiday week, and quick moves can reverse."
+   ],
+   "items": [
+    {
+     "name": "Bitcoin",
+     "price": "$48,384",
+     "support": "$47,641",
+     "down": "$47,159",
+     "resist": "$48,924",
+     "up": "$49,258",
+     "note": "It got above $48,924 earlier today and couldn’t stay there."
+    },
+    {
+     "name": "XRP",
+     "price": "$0.7416",
+     "support": "$0.735",
+     "down": "$0.715",
+     "resist": "$0.7596",
+     "up": "$0.7732",
+     "note": "The $0.7732 level is its 20-day average, the average price of the last 20 days."
+    },
+    {
+     "name": "S&P 500",
+     "price": "7,331.44",
+     "support": "7,264",
+     "down": "7,241",
+     "resist": "7,376.74",
+     "up": "7,393.87",
+     "note": "7,376.74 was Tuesday’s low. It was a floor yesterday, and now it’s the first ceiling."
+    }
+   ]
+  },
+  {
+   "h": "Dates that could move the market",
+   "kind": "catalysts",
+   "items": [
+    {
+     "date": "2026-12-31",
+     "time": "8:30 AM",
+     "what": "Weekly jobless claims",
+     "why": "Forecast is 190,000, up from 181,000. It’s also the last stock trading day of 2026."
+    },
+    {
+     "date": "2027-01-08",
+     "time": "8:30 AM",
+     "what": "December jobs report",
+     "why": "Forecast is 67,000 new jobs, after a loss of 6,000 in November. It feeds straight into the rate debate."
+    },
+    {
+     "date": "2027-01-13",
+     "time": "8:30 AM",
+     "what": "December inflation (CPI)",
+     "why": "Prices were up 3.7% from a year earlier in the last report. Inflation is what the Fed is worried about."
+    },
+    {
+     "date": "2027-01-27",
+     "time": "2:00 PM",
+     "what": "Fed rate decision",
+     "why": "The first one of 2027. Rates affect stocks, Bitcoin and XRP."
+    }
+   ],
+   "note": "US stocks are closed Friday, January 1. Crypto keeps trading."
+  },
+  {
+   "h": "Recent wins, with the prices",
+   "kind": "wins",
+   "closed": 71,
+   "p": [
+    "These five closed last week, before today’s drop. You can look up each price and day on your own chart."
+   ],
+   "rows": [
+    {
+     "name": "AMD",
+     "pl": 13.68,
+     "entry": "440.45",
+     "exit": "500.70",
+     "opened": "2026-12-16T09:45",
+     "closed": "2026-12-21T10:00"
+    },
+    {
+     "name": "Palantir",
+     "pl": 12.8,
+     "entry": "181.04",
+     "exit": "204.21",
+     "opened": "2026-12-15T13:00",
+     "closed": "2026-12-22T09:45"
+    },
+    {
+     "name": "Nvidia",
+     "pl": 9.78,
+     "entry": "123.07",
+     "exit": "135.11",
+     "opened": "2026-12-16T15:15",
+     "closed": "2026-12-22T09:45"
+    },
+    {
+     "name": "Meta",
+     "pl": 8.27,
+     "entry": "669.43",
+     "exit": "724.80",
+     "opened": "2026-12-15T10:00",
+     "closed": "2026-12-23T11:15"
+    },
+    {
+     "name": "XRP",
+     "pl": 3.1,
+     "entry": "0.7763",
+     "exit": "0.8004",
+     "opened": "2026-12-22T17:00",
+     "closed": "2026-12-26T22:00"
+    }
+   ]
+  },
+  {
+   "h": "New videos",
+   "kind": "videos",
+   "items": [
+    {
+     "id": "UYSVFUE7zY0",
+     "title": "XRP in 2027: Why January’s Pump Can Fool You",
+     "why": "XRP rose above its year-end price in every January since 2018, yet 5 of those 9 Januarys finished lower."
+    },
+    {
+     "id": "40YE2SDJPeA",
+     "title": "AI Trading Strategy: Can Claude Beat Holding XRP?",
+     "why": "How to check an AI trading rule before you trust it."
+    }
+   ]
+  },
+  {
+   "h": "Redraw your levels with us",
+   "kind": "skool",
+   "p": [
+    "When a level breaks, the old map stops helping. The free BeforeTheTrade Skool has a 7-day chart reading challenge and 6 TradingView indicators to help you draw a new one.",
+    "One small thing to do there: mark one support and one resistance on a Bitcoin or S&P 500 chart, then post it and say why you picked them."
+   ],
+   "button": "Join the free Skool"
+  }
+ ]
+}
