@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:23:40Z",
+ "updated": "2026-12-31T12:23:41Z",
  "items": [
   {
    "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
@@ -10,7 +10,7 @@
    "also": [
     "Bitcoin Magazine"
    ],
-   "score": 12.75
+   "score": 12.63
   },
   {
    "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
@@ -21,7 +21,7 @@
    "also": [
     "Cointelegraph"
    ],
-   "score": 10.83
+   "score": 10.7
   },
   {
    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -32,7 +32,7 @@
    "also": [
     "CNBC"
    ],
-   "score": 10.57
+   "score": 10.46
   },
   {
    "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
@@ -41,7 +41,34 @@
    "date": "2026-12-31T08:38:29Z",
    "cat": "crypto",
    "also": [],
-   "score": 9.75
+   "score": 9.35
+  },
+  {
+   "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
+   "url": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1",
+   "source": "MarketWatch",
+   "date": "2026-12-31T12:00:00Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 9.31
+  },
+  {
+   "title": "Quantum of solace? Bitcoin’s year-end rally bursts through $50,000 on cryptography hopes",
+   "url": "https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a",
+   "source": "MarketWatch",
+   "date": "2026-12-31T11:28:00Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 9.05
+  },
+  {
+   "title": "U.S. stock futures slip as hawkish Fed minutes, AI worries cloud 26’ final session",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
+   "source": "Investing.com",
+   "date": "2026-12-31T11:07:23Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 8.89
   },
   {
    "title": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
@@ -50,7 +77,7 @@
    "date": "2026-12-31T09:47:58Z",
    "cat": "stocks",
    "also": [],
-   "score": 9.25
+   "score": 8.82
   },
   {
    "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
@@ -59,7 +86,7 @@
    "date": "2026-12-31T10:25:50Z",
    "cat": "crypto",
    "also": [],
-   "score": 9.03
+   "score": 8.58
   },
   {
    "title": "Trump signs law banning war, death bets on US prediction markets: Report",
@@ -70,16 +97,16 @@
    "also": [
     "The Block"
    ],
-   "score": 8.73
+   "score": 8.54
   },
   {
-   "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
-   "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
-   "source": "The Block",
-   "date": "2026-12-31T09:13:35Z",
-   "cat": "crypto",
+   "title": "BMO Capital comments on Trump administration copper tariffs and price surge",
+   "url": "https://www.investing.com/news/stock-market-news/bmo-capital-comments-on-trump-administration-copper-tariffs-and-price-surge-93CH-5108668",
+   "source": "Investing.com",
+   "date": "2026-12-31T11:51:58Z",
+   "cat": "stocks",
    "also": [],
-   "score": 8.5
+   "score": 8.24
   },
   {
    "title": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
@@ -88,16 +115,16 @@
    "date": "2026-12-31T03:18:21Z",
    "cat": "stocks",
    "also": [],
-   "score": 8.43
+   "score": 8.16
   },
   {
-   "title": "European shares ease near record, head for fourth straight yearly gain",
-   "url": "https://www.investing.com/news/stock-market-news/european-shares-ease-on-new-years-eve-cap-12-annual-rally-5108470",
-   "source": "Investing.com",
-   "date": "2026-12-31T11:02:40Z",
+   "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+   "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c",
+   "source": "MarketWatch",
+   "date": "2026-12-31T11:40:00Z",
    "cat": "stocks",
    "also": [],
-   "score": 8.33
+   "score": 8.15
   },
   {
    "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
@@ -108,7 +135,25 @@
    "also": [
     "The Block"
    ],
-   "score": 8.27
+   "score": 8.12
+  },
+  {
+   "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+   "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+   "source": "The Block",
+   "date": "2026-12-31T09:13:35Z",
+   "cat": "crypto",
+   "also": [],
+   "score": 8.08
+  },
+  {
+   "title": "European shares ease near record, head for fourth straight yearly gain",
+   "url": "https://www.investing.com/news/stock-market-news/european-shares-ease-on-new-years-eve-cap-12-annual-rally-5108470",
+   "source": "Investing.com",
+   "date": "2026-12-31T11:02:40Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 7.86
   },
   {
    "title": "South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks",
@@ -119,7 +164,7 @@
    "also": [
     "Cointelegraph"
    ],
-   "score": 7.56
+   "score": 7.46
   },
   {
    "title": "Asia stocks subdued amid AI, Fed tightening worries; annual gains intact",
@@ -128,7 +173,25 @@
    "date": "2026-12-31T05:46:58Z",
    "cat": "stocks",
    "also": [],
-   "score": 7.19
+   "score": 6.87
+  },
+  {
+   "title": "These healthcare stocks are Wall Street’s top consensus buys for 2027",
+   "url": "https://www.investing.com/news/stock-market-news/these-healthcare-stocks-are-wall-streets-top-consensus-buys-for-2027-93CH-5108680",
+   "source": "Investing.com",
+   "date": "2026-12-31T12:04:55Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.85
+  },
+  {
+   "title": "Premarket movers: Copper miners, cybersecurity stocks rally in 2026 final session",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-copper-miners-cybersecurity-stocks-rally-in-2026-final-session-5108669",
+   "source": "Investing.com",
+   "date": "2026-12-31T12:00:23Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.81
   },
   {
    "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
@@ -137,7 +200,16 @@
    "date": "2026-12-31T05:09:07Z",
    "cat": "crypto",
    "also": [],
-   "score": 6.98
+   "score": 6.67
+  },
+  {
+   "title": "Caris Life Sciences stock jumps on S&P SmallCap 600 addition",
+   "url": "https://www.investing.com/news/stock-market-news/caris-life-sciences-stock-jumps-on-sp-smallcap-600-addition-93CH-5108652",
+   "source": "Investing.com",
+   "date": "2026-12-31T11:43:21Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.67
   },
   {
    "title": "Musk says he cut off Anthropic at SpaceX, Tesla over ’tainted data’ dispute",
@@ -146,34 +218,16 @@
    "date": "2026-12-30T19:54:30Z",
    "cat": "stocks",
    "also": [],
-   "score": 6.82
+   "score": 6.66
   },
   {
-   "title": "FTSE 100 today: Stocks flat as Glencore leads miners; sixth yearly gain eyed",
-   "url": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
+   "title": "These market sectors are positioned to outperform in early 2027",
+   "url": "https://www.investing.com/news/stock-market-news/these-market-sectors-are-positioned-to-outperform-in-early-2027-93CH-5108649",
    "source": "Investing.com",
-   "date": "2026-12-31T10:46:09Z",
+   "date": "2026-12-31T11:36:03Z",
    "cat": "stocks",
    "also": [],
-   "score": 6.69
-  },
-  {
-   "title": "Musk denies Anthropic blocked SpaceX and Tesla, calls relationship \"very good\"",
-   "url": "https://www.investing.com/news/stock-market-news/spacex-shares-fall-after-report-it-used-anthropics-ai-to-train-grok-5107571",
-   "source": "Investing.com",
-   "date": "2026-12-30T18:52:54Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.65
-  },
-  {
-   "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
-   "url": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
-   "source": "Investing.com",
-   "date": "2026-12-31T10:36:23Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.62
+   "score": 6.61
   },
   {
    "title": "Google says the Gemini hack was material. It hasn’t said why",
@@ -182,16 +236,7 @@
    "date": "2026-12-30T18:24:15Z",
    "cat": "ai",
    "also": [],
-   "score": 6.58
-  },
-  {
-   "title": "India stocks higher at close of trade; Nifty 50 up 0.72%",
-   "url": "https://www.investing.com/news/stock-market-news/india-stocks-higher-at-close-of-trade-nifty-50-up-072-5108572",
-   "source": "Investing.com",
-   "date": "2026-12-31T10:30:05Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.57
+   "score": 6.44
   },
   {
    "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -200,52 +245,7 @@
    "date": "2026-12-30T17:46:32Z",
    "cat": "crypto",
    "also": [],
-   "score": 6.49
-  },
-  {
-   "title": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO",
-   "url": "https://www.investing.com/news/stock-market-news/chinese-display-chip-designer-chipone-seeks-750-million-in-shanghai-ipo-5108559",
-   "source": "Investing.com",
-   "date": "2026-12-31T10:12:59Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.43
-  },
-  {
-   "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
-   "url": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1",
-   "source": "MarketWatch",
-   "date": "2026-12-31T09:59:00Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.33
-  },
-  {
-   "title": "Why is Rubrik stock surging today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-rubrik-stock-surging-today-93CH-5108546",
-   "source": "Investing.com",
-   "date": "2026-12-31T09:53:17Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.29
-  },
-  {
-   "title": "Why is Cloudflare stock rallying today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-cloudflare-stock-rallying-today-93CH-5108545",
-   "source": "Investing.com",
-   "date": "2026-12-31T09:52:55Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.28
-  },
-  {
-   "title": "Why is Palo Alto Networks stock climbing today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-climbing-today-93CH-5108544",
-   "source": "Investing.com",
-   "date": "2026-12-31T09:52:19Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.28
+   "score": 6.35
   },
   {
    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
@@ -254,7 +254,7 @@
    "date": "2026-12-31T02:14:05Z",
    "cat": "crypto",
    "also": [],
-   "score": 6.14
+   "score": 5.89
   },
   {
    "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
@@ -263,16 +263,7 @@
    "date": "2026-12-29T16:16:00Z",
    "cat": "ai",
    "also": [],
-   "score": 5.82
-  },
-  {
-   "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
-   "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
-   "source": "The Block",
-   "date": "2026-12-31T07:42:59Z",
-   "cat": "crypto",
-   "also": [],
-   "score": 5.38
+   "score": 5.8
   },
   {
    "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
@@ -281,7 +272,7 @@
    "date": "2026-12-30T22:36:25Z",
    "cat": "crypto",
    "also": [],
-   "score": 5.31
+   "score": 5.11
   },
   {
    "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
@@ -290,7 +281,16 @@
    "date": "2026-12-30T22:34:33Z",
    "cat": "crypto",
    "also": [],
-   "score": 5.3
+   "score": 5.11
+  },
+  {
+   "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s",
+   "url": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
+   "source": "Bitcoin Magazine",
+   "date": "2026-12-30T22:32:39Z",
+   "cat": "crypto",
+   "also": [],
+   "score": 5.1
   },
   {
    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
@@ -299,7 +299,7 @@
    "date": "2026-12-30T13:00:00Z",
    "cat": "ai",
    "also": [],
-   "score": 3.91
+   "score": 3.82
   },
   {
    "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
@@ -308,7 +308,7 @@
    "date": "2026-12-30T13:33:31Z",
    "cat": "ai",
    "also": [],
-   "score": 3.47
+   "score": 3.37
   },
   {
    "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
@@ -317,16 +317,7 @@
    "date": "2026-12-30T10:31:09Z",
    "cat": "ai",
    "also": [],
-   "score": 3.18
-  },
-  {
-   "title": "The year AI hacked it all",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-   "source": "The Verge",
-   "date": "2026-12-30T12:00:00Z",
-   "cat": "ai",
-   "also": [],
-   "score": 2.82
+   "score": 3.1
   },
   {
    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -335,7 +326,16 @@
    "date": "2026-12-29T16:05:00Z",
    "cat": "ai",
    "also": [],
-   "score": 2.82
+   "score": 2.8
+  },
+  {
+   "title": "The year AI hacked it all",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "source": "The Verge",
+   "date": "2026-12-30T12:00:00Z",
+   "cat": "ai",
+   "also": [],
+   "score": 2.73
   },
   {
    "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -344,7 +344,7 @@
    "date": "2026-12-30T15:27:00Z",
    "cat": "ai",
    "also": [],
-   "score": 2.68
+   "score": 2.57
   },
   {
    "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
@@ -362,16 +362,7 @@
    "date": "2026-12-29T13:00:00Z",
    "cat": "ai",
    "also": [],
-   "score": 2.25
-  },
-  {
-   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-   "source": "The Verge",
-   "date": "2026-12-30T11:00:48Z",
-   "cat": "ai",
-   "also": [],
-   "score": 2.23
+   "score": 2.24
   },
   {
    "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -380,7 +371,16 @@
    "date": "2026-12-29T11:11:29Z",
    "cat": "ai",
    "also": [],
-   "score": 2.22
+   "score": 2.21
+  },
+  {
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "source": "The Verge",
+   "date": "2026-12-30T11:00:48Z",
+   "cat": "ai",
+   "also": [],
+   "score": 2.14
   },
   {
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -389,7 +389,7 @@
    "date": "2026-12-28T20:33:01Z",
    "cat": "ai",
    "also": [],
-   "score": 2.08
+   "score": 2.07
   }
  ]
 }
