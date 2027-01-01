@@ -1,17 +1,6 @@
 {
- "updated": "2027-01-01T01:23:25Z",
+ "updated": "2027-01-01T02:23:36Z",
  "items": [
-  {
-   "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-   "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
-   "source": "Cointelegraph",
-   "date": "2026-12-30T15:59:01Z",
-   "cat": "crypto",
-   "also": [
-    "Bitcoin Magazine"
-   ],
-   "score": 11.64
-  },
   {
    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
@@ -21,7 +10,7 @@
    "also": [
     "CNBC"
    ],
-   "score": 9.58
+   "score": 9.54
   },
   {
    "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
@@ -30,7 +19,7 @@
    "date": "2026-12-31T19:01:38Z",
    "cat": "crypto",
    "also": [],
-   "score": 9.44
+   "score": 9.14
   },
   {
    "title": "Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027",
@@ -39,7 +28,7 @@
    "date": "2026-12-31T19:44:57Z",
    "cat": "stocks",
    "also": [],
-   "score": 9.18
+   "score": 8.85
   },
   {
    "title": "Amazon’s Starlink rival is running late. Its next ride is a SpaceX rocket.",
@@ -48,7 +37,7 @@
    "date": "2026-12-31T19:16:17Z",
    "cat": "stocks",
    "also": [],
-   "score": 8.02
+   "score": 7.71
   },
   {
    "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
@@ -57,16 +46,7 @@
    "date": "2026-12-31T21:16:08Z",
    "cat": "stocks",
    "also": [],
-   "score": 7.71
-  },
-  {
-   "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
-   "url": "https://www.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5109100",
-   "source": "Investing.com",
-   "date": "2026-12-31T21:08:14Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 7.67
+   "score": 7.35
   },
   {
    "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
@@ -75,7 +55,16 @@
    "date": "2026-12-31T16:01:03Z",
    "cat": "crypto",
    "also": [],
-   "score": 7.58
+   "score": 7.34
+  },
+  {
+   "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
+   "url": "https://www.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5109100",
+   "source": "Investing.com",
+   "date": "2026-12-31T21:08:14Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 7.31
   },
   {
    "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
@@ -84,16 +73,7 @@
    "date": "2026-12-31T20:35:00Z",
    "cat": "stocks",
    "also": [],
-   "score": 7.47
-  },
-  {
-   "title": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026",
-   "url": "https://www.investing.com/news/stock-market-news/canadian-yields-jump-amid-bond-selloff-2year-yield-soars-over-70-bps-in-2026-5109407",
-   "source": "Investing.com",
-   "date": "2026-12-31T22:29:33Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 7.19
+   "score": 7.12
   },
   {
    "title": "Trump signs law banning war, death bets on US prediction markets: Report",
@@ -104,7 +84,16 @@
    "also": [
     "The Block"
    ],
-   "score": 7.0
+   "score": 6.93
+  },
+  {
+   "title": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026",
+   "url": "https://www.investing.com/news/stock-market-news/canadian-yields-jump-amid-bond-selloff-2year-yield-soars-over-70-bps-in-2026-5109407",
+   "source": "Investing.com",
+   "date": "2026-12-31T22:29:33Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.8
   },
   {
    "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
@@ -115,7 +104,7 @@
    "also": [
     "The Block"
    ],
-   "score": 6.84
+   "score": 6.78
   },
   {
    "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
@@ -124,25 +113,7 @@
    "date": "2026-12-31T17:32:01Z",
    "cat": "crypto",
    "also": [],
-   "score": 6.49
-  },
-  {
-   "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months",
-   "url": "https://www.investing.com/news/stock-market-news/factboxsp-500-advances-for-2026-despite-losses-in-final-four-months-5109546",
-   "source": "Investing.com",
-   "date": "2026-12-31T23:48:22Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.25
-  },
-  {
-   "title": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered",
-   "url": "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544",
-   "source": "Investing.com",
-   "date": "2026-12-31T23:39:26Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 6.18
+   "score": 6.22
   },
   {
    "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
@@ -151,7 +122,7 @@
    "date": "2026-12-31T08:38:29Z",
    "cat": "crypto",
    "also": [],
-   "score": 6.12
+   "score": 5.97
   },
   {
    "title": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
@@ -160,7 +131,25 @@
    "date": "2026-12-31T03:18:21Z",
    "cat": "stocks",
    "also": [],
-   "score": 5.95
+   "score": 5.85
+  },
+  {
+   "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months",
+   "url": "https://www.investing.com/news/stock-market-news/factboxsp-500-advances-for-2026-despite-losses-in-final-four-months-5109546",
+   "source": "Investing.com",
+   "date": "2026-12-31T23:48:22Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 5.82
+  },
+  {
+   "title": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered",
+   "url": "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544",
+   "source": "Investing.com",
+   "date": "2026-12-31T23:39:26Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 5.76
   },
   {
    "title": "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks",
@@ -169,16 +158,7 @@
    "date": "2026-12-31T18:56:05Z",
    "cat": "stocks",
    "also": [],
-   "score": 5.91
-  },
-  {
-   "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
-   "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
-   "source": "The Block",
-   "date": "2026-12-31T22:32:13Z",
-   "cat": "crypto",
-   "also": [],
-   "score": 5.71
+   "score": 5.61
   },
   {
    "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
@@ -187,61 +167,25 @@
    "date": "2026-12-29T16:16:00Z",
    "cat": "ai",
    "also": [],
-   "score": 5.62
+   "score": 5.61
   },
   {
-   "title": "TSX posts third straight year of double-digit percentage gains, beats Wall Street",
-   "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714",
-   "source": "Investing.com",
-   "date": "2026-12-31T21:47:49Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 5.42
-  },
-  {
-   "title": "Tesla 2027 valuation stress test: momentum rebuilds but premium remains demanding",
-   "url": "https://www.investing.com/news/stock-market-news/tesla-2027-valuation-stress-test-momentum-rebuilds-but-premium-remains-demanding-93CH-5108724",
-   "source": "Investing.com",
-   "date": "2026-12-31T13:02:23Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 5.4
-  },
-  {
-   "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
-   "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
-   "source": "The Block",
-   "date": "2026-12-31T17:00:00Z",
-   "cat": "crypto",
-   "also": [],
-   "score": 5.34
-  },
-  {
-   "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-   "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
+   "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+   "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
    "source": "Cointelegraph",
-   "date": "2026-12-31T16:59:29Z",
+   "date": "2026-12-30T15:59:01Z",
    "cat": "crypto",
    "also": [],
-   "score": 5.34
+   "score": 5.6
   },
   {
-   "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.88%",
-   "url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-088-5109227",
-   "source": "Investing.com",
-   "date": "2026-12-31T21:30:59Z",
-   "cat": "stocks",
+   "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+   "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+   "source": "The Block",
+   "date": "2026-12-31T22:32:13Z",
+   "cat": "crypto",
    "also": [],
    "score": 5.31
-  },
-  {
-   "title": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
-   "url": "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-extend-rally-as-google-anthropic-incidents-spark-alarm-5108540",
-   "source": "Investing.com",
-   "date": "2026-12-31T09:47:58Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 5.3
   },
   {
    "title": "Google says the Gemini hack was material. It hasn’t said why",
@@ -250,7 +194,16 @@
    "date": "2026-12-30T18:24:15Z",
    "cat": "ai",
    "also": [],
-   "score": 5.27
+   "score": 5.21
+  },
+  {
+   "title": "Tesla 2027 valuation stress test: momentum rebuilds but premium remains demanding",
+   "url": "https://www.investing.com/news/stock-market-news/tesla-2027-valuation-stress-test-momentum-rebuilds-but-premium-remains-demanding-93CH-5108724",
+   "source": "Investing.com",
+   "date": "2026-12-31T13:02:23Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 5.2
   },
   {
    "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -259,7 +212,52 @@
    "date": "2026-12-30T17:46:32Z",
    "cat": "crypto",
    "also": [],
-   "score": 5.23
+   "score": 5.18
+  },
+  {
+   "title": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
+   "url": "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-extend-rally-as-google-anthropic-incidents-spark-alarm-5108540",
+   "source": "Investing.com",
+   "date": "2026-12-31T09:47:58Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 5.14
+  },
+  {
+   "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
+   "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+   "source": "The Block",
+   "date": "2026-12-31T17:00:00Z",
+   "cat": "crypto",
+   "also": [],
+   "score": 5.08
+  },
+  {
+   "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+   "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
+   "source": "Cointelegraph",
+   "date": "2026-12-31T16:59:29Z",
+   "cat": "crypto",
+   "also": [],
+   "score": 5.08
+  },
+  {
+   "title": "TSX posts third straight year of double-digit percentage gains, beats Wall Street",
+   "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714",
+   "source": "Investing.com",
+   "date": "2026-12-31T21:47:49Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 5.04
+  },
+  {
+   "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.88%",
+   "url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-088-5109227",
+   "source": "Investing.com",
+   "date": "2026-12-31T21:30:59Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 4.94
   },
   {
    "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
@@ -268,7 +266,7 @@
    "date": "2026-12-31T10:25:50Z",
    "cat": "crypto",
    "also": [],
-   "score": 4.9
+   "score": 4.74
   },
   {
    "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
@@ -277,7 +275,7 @@
    "date": "2026-12-31T14:54:45Z",
    "cat": "crypto",
    "also": [],
-   "score": 4.81
+   "score": 4.58
   },
   {
    "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
@@ -286,7 +284,7 @@
    "date": "2026-12-31T09:13:35Z",
    "cat": "crypto",
    "also": [],
-   "score": 4.71
+   "score": 4.55
   },
   {
    "title": "AI is coming up with math that even experts find strange",
@@ -295,7 +293,7 @@
    "date": "2026-12-31T19:27:58Z",
    "cat": "ai",
    "also": [],
-   "score": 4.58
+   "score": 4.27
   },
   {
    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -304,7 +302,7 @@
    "date": "2026-12-31T18:30:00Z",
    "cat": "ai",
    "also": [],
-   "score": 4.28
+   "score": 3.98
   },
   {
    "title": "What to know before giving personal AI agents access to your data or money",
@@ -313,7 +311,7 @@
    "date": "2026-12-31T17:00:01Z",
    "cat": "ai",
    "also": [],
-   "score": 3.84
+   "score": 3.58
   },
   {
    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
@@ -322,7 +320,7 @@
    "date": "2026-12-30T13:00:00Z",
    "cat": "ai",
    "also": [],
-   "score": 3.02
+   "score": 2.98
   },
   {
    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -331,7 +329,7 @@
    "date": "2026-12-29T16:05:00Z",
    "cat": "ai",
    "also": [],
-   "score": 2.62
+   "score": 2.61
   },
   {
    "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
@@ -340,7 +338,7 @@
    "date": "2026-12-30T13:33:31Z",
    "cat": "ai",
    "also": [],
-   "score": 2.54
+   "score": 2.5
   },
   {
    "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
@@ -349,7 +347,7 @@
    "date": "2026-12-30T10:31:09Z",
    "cat": "ai",
    "also": [],
-   "score": 2.44
+   "score": 2.41
   },
   {
    "title": "Claude’s office suite is a logical step toward workplace slopification",
@@ -376,7 +374,7 @@
    "date": "2026-12-30T12:00:00Z",
    "cat": "ai",
    "also": [],
-   "score": 1.98
+   "score": 1.95
   },
   {
    "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -385,7 +383,7 @@
    "date": "2026-12-30T15:27:00Z",
    "cat": "ai",
    "also": [],
-   "score": 1.62
+   "score": 1.58
   }
  ]
 }
