@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01T11:23:23Z",
+ "updated": "2027-01-01T12:23:23Z",
  "items": [
+  {
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "source": "CNBC",
+   "date": "2027-01-01T11:00:01Z",
+   "cat": "ai",
+   "also": [],
+   "score": 9.34
+  },
   {
    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
@@ -10,7 +19,16 @@
    "also": [
     "CNBC"
    ],
-   "score": 9.28
+   "score": 9.26
+  },
+  {
+   "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+   "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+   "source": "Cointelegraph",
+   "date": "2027-01-01T11:43:13Z",
+   "cat": "crypto",
+   "also": [],
+   "score": 8.17
   },
   {
    "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
@@ -19,16 +37,16 @@
    "date": "2026-12-31T19:01:38Z",
    "cat": "crypto",
    "also": [],
-   "score": 7.18
+   "score": 7.03
   },
   {
-   "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
-   "url": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
-   "source": "Investing.com",
-   "date": "2027-01-01T11:00:16Z",
-   "cat": "stocks",
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "source": "Ars Technica",
+   "date": "2027-01-01T12:00:59Z",
+   "cat": "ai",
    "also": [],
-   "score": 6.81
+   "score": 6.82
   },
   {
    "title": "Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027",
@@ -37,7 +55,16 @@
    "date": "2026-12-31T19:44:57Z",
    "cat": "stocks",
    "also": [],
-   "score": 6.79
+   "score": 6.63
+  },
+  {
+   "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
+   "url": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
+   "source": "Investing.com",
+   "date": "2027-01-01T11:00:16Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.34
   },
   {
    "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
@@ -46,7 +73,7 @@
    "date": "2026-12-31T16:01:03Z",
    "cat": "crypto",
    "also": [],
-   "score": 5.75
+   "score": 5.63
   },
   {
    "title": "Amazon’s Starlink rival is running late. Its next ride is a SpaceX rocket.",
@@ -55,7 +82,7 @@
    "date": "2026-12-31T19:16:17Z",
    "cat": "stocks",
    "also": [],
-   "score": 5.71
+   "score": 5.56
   },
   {
    "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
@@ -64,7 +91,7 @@
    "date": "2026-12-29T16:16:00Z",
    "cat": "ai",
    "also": [],
-   "score": 5.56
+   "score": 5.55
   },
   {
    "title": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
@@ -73,16 +100,7 @@
    "date": "2026-12-31T03:18:21Z",
    "cat": "stocks",
    "also": [],
-   "score": 5.21
-  },
-  {
-   "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
-   "url": "https://www.investing.com/news/stock-market-news/teslas-new-gen-3-optimus-robot-can-play-soccer-can-it-work-a-full-shift-5109146",
-   "source": "Investing.com",
-   "date": "2026-12-31T21:16:08Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 5.05
+   "score": 5.16
   },
   {
    "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
@@ -91,7 +109,16 @@
    "date": "2026-12-31T08:38:29Z",
    "cat": "crypto",
    "also": [],
-   "score": 5.04
+   "score": 4.96
+  },
+  {
+   "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
+   "url": "https://www.investing.com/news/stock-market-news/teslas-new-gen-3-optimus-robot-can-play-soccer-can-it-work-a-full-shift-5109146",
+   "source": "Investing.com",
+   "date": "2026-12-31T21:16:08Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 4.88
   },
   {
    "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
@@ -100,16 +127,7 @@
    "date": "2026-12-31T21:08:14Z",
    "cat": "stocks",
    "also": [],
-   "score": 5.03
-  },
-  {
-   "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-   "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28",
-   "source": "MarketWatch",
-   "date": "2026-12-31T20:35:00Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 4.93
+   "score": 4.85
   },
   {
    "title": "Google says the Gemini hack was material. It hasn’t said why",
@@ -118,7 +136,16 @@
    "date": "2026-12-30T18:24:15Z",
    "cat": "ai",
    "also": [],
-   "score": 4.87
+   "score": 4.85
+  },
+  {
+   "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28",
+   "source": "MarketWatch",
+   "date": "2026-12-31T20:35:00Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 4.76
   },
   {
    "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
@@ -127,7 +154,7 @@
    "date": "2026-12-31T17:32:01Z",
    "cat": "crypto",
    "also": [],
-   "score": 4.46
+   "score": 4.32
   },
   {
    "title": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026",
@@ -136,7 +163,7 @@
    "date": "2026-12-31T22:29:33Z",
    "cat": "stocks",
    "also": [],
-   "score": 4.29
+   "score": 4.09
   },
   {
    "title": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
@@ -145,7 +172,7 @@
    "date": "2026-12-31T09:47:58Z",
    "cat": "stocks",
    "also": [],
-   "score": 4.13
+   "score": 4.05
   },
   {
    "title": "Tesla 2027 valuation stress test: momentum rebuilds but premium remains demanding",
@@ -154,7 +181,7 @@
    "date": "2026-12-31T13:02:23Z",
    "cat": "stocks",
    "also": [],
-   "score": 3.92
+   "score": 3.82
   },
   {
    "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
@@ -163,16 +190,7 @@
    "date": "2026-12-31T10:25:50Z",
    "cat": "crypto",
    "also": [],
-   "score": 3.68
-  },
-  {
-   "title": "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks",
-   "url": "https://www.investing.com/news/stock-market-news/jetblue-and-frontier-plunge-over-11-as-oils-surge-hits-airline-and-cruise-stocks-5109014",
-   "source": "Investing.com",
-   "date": "2026-12-31T18:56:05Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 3.66
+   "score": 3.6
   },
   {
    "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
@@ -181,7 +199,16 @@
    "date": "2026-12-31T09:13:35Z",
    "cat": "crypto",
    "also": [],
-   "score": 3.58
+   "score": 3.51
+  },
+  {
+   "title": "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks",
+   "url": "https://www.investing.com/news/stock-market-news/jetblue-and-frontier-plunge-over-11-as-oils-surge-hits-airline-and-cruise-stocks-5109014",
+   "source": "Investing.com",
+   "date": "2026-12-31T18:56:05Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 3.51
   },
   {
    "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
@@ -190,7 +217,7 @@
    "date": "2026-12-31T17:00:00Z",
    "cat": "crypto",
    "also": [],
-   "score": 3.38
+   "score": 3.25
   },
   {
    "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
@@ -199,7 +226,7 @@
    "date": "2026-12-31T16:59:29Z",
    "cat": "crypto",
    "also": [],
-   "score": 3.38
+   "score": 3.25
   },
   {
    "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
@@ -208,7 +235,7 @@
    "date": "2026-12-31T05:09:07Z",
    "cat": "crypto",
    "also": [],
-   "score": 3.31
+   "score": 3.25
   },
   {
    "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
@@ -217,7 +244,7 @@
    "date": "2026-12-31T16:06:09Z",
    "cat": "stocks",
    "also": [],
-   "score": 3.27
+   "score": 3.14
   },
   {
    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
@@ -226,7 +253,7 @@
    "date": "2026-12-31T02:14:05Z",
    "cat": "crypto",
    "also": [],
-   "score": 3.16
+   "score": 3.11
   },
   {
    "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
@@ -235,7 +262,7 @@
    "date": "2026-12-31T14:54:45Z",
    "cat": "crypto",
    "also": [],
-   "score": 3.12
+   "score": 3.01
   },
   {
    "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months",
@@ -244,7 +271,7 @@
    "date": "2026-12-31T23:48:22Z",
    "cat": "stocks",
    "also": [],
-   "score": 3.06
+   "score": 2.85
   },
   {
    "title": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered",
@@ -253,7 +280,7 @@
    "date": "2026-12-31T23:39:26Z",
    "cat": "stocks",
    "also": [],
-   "score": 3.03
+   "score": 2.82
   },
   {
    "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
@@ -262,16 +289,7 @@
    "date": "2026-12-31T12:40:29Z",
    "cat": "crypto",
    "also": [],
-   "score": 2.88
-  },
-  {
-   "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
-   "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
-   "source": "The Block",
-   "date": "2026-12-31T22:32:13Z",
-   "cat": "crypto",
-   "also": [],
-   "score": 2.8
+   "score": 2.79
   },
   {
    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
@@ -280,7 +298,16 @@
    "date": "2026-12-30T13:00:00Z",
    "cat": "ai",
    "also": [],
-   "score": 2.75
+   "score": 2.74
+  },
+  {
+   "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+   "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+   "source": "The Block",
+   "date": "2026-12-31T22:32:13Z",
+   "cat": "crypto",
+   "also": [],
+   "score": 2.6
   },
   {
    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -289,7 +316,7 @@
    "date": "2026-12-29T16:05:00Z",
    "cat": "ai",
    "also": [],
-   "score": 2.56
+   "score": 2.55
   },
   {
    "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
@@ -298,25 +325,7 @@
    "date": "2026-12-30T13:33:31Z",
    "cat": "ai",
    "also": [],
-   "score": 2.27
-  },
-  {
-   "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
-   "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
-   "source": "The Block",
-   "date": "2026-12-31T19:31:02Z",
-   "cat": "crypto",
-   "also": [],
    "score": 2.25
-  },
-  {
-   "title": "AI is coming up with math that even experts find strange",
-   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-   "source": "TechCrunch",
-   "date": "2026-12-31T19:27:58Z",
-   "cat": "ai",
-   "also": [],
-   "score": 2.24
   },
   {
    "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
@@ -325,13 +334,13 @@
    "date": "2026-12-30T10:31:09Z",
    "cat": "ai",
    "also": [],
-   "score": 2.21
+   "score": 2.2
   },
   {
-   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
    "source": "TechCrunch",
-   "date": "2026-12-31T18:30:00Z",
+   "date": "2026-12-31T19:27:58Z",
    "cat": "ai",
    "also": [],
    "score": 2.09
@@ -343,7 +352,16 @@
    "date": "2026-12-29T13:00:00Z",
    "cat": "ai",
    "also": [],
-   "score": 2.05
+   "score": 2.04
+  },
+  {
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "source": "TechCrunch",
+   "date": "2026-12-31T18:30:00Z",
+   "cat": "ai",
+   "also": [],
+   "score": 1.95
   },
   {
    "title": "What to know before giving personal AI agents access to your data or money",
@@ -352,7 +370,7 @@
    "date": "2026-12-31T17:00:01Z",
    "cat": "ai",
    "also": [],
-   "score": 1.88
+   "score": 1.75
   },
   {
    "title": "The year AI hacked it all",
@@ -361,25 +379,7 @@
    "date": "2026-12-30T12:00:00Z",
    "cat": "ai",
    "also": [],
-   "score": 1.74
-  },
-  {
-   "title": "How to get the AI pop-ups in your Google Docs to go away",
-   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-   "source": "TechCrunch",
-   "date": "2026-12-30T15:27:00Z",
-   "cat": "ai",
-   "also": [],
-   "score": 1.3
-  },
-  {
-   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-   "source": "The Verge",
-   "date": "2026-12-30T11:00:48Z",
-   "cat": "ai",
-   "also": [],
-   "score": 1.22
+   "score": 1.72
   }
  ]
 }
