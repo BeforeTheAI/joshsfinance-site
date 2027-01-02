@@ -1,23 +1,14 @@
 {
- "updated": "2027-01-02T00:23:24Z",
+ "updated": "2027-01-02T01:23:39Z",
  "items": [
   {
-   "title": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
-   "url": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
-   "source": "Investing.com",
-   "date": "2027-01-01T19:00:49Z",
+   "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67",
+   "source": "MarketWatch",
+   "date": "2027-01-02T01:16:00Z",
    "cat": "stocks",
    "also": [],
-   "score": 7.27
-  },
-  {
-   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-   "source": "CNBC",
-   "date": "2027-01-01T17:22:10Z",
-   "cat": "ai",
-   "also": [],
-   "score": 7.24
+   "score": 9.44
   },
   {
    "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
@@ -26,7 +17,25 @@
    "date": "2027-01-01T13:33:03Z",
    "cat": "crypto",
    "also": [],
-   "score": 7.23
+   "score": 7.0
+  },
+  {
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "source": "CNBC",
+   "date": "2027-01-01T17:22:10Z",
+   "cat": "ai",
+   "also": [],
+   "score": 6.95
+  },
+  {
+   "title": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
+   "url": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
+   "source": "Investing.com",
+   "date": "2027-01-01T19:00:49Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 6.94
   },
   {
    "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
@@ -35,16 +44,7 @@
    "date": "2027-01-01T18:01:03Z",
    "cat": "crypto",
    "also": [],
-   "score": 6.94
-  },
-  {
-   "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
-   "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
-   "source": "The Block",
-   "date": "2027-01-01T23:01:02Z",
-   "cat": "crypto",
-   "also": [],
-   "score": 6.35
+   "score": 6.63
   },
   {
    "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
@@ -53,7 +53,16 @@
    "date": "2027-01-01T16:01:04Z",
    "cat": "crypto",
    "also": [],
-   "score": 6.35
+   "score": 6.08
+  },
+  {
+   "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+   "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+   "source": "The Block",
+   "date": "2027-01-01T23:01:02Z",
+   "cat": "crypto",
+   "also": [],
+   "score": 5.91
   },
   {
    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -62,16 +71,7 @@
    "date": "2027-01-01T16:56:47Z",
    "cat": "ai",
    "also": [],
-   "score": 6.11
-  },
-  {
-   "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
-   "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
-   "source": "The Block",
-   "date": "2027-01-01T18:01:02Z",
-   "cat": "crypto",
-   "also": [],
-   "score": 5.94
+   "score": 5.83
   },
   {
    "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
@@ -80,16 +80,16 @@
    "date": "2026-12-31T19:01:38Z",
    "cat": "crypto",
    "also": [],
-   "score": 5.86
+   "score": 5.8
   },
   {
-   "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
-   "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
-   "source": "Cointelegraph",
-   "date": "2027-01-01T12:20:41Z",
+   "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+   "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+   "source": "The Block",
+   "date": "2027-01-01T18:01:02Z",
    "cat": "crypto",
    "also": [],
-   "score": 5.46
+   "score": 5.63
   },
   {
    "title": "Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027",
@@ -98,7 +98,16 @@
    "date": "2026-12-31T19:44:57Z",
    "cat": "stocks",
    "also": [],
-   "score": 5.4
+   "score": 5.34
+  },
+  {
+   "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+   "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
+   "source": "Cointelegraph",
+   "date": "2027-01-01T12:20:41Z",
+   "cat": "crypto",
+   "also": [],
+   "score": 5.26
   },
   {
    "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
@@ -107,7 +116,7 @@
    "date": "2027-01-01T20:04:02Z",
    "cat": "crypto",
    "also": [],
-   "score": 5.14
+   "score": 4.78
   },
   {
    "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
@@ -116,7 +125,7 @@
    "date": "2026-12-31T16:01:03Z",
    "cat": "crypto",
    "also": [],
-   "score": 4.69
+   "score": 4.65
   },
   {
    "title": "Google says the Gemini hack was material. It hasn’t said why",
@@ -125,25 +134,7 @@
    "date": "2026-12-30T18:24:15Z",
    "cat": "ai",
    "also": [],
-   "score": 4.65
-  },
-  {
-   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-   "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457",
-   "source": "MarketWatch",
-   "date": "2027-01-01T18:04:00Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 4.46
-  },
-  {
-   "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
-   "url": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708",
-   "source": "Investing.com",
-   "date": "2027-01-01T17:54:10Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 4.4
+   "score": 4.64
   },
   {
    "title": "Amazon’s Starlink rival is running late. Its next ride is a SpaceX rocket.",
@@ -152,7 +143,16 @@
    "date": "2026-12-31T19:16:17Z",
    "cat": "stocks",
    "also": [],
-   "score": 4.37
+   "score": 4.31
+  },
+  {
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457",
+   "source": "MarketWatch",
+   "date": "2027-01-01T18:04:00Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 4.15
   },
   {
    "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
@@ -161,7 +161,16 @@
    "date": "2027-01-01T11:43:13Z",
    "cat": "crypto",
    "also": [],
-   "score": 4.33
+   "score": 4.14
+  },
+  {
+   "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+   "url": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708",
+   "source": "Investing.com",
+   "date": "2027-01-01T17:54:10Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 4.1
   },
   {
    "title": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share",
@@ -170,7 +179,7 @@
    "date": "2027-01-01T16:42:19Z",
    "cat": "stocks",
    "also": [],
-   "score": 4.04
+   "score": 3.76
   },
   {
    "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
@@ -179,7 +188,7 @@
    "date": "2027-01-01T16:36:14Z",
    "cat": "stocks",
    "also": [],
-   "score": 4.01
+   "score": 3.74
   },
   {
    "title": "Israel stocks lower at close of trade; TA 35 down 0.09%",
@@ -188,16 +197,7 @@
    "date": "2027-01-01T15:55:02Z",
    "cat": "stocks",
    "also": [],
-   "score": 3.82
-  },
-  {
-   "title": "Prediction market mania: Where do they go from here?",
-   "url": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
-   "source": "The Block",
-   "date": "2027-01-01T15:01:02Z",
-   "cat": "crypto",
-   "also": [],
-   "score": 3.58
+   "score": 3.56
   },
   {
    "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
@@ -206,7 +206,7 @@
    "date": "2026-12-31T21:16:08Z",
    "cat": "stocks",
    "also": [],
-   "score": 3.51
+   "score": 3.44
   },
   {
    "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
@@ -215,7 +215,7 @@
    "date": "2026-12-31T21:08:14Z",
    "cat": "stocks",
    "also": [],
-   "score": 3.5
+   "score": 3.43
   },
   {
    "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
@@ -224,22 +224,13 @@
    "date": "2026-12-31T20:35:00Z",
    "cat": "stocks",
    "also": [],
-   "score": 3.46
+   "score": 3.39
   },
   {
-   "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
-   "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
-   "source": "CNBC",
-   "date": "2027-01-01T14:12:09Z",
-   "cat": "stocks",
-   "also": [],
-   "score": 3.38
-  },
-  {
-   "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
-   "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
-   "source": "Decrypt",
-   "date": "2027-01-01T14:01:03Z",
+   "title": "Prediction market mania: Where do they go from here?",
+   "url": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+   "source": "The Block",
+   "date": "2027-01-01T15:01:02Z",
    "cat": "crypto",
    "also": [],
    "score": 3.34
@@ -251,16 +242,25 @@
    "date": "2026-12-31T17:32:01Z",
    "cat": "crypto",
    "also": [],
-   "score": 3.27
+   "score": 3.22
   },
   {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "source": "Cointelegraph",
-   "date": "2027-01-01T13:31:03Z",
+   "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+   "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
+   "source": "CNBC",
+   "date": "2027-01-01T14:12:09Z",
+   "cat": "stocks",
+   "also": [],
+   "score": 3.15
+  },
+  {
+   "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+   "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+   "source": "Decrypt",
+   "date": "2027-01-01T14:01:03Z",
    "cat": "crypto",
    "also": [],
-   "score": 3.22
+   "score": 3.11
   },
   {
    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -269,7 +269,16 @@
    "date": "2026-12-30T14:28:47Z",
    "cat": "ai",
    "also": [],
-   "score": 3.11
+   "score": 3.1
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "source": "Cointelegraph",
+   "date": "2027-01-01T13:31:03Z",
+   "cat": "crypto",
+   "also": [],
+   "score": 3.0
   },
   {
    "title": "Physical AI’s big year came with warning signs of a possible slowdown",
@@ -277,15 +286,6 @@
    "source": "Ars Technica",
    "date": "2027-01-01T12:00:59Z",
    "cat": "ai",
-   "also": [],
-   "score": 2.89
-  },
-  {
-   "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
-   "url": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
-   "source": "Investing.com",
-   "date": "2027-01-01T11:00:16Z",
-   "cat": "stocks",
    "also": [],
    "score": 2.69
   },
@@ -296,16 +296,16 @@
    "date": "2026-12-30T13:00:00Z",
    "cat": "ai",
    "also": [],
-   "score": 2.6
+   "score": 2.59
   },
   {
-   "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
-   "url": "https://www.cnbc.com/2026/12/31/bwet-oil-tanker-etf-hormuz-freight-rates-2026.html",
-   "source": "CNBC",
-   "date": "2026-12-31T16:06:09Z",
+   "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
+   "url": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
+   "source": "Investing.com",
+   "date": "2027-01-01T11:00:16Z",
    "cat": "stocks",
    "also": [],
-   "score": 2.2
+   "score": 2.5
   },
   {
    "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
@@ -341,7 +341,7 @@
    "date": "2026-12-30T15:27:00Z",
    "cat": "ai",
    "also": [],
-   "score": 1.12
+   "score": 1.11
   },
   {
    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
@@ -350,7 +350,7 @@
    "date": "2026-12-30T11:00:48Z",
    "cat": "ai",
    "also": [],
-   "score": 1.09
+   "score": 1.08
   },
   {
    "title": "AI is coming up with math that even experts find strange",
@@ -359,7 +359,7 @@
    "date": "2026-12-31T19:27:58Z",
    "cat": "ai",
    "also": [],
-   "score": 0.89
+   "score": 0.83
   },
   {
    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -368,7 +368,7 @@
    "date": "2026-12-31T18:30:00Z",
    "cat": "ai",
    "also": [],
-   "score": 0.83
+   "score": 0.77
   },
   {
    "title": "What to know before giving personal AI agents access to your data or money",
@@ -377,7 +377,7 @@
    "date": "2026-12-31T17:00:01Z",
    "cat": "ai",
    "also": [],
-   "score": 0.74
+   "score": 0.69
   }
  ]
 }
